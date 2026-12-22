@@ -138,3 +138,50 @@ flowchart LR
 - The Python API auto-seeds **1,500 products** into SQLite on first run, so `python3 backend/app.py` gives you a populated store immediately.
 
 ---
+
+## Catalog & Data
+
+Seed data is real, structured, and browsable in [`data/`](data/):
+
+| Dataset | Count |
+|---|---:|
+| Products (one JSON file each) | 1,500 |
+| Product spec sheets | 800 |
+| Categories | 40 |
+| Brands | 80 |
+| Sellers / merchants | 250 |
+| Reviews | 600 |
+| Orders | 220 |
+| Shipments | 120 |
+
+## Payments Integrity — Double-Entry Ledger
+
+Every checkout writes **balanced double-entry ledger rows** — customer receivable = marketplace revenue + tax payable — verified in tests (`debit == credit`). This is the same accounting principle behind Ahmed's [PayLedger](https://github.com/bashmohandes-ahmed/payledger) Go payment-ledger engine: money movements are append-only, balanced, and auditable, never a mutable balance field.
+
+## Repository Structure
+
+```
+souqsphere/
+├── index.html              # Live storefront (GitHub Pages entry)
+├── frontend/               # Components (120), pages (20), locales (50×6),
+│                           # auth.js, sellers.js, supabase-config.js, styles
+├── backend/
+│   ├── app.py              # Stdlib API server (SQLite, auto-seed, :8080)
+│   └── domains/            # 36 domain services
+├── db/                     # Postgres + SQLite schemas, 50 migrations, 50 seeds
+├── supabase/schema.sql     # Optional Supabase tables + RLS policies
+├── data/                   # 1,500 products, specs, sellers, reviews, orders…
+├── sdk/                    # Python / JavaScript / Go clients per domain
+├── cli/                    # CLI per domain
+├── infra/                  # Kubernetes manifests + Terraform per service
+├── docs/                   # API reference, OpenAPI, 40 ADRs, 40 runbooks, 60 guides
+├── templates/              # 40 email templates
+├── config/                 # Per-country configuration (60 countries)
+├── tests/                  # 108 backend tests + click test
+├── Dockerfile
+└── docker-compose.yml      # Postgres 16 + Redis + API
+```
+
+**5,510 files** in total.
+
+---
