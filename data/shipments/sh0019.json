@@ -1,0 +1,7 @@
+{
+ "id": "sh0019",
+ "order_id": "o0019",
+ "carrier": "Aramex",
+ "eta_days": 1,
+ "status": "in_transit"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "sh0001",
+ "order_id": "o0001",
+ "carrier": "Souq Logistics",
+ "eta_days": 1,
+ "status": "in_transit"
+}
