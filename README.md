@@ -157,6 +157,18 @@ Seed data is real, structured, and browsable in [`data/`](data/):
 | Orders | 220 |
 | Shipments | 120 |
 
+## Visa Checkout (demo) — Stripe-ready
+
+Checkout defaults to **Visa** (cash on delivery and wallet also offered) with
+a branded card form: Luhn checksum, Visa brand detection, future-expiry and
+3-digit CVV validation, auto-formatting, and inline errors
+([`frontend/visa.js`](frontend/visa.js), tested in
+[`tests/test_visa.js`](tests/test_visa.js)). Authorization is simulated and
+labelled **"DEMO — no real charge"** — test with `4242 4242 4242 4242`; only
+`Visa •••• last4` is stored on the order, never the full number. Production
+swaps in Stripe Elements + PaymentIntents + webhooks:
+[`docs/guides/stripe-visa-setup.md`](docs/guides/stripe-visa-setup.md).
+
 ## Payments Integrity — Double-Entry Ledger
 
 Every checkout writes **balanced double-entry ledger rows** — customer receivable = marketplace revenue + tax payable — verified in tests (`debit == credit`). This is the same accounting principle behind Ahmed's [PayLedger](https://github.com/bashmohandes-ahmed/payledger) Go payment-ledger engine: money movements are append-only, balanced, and auditable, never a mutable balance field.
@@ -252,7 +264,7 @@ node tests/click_test.js        # 28 storefront clicks/pages, incl. merchant
 ## Roadmap
 
 - [ ] Hosted API deployment with the Postgres schema (storefront already live)
-- [ ] Real payment-provider integration behind the ledger (checkout currently records balanced postings)
+- [ ] Live Stripe keys behind the Visa checkout (demo authorization today; integration guide in `docs/guides/stripe-visa-setup.md`)
 - [ ] Merchant payouts and settlement reports
 - [ ] Image uploads for merchant products
 - [ ] Full-text search service extraction from the `search` domain
