@@ -1,0 +1,29 @@
+{
+ "id": "p1186",
+ "sku": "SS-APP-01186",
+ "name": "Pulse Microwave Oven Grand P385",
+ "brand": "Pulse",
+ "category": "appliances",
+ "price": 737.14,
+ "list_price": 1085.97,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 35552,
+ "stock": 351,
+ "seller_id": "s186",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Pulse Microwave Oven Grand P385: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P385",
+  "weight_kg": 14.59,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "pulse",
+  "grand"
+ ]
+}

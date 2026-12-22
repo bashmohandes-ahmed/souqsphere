@@ -1,0 +1,14 @@
+{
+ "id": "o0210",
+ "customer": "u30",
+ "items": [
+  {
+   "product_id": "p0904",
+   "qty": 3,
+   "price": 650.09
+  }
+ ],
+ "total": 2223.31,
+ "status": "shipped",
+ "city": "Austin"
+}

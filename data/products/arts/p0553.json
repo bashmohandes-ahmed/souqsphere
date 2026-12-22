@@ -1,0 +1,29 @@
+{
+ "id": "p0553",
+ "sku": "SS-ART-00553",
+ "name": "Yonder Calligraphy Kit Neo G652",
+ "brand": "Yonder",
+ "category": "arts",
+ "price": 1494.2,
+ "list_price": 1606.13,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 18414,
+ "stock": 59,
+ "seller_id": "s053",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Yonder Calligraphy Kit Neo G652: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G652",
+  "weight_kg": 14.57,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "yonder",
+  "neo"
+ ]
+}

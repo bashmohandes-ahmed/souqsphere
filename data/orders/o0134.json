@@ -1,0 +1,14 @@
+{
+ "id": "o0134",
+ "customer": "u134",
+ "items": [
+  {
+   "product_id": "p0891",
+   "qty": 2,
+   "price": 820.11
+  }
+ ],
+ "total": 1869.85,
+ "status": "shipped",
+ "city": "Toronto"
+}

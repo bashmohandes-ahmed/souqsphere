@@ -1,0 +1,14 @@
+{
+ "id": "o0149",
+ "customer": "u149",
+ "items": [
+  {
+   "product_id": "p1491",
+   "qty": 2,
+   "price": 2126.06
+  }
+ ],
+ "total": 4847.42,
+ "status": "delivered",
+ "city": "Toronto"
+}

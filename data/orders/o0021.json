@@ -1,0 +1,14 @@
+{
+ "id": "o0021",
+ "customer": "u21",
+ "items": [
+  {
+   "product_id": "p0826",
+   "qty": 3,
+   "price": 995.14
+  }
+ ],
+ "total": 3403.38,
+ "status": "delivered",
+ "city": "Cairo"
+}

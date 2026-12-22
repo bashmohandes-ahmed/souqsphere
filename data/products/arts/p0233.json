@@ -1,0 +1,29 @@
+{
+ "id": "p0233",
+ "sku": "SS-ART-00233",
+ "name": "Unity Watercolor Set Neo Y332",
+ "brand": "Unity",
+ "category": "arts",
+ "price": 424.31,
+ "list_price": 629.64,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 33423,
+ "stock": 198,
+ "seller_id": "s233",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Unity Watercolor Set Neo Y332: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y332",
+  "weight_kg": 16.32,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "unity",
+  "neo"
+ ]
+}

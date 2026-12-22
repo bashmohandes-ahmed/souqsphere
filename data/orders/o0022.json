@@ -1,0 +1,14 @@
+{
+ "id": "o0022",
+ "customer": "u22",
+ "items": [
+  {
+   "product_id": "p0866",
+   "qty": 1,
+   "price": 2087.97
+  }
+ ],
+ "total": 2380.29,
+ "status": "shipped",
+ "city": "Mansoura"
+}

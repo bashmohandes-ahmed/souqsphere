@@ -1,0 +1,29 @@
+{
+ "id": "p0546",
+ "sku": "SS-APP-00546",
+ "name": "Nebula Dishwasher Grand Z645",
+ "brand": "Nebula",
+ "category": "appliances",
+ "price": 1154.72,
+ "list_price": 1377.34,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 47479,
+ "stock": 404,
+ "seller_id": "s046",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Nebula Dishwasher Grand Z645: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z645",
+  "weight_kg": 8.98,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "nebula",
+  "grand"
+ ]
+}

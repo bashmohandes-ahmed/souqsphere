@@ -1,0 +1,29 @@
+{
+ "id": "p1226",
+ "sku": "SS-APP-01226",
+ "name": "Flora Washing Machine Grand D425",
+ "brand": "Flora",
+ "category": "appliances",
+ "price": 922.14,
+ "list_price": 1209.8,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 39705,
+ "stock": 35,
+ "seller_id": "s226",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Flora Washing Machine Grand D425: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D425",
+  "weight_kg": 15.16,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "flora",
+  "grand"
+ ]
+}

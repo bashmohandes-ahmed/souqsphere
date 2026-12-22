@@ -1,0 +1,29 @@
+{
+ "id": "p0833",
+ "sku": "SS-ART-00833",
+ "name": "Granite Watercolor Set Neo A932",
+ "brand": "Granite",
+ "category": "arts",
+ "price": 1033.03,
+ "list_price": 1221.41,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 34299,
+ "stock": 834,
+ "seller_id": "s083",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Granite Watercolor Set Neo A932: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A932",
+  "weight_kg": 13.67,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "granite",
+  "neo"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "o0018",
+ "customer": "u18",
+ "items": [
+  {
+   "product_id": "p0706",
+   "qty": 3,
+   "price": 1774.96
+  }
+ ],
+ "total": 6070.36,
+ "status": "shipped",
+ "city": "Berlin"
+}

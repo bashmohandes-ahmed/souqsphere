@@ -1,0 +1,29 @@
+{
+ "id": "p1026",
+ "sku": "SS-APP-01026",
+ "name": "GoldenGate Washing Machine Grand L225",
+ "brand": "GoldenGate",
+ "category": "appliances",
+ "price": 1510.93,
+ "list_price": 2755.35,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 43201,
+ "stock": 457,
+ "seller_id": "s026",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "GoldenGate Washing Machine Grand L225: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L225",
+  "weight_kg": 6.72,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "goldengate",
+  "grand"
+ ]
+}

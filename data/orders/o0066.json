@@ -1,0 +1,14 @@
+{
+ "id": "o0066",
+ "customer": "u66",
+ "items": [
+  {
+   "product_id": "p1153",
+   "qty": 3,
+   "price": 37.16
+  }
+ ],
+ "total": 127.09,
+ "status": "shipped",
+ "city": "Cairo"
+}

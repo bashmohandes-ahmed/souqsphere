@@ -1,0 +1,29 @@
+{
+ "id": "p0226",
+ "sku": "SS-APP-00226",
+ "name": "Willow Washing Machine Grand R325",
+ "brand": "Willow",
+ "category": "appliances",
+ "price": 642.26,
+ "list_price": 853.5,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 28226,
+ "stock": 179,
+ "seller_id": "s226",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Willow Washing Machine Grand R325: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R325",
+  "weight_kg": 2.41,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "willow",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0506",
+ "sku": "SS-APP-00506",
+ "name": "NordicStyle Refrigerator Grand L605",
+ "brand": "NordicStyle",
+ "category": "appliances",
+ "price": 658.88,
+ "list_price": 714.13,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 26084,
+ "stock": 518,
+ "seller_id": "s006",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "NordicStyle Refrigerator Grand L605: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L605",
+  "weight_kg": 5.23,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "nordicstyle",
+  "grand"
+ ]
+}

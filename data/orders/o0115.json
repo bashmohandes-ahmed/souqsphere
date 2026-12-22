@@ -1,0 +1,14 @@
+{
+ "id": "o0115",
+ "customer": "u115",
+ "items": [
+  {
+   "product_id": "p0131",
+   "qty": 1,
+   "price": 1652.1
+  }
+ ],
+ "total": 1883.39,
+ "status": "processing",
+ "city": "Austin"
+}

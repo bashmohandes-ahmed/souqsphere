@@ -1,0 +1,14 @@
+{
+ "id": "o0003",
+ "customer": "u3",
+ "items": [
+  {
+   "product_id": "p0106",
+   "qty": 3,
+   "price": 1569.34
+  }
+ ],
+ "total": 5367.14,
+ "status": "processing",
+ "city": "Berlin"
+}

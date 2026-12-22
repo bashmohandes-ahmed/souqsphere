@@ -1,0 +1,14 @@
+{
+ "id": "o0043",
+ "customer": "u43",
+ "items": [
+  {
+   "product_id": "p0233",
+   "qty": 1,
+   "price": 424.31
+  }
+ ],
+ "total": 483.71,
+ "status": "processing",
+ "city": "Berlin"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0066",
+ "sku": "SS-APP-00066",
+ "name": "Harbor Air Conditioner Grand N165",
+ "brand": "Harbor",
+ "category": "appliances",
+ "price": 2178.08,
+ "list_price": 2699.7,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 26116,
+ "stock": 336,
+ "seller_id": "s066",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Harbor Air Conditioner Grand N165: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N165",
+  "weight_kg": 5.09,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "harbor",
+  "grand"
+ ]
+}

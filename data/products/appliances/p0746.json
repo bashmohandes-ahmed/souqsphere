@@ -1,0 +1,29 @@
+{
+ "id": "p0746",
+ "sku": "SS-APP-00746",
+ "name": "Zephyr Dishwasher Grand R845",
+ "brand": "Zephyr",
+ "category": "appliances",
+ "price": 2453.74,
+ "list_price": 4003.37,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 9202,
+ "stock": 456,
+ "seller_id": "s246",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Zephyr Dishwasher Grand R845: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R845",
+  "weight_kg": 2.95,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "zephyr",
+  "grand"
+ ]
+}

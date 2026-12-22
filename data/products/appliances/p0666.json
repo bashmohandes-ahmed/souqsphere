@@ -1,0 +1,29 @@
+{
+ "id": "p0666",
+ "sku": "SS-APP-00666",
+ "name": "OrbitX Air Conditioner Grand P765",
+ "brand": "OrbitX",
+ "category": "appliances",
+ "price": 1695.75,
+ "list_price": 2886.84,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 37031,
+ "stock": 229,
+ "seller_id": "s166",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "OrbitX Air Conditioner Grand P765: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P765",
+  "weight_kg": 17.6,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "orbitx",
+  "grand"
+ ]
+}

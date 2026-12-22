@@ -1,0 +1,14 @@
+{
+ "id": "o0122",
+ "customer": "u122",
+ "items": [
+  {
+   "product_id": "p0411",
+   "qty": 2,
+   "price": 1017.63
+  }
+ ],
+ "total": 2320.2,
+ "status": "shipped",
+ "city": "Mansoura"
+}

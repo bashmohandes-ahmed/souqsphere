@@ -1,0 +1,14 @@
+{
+ "id": "o0095",
+ "customer": "u95",
+ "items": [
+  {
+   "product_id": "p0828",
+   "qty": 2,
+   "price": 1567.44
+  }
+ ],
+ "total": 3573.76,
+ "status": "processing",
+ "city": "Austin"
+}

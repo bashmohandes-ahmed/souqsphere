@@ -1,0 +1,29 @@
+{
+ "id": "p1346",
+ "sku": "SS-APP-01346",
+ "name": "Drift Dishwasher Grand T545",
+ "brand": "Drift",
+ "category": "appliances",
+ "price": 301.19,
+ "list_price": 534.45,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 24224,
+ "stock": 585,
+ "seller_id": "s096",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Drift Dishwasher Grand T545: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T545",
+  "weight_kg": 5.28,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "drift",
+  "grand"
+ ]
+}

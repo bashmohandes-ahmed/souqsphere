@@ -1,0 +1,14 @@
+{
+ "id": "o0182",
+ "customer": "u2",
+ "items": [
+  {
+   "product_id": "p1294",
+   "qty": 2,
+   "price": 1160.78
+  }
+ ],
+ "total": 2646.58,
+ "status": "shipped",
+ "city": "Mansoura"
+}

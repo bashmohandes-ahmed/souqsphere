@@ -1,0 +1,29 @@
+{
+ "id": "p0193",
+ "sku": "SS-ART-00193",
+ "name": "Yield Acrylic Paints Neo K292",
+ "brand": "Yield",
+ "category": "arts",
+ "price": 2253.83,
+ "list_price": 3601.85,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 18083,
+ "stock": 194,
+ "seller_id": "s193",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Yield Acrylic Paints Neo K292: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K292",
+  "weight_kg": 17.43,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "yield",
+  "neo"
+ ]
+}

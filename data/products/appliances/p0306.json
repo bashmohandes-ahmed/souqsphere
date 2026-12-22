@@ -1,0 +1,29 @@
+{
+ "id": "p0306",
+ "sku": "SS-APP-00306",
+ "name": "Pioneer Refrigerator Grand T405",
+ "brand": "Pioneer",
+ "category": "appliances",
+ "price": 630.0,
+ "list_price": 1001.57,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 8206,
+ "stock": 640,
+ "seller_id": "s056",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Pioneer Refrigerator Grand T405: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T405",
+  "weight_kg": 5.52,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "pioneer",
+  "grand"
+ ]
+}

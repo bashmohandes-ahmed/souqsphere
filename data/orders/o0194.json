@@ -1,0 +1,14 @@
+{
+ "id": "o0194",
+ "customer": "u14",
+ "items": [
+  {
+   "product_id": "p0264",
+   "qty": 2,
+   "price": 876.86
+  }
+ ],
+ "total": 1999.24,
+ "status": "shipped",
+ "city": "Toronto"
+}

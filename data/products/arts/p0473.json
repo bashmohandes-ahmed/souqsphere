@@ -1,0 +1,29 @@
+{
+ "id": "p0473",
+ "sku": "SS-ART-00473",
+ "name": "BluePeak Canvas Pack Neo E572",
+ "brand": "BluePeak",
+ "category": "arts",
+ "price": 2155.32,
+ "list_price": 2422.44,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 7696,
+ "stock": 794,
+ "seller_id": "s223",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "BluePeak Canvas Pack Neo E572: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E572",
+  "weight_kg": 14.63,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "bluepeak",
+  "neo"
+ ]
+}

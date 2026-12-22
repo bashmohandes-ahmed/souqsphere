@@ -1,0 +1,14 @@
+{
+ "id": "o0133",
+ "customer": "u133",
+ "items": [
+  {
+   "product_id": "p0851",
+   "qty": 1,
+   "price": 500.61
+  }
+ ],
+ "total": 570.7,
+ "status": "delivered",
+ "city": "Berlin"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "o0024",
+ "customer": "u24",
+ "items": [
+  {
+   "product_id": "p0946",
+   "qty": 3,
+   "price": 2206.46
+  }
+ ],
+ "total": 7546.09,
+ "status": "returned",
+ "city": "Toronto"
+}

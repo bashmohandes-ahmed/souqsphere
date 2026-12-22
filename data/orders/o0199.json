@@ -1,0 +1,14 @@
+{
+ "id": "o0199",
+ "customer": "u19",
+ "items": [
+  {
+   "product_id": "p0464",
+   "qty": 1,
+   "price": 2297.39
+  }
+ ],
+ "total": 2619.02,
+ "status": "processing",
+ "city": "Toronto"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "o0168",
+ "customer": "u168",
+ "items": [
+  {
+   "product_id": "p0734",
+   "qty": 3,
+   "price": 895.7
+  }
+ ],
+ "total": 3063.29,
+ "status": "returned",
+ "city": "Berlin"
+}

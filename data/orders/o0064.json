@@ -1,0 +1,14 @@
+{
+ "id": "o0064",
+ "customer": "u64",
+ "items": [
+  {
+   "product_id": "p1073",
+   "qty": 1,
+   "price": 1581.69
+  }
+ ],
+ "total": 1803.13,
+ "status": "returned",
+ "city": "Toronto"
+}

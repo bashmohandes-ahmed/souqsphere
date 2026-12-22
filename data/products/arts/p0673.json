@@ -1,0 +1,29 @@
+{
+ "id": "p0673",
+ "sku": "SS-ART-00673",
+ "name": "Everest Canvas Pack Neo W772",
+ "brand": "Everest",
+ "category": "arts",
+ "price": 224.51,
+ "list_price": 330.86,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 32598,
+ "stock": 763,
+ "seller_id": "s173",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Everest Canvas Pack Neo W772: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W772",
+  "weight_kg": 11.8,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "everest",
+  "neo"
+ ]
+}

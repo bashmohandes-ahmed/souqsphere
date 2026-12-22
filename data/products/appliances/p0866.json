@@ -1,0 +1,29 @@
+{
+ "id": "p0866",
+ "sku": "SS-APP-00866",
+ "name": "IronWorks Air Conditioner Grand H965",
+ "brand": "IronWorks",
+ "category": "appliances",
+ "price": 2087.97,
+ "list_price": 2422.69,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 13246,
+ "stock": 109,
+ "seller_id": "s116",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "IronWorks Air Conditioner Grand H965: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H965",
+  "weight_kg": 8.79,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "ironworks",
+  "grand"
+ ]
+}

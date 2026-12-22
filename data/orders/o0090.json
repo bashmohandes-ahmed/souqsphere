@@ -1,0 +1,14 @@
+{
+ "id": "o0090",
+ "customer": "u90",
+ "items": [
+  {
+   "product_id": "p0628",
+   "qty": 3,
+   "price": 2366.63
+  }
+ ],
+ "total": 8093.87,
+ "status": "shipped",
+ "city": "Austin"
+}

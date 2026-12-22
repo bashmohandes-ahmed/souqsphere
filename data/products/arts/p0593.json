@@ -1,0 +1,29 @@
+{
+ "id": "p0593",
+ "sku": "SS-ART-00593",
+ "name": "EchoWave Acrylic Paints Neo U692",
+ "brand": "EchoWave",
+ "category": "arts",
+ "price": 421.9,
+ "list_price": 518.98,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 2799,
+ "stock": 433,
+ "seller_id": "s093",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "EchoWave Acrylic Paints Neo U692: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U692",
+  "weight_kg": 1.5,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "echowave",
+  "neo"
+ ]
+}

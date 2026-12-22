@@ -1,0 +1,29 @@
+{
+ "id": "p0026",
+ "sku": "SS-APP-00026",
+ "name": "UrbanNest Washing Machine Grand Z125",
+ "brand": "UrbanNest",
+ "category": "appliances",
+ "price": 2194.75,
+ "list_price": 4071.06,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 31852,
+ "stock": 835,
+ "seller_id": "s026",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "UrbanNest Washing Machine Grand Z125: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z125",
+  "weight_kg": 1.34,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "urbannest",
+  "grand"
+ ]
+}

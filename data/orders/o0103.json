@@ -1,0 +1,14 @@
+{
+ "id": "o0103",
+ "customer": "u103",
+ "items": [
+  {
+   "product_id": "p1148",
+   "qty": 1,
+   "price": 802.28
+  }
+ ],
+ "total": 914.6,
+ "status": "processing",
+ "city": "Berlin"
+}

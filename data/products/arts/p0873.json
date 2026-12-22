@@ -1,0 +1,29 @@
+{
+ "id": "p0873",
+ "sku": "SS-ART-00873",
+ "name": "Cedar Canvas Pack Neo O972",
+ "brand": "Cedar",
+ "category": "arts",
+ "price": 1330.96,
+ "list_price": 1611.85,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 16305,
+ "stock": 583,
+ "seller_id": "s123",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Cedar Canvas Pack Neo O972: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O972",
+  "weight_kg": 11.29,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "arts",
+  "cedar",
+  "neo"
+ ]
+}

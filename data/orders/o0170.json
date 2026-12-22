@@ -1,0 +1,14 @@
+{
+ "id": "o0170",
+ "customer": "u170",
+ "items": [
+  {
+   "product_id": "p0814",
+   "qty": 2,
+   "price": 1727.21
+  }
+ ],
+ "total": 3938.04,
+ "status": "shipped",
+ "city": "Austin"
+}

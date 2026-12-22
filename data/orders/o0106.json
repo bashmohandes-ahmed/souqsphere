@@ -1,0 +1,14 @@
+{
+ "id": "o0106",
+ "customer": "u106",
+ "items": [
+  {
+   "product_id": "p1268",
+   "qty": 1,
+   "price": 1770.02
+  }
+ ],
+ "total": 2017.82,
+ "status": "shipped",
+ "city": "Cairo"
+}

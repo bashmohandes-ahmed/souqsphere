@@ -1,0 +1,14 @@
+{
+ "id": "o0005",
+ "customer": "u5",
+ "items": [
+  {
+   "product_id": "p0186",
+   "qty": 2,
+   "price": 1180.86
+  }
+ ],
+ "total": 2692.36,
+ "status": "delivered",
+ "city": "Austin"
+}

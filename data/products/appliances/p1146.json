@@ -1,0 +1,29 @@
+{
+ "id": "p1146",
+ "sku": "SS-APP-01146",
+ "name": "Skyline Dishwasher Grand B345",
+ "brand": "Skyline",
+ "category": "appliances",
+ "price": 1092.55,
+ "list_price": 1386.69,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 45501,
+ "stock": 837,
+ "seller_id": "s146",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Skyline Dishwasher Grand B345: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B345",
+  "weight_kg": 2.24,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "skyline",
+  "grand"
+ ]
+}

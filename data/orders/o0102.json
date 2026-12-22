@@ -1,0 +1,14 @@
+{
+ "id": "o0102",
+ "customer": "u102",
+ "items": [
+  {
+   "product_id": "p1108",
+   "qty": 3,
+   "price": 1902.65
+  }
+ ],
+ "total": 6507.06,
+ "status": "shipped",
+ "city": "Mansoura"
+}

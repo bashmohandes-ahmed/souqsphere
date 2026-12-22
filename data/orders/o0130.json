@@ -1,0 +1,14 @@
+{
+ "id": "o0130",
+ "customer": "u130",
+ "items": [
+  {
+   "product_id": "p0731",
+   "qty": 1,
+   "price": 635.33
+  }
+ ],
+ "total": 724.28,
+ "status": "shipped",
+ "city": "Austin"
+}

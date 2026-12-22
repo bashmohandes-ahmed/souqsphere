@@ -1,0 +1,29 @@
+{
+ "id": "p1426",
+ "sku": "SS-APP-01426",
+ "name": "Dune Washing Machine Grand V625",
+ "brand": "Dune",
+ "category": "appliances",
+ "price": 848.92,
+ "list_price": 1043.07,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 24227,
+ "stock": 828,
+ "seller_id": "s176",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Dune Washing Machine Grand V625: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V625",
+  "weight_kg": 6.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "dune",
+  "grand"
+ ]
+}

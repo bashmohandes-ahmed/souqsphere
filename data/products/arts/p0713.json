@@ -1,0 +1,29 @@
+{
+ "id": "p0713",
+ "sku": "SS-ART-00713",
+ "name": "Alpine Sketchbook Neo K812",
+ "brand": "Alpine",
+ "category": "arts",
+ "price": 1707.28,
+ "list_price": 2258.38,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 7433,
+ "stock": 395,
+ "seller_id": "s213",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Alpine Sketchbook Neo K812: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K812",
+  "weight_kg": 4.69,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "alpine",
+  "neo"
+ ]
+}

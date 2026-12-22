@@ -1,0 +1,14 @@
+{
+ "id": "o0080",
+ "customer": "u80",
+ "items": [
+  {
+   "product_id": "p0228",
+   "qty": 2,
+   "price": 995.29
+  }
+ ],
+ "total": 2269.26,
+ "status": "returned",
+ "city": "Austin"
+}

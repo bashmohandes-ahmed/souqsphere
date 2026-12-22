@@ -1,0 +1,29 @@
+{
+ "id": "p1306",
+ "sku": "SS-APP-01306",
+ "name": "MotionLab Refrigerator Grand F505",
+ "brand": "MotionLab",
+ "category": "appliances",
+ "price": 409.08,
+ "list_price": 501.58,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 5651,
+ "stock": 683,
+ "seller_id": "s056",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "MotionLab Refrigerator Grand F505: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F505",
+  "weight_kg": 8.74,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "motionlab",
+  "grand"
+ ]
+}

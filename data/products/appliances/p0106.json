@@ -1,0 +1,29 @@
+{
+ "id": "p0106",
+ "sku": "SS-APP-00106",
+ "name": "Ridge Refrigerator Grand B205",
+ "brand": "Ridge",
+ "category": "appliances",
+ "price": 1569.34,
+ "list_price": 1783.74,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 44846,
+ "stock": 614,
+ "seller_id": "s106",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Ridge Refrigerator Grand B205: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B205",
+  "weight_kg": 14.52,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "ridge",
+  "grand"
+ ]
+}

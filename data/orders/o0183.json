@@ -1,0 +1,14 @@
+{
+ "id": "o0183",
+ "customer": "u3",
+ "items": [
+  {
+   "product_id": "p1334",
+   "qty": 3,
+   "price": 935.2
+  }
+ ],
+ "total": 3198.38,
+ "status": "processing",
+ "city": "Berlin"
+}

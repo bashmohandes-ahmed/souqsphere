@@ -1,0 +1,14 @@
+{
+ "id": "o0009",
+ "customer": "u9",
+ "items": [
+  {
+   "product_id": "p0346",
+   "qty": 3,
+   "price": 567.82
+  }
+ ],
+ "total": 1941.94,
+ "status": "delivered",
+ "city": "Toronto"
+}

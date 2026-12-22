@@ -1,0 +1,14 @@
+{
+ "id": "o0036",
+ "customer": "u36",
+ "items": [
+  {
+   "product_id": "p1426",
+   "qty": 3,
+   "price": 848.92
+  }
+ ],
+ "total": 2903.31,
+ "status": "returned",
+ "city": "Cairo"
+}

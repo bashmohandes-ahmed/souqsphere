@@ -1,0 +1,29 @@
+{
+ "id": "p0986",
+ "sku": "SS-APP-00986",
+ "name": "Lumina Microwave Oven Grand X185",
+ "brand": "Lumina",
+ "category": "appliances",
+ "price": 451.38,
+ "list_price": 702.66,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 45231,
+ "stock": 716,
+ "seller_id": "s236",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Lumina Microwave Oven Grand X185: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X185",
+  "weight_kg": 8.08,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "lumina",
+  "grand"
+ ]
+}

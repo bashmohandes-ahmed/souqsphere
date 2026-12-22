@@ -1,0 +1,14 @@
+{
+ "id": "o0172",
+ "customer": "u172",
+ "items": [
+  {
+   "product_id": "p0894",
+   "qty": 1,
+   "price": 1372.09
+  }
+ ],
+ "total": 1564.18,
+ "status": "returned",
+ "city": "Mansoura"
+}

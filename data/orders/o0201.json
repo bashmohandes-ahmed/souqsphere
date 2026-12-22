@@ -1,0 +1,14 @@
+{
+ "id": "o0201",
+ "customer": "u21",
+ "items": [
+  {
+   "product_id": "p0544",
+   "qty": 3,
+   "price": 2293.07
+  }
+ ],
+ "total": 7842.3,
+ "status": "delivered",
+ "city": "Cairo"
+}

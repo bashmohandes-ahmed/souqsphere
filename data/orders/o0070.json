@@ -1,0 +1,14 @@
+{
+ "id": "o0070",
+ "customer": "u70",
+ "items": [
+  {
+   "product_id": "p1313",
+   "qty": 1,
+   "price": 2103.94
+  }
+ ],
+ "total": 2398.49,
+ "status": "shipped",
+ "city": "Austin"
+}

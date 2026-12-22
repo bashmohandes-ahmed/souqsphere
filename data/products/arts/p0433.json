@@ -1,0 +1,29 @@
+{
+ "id": "p0433",
+ "sku": "SS-ART-00433",
+ "name": "TitanGear Watercolor Set Neo Q532",
+ "brand": "TitanGear",
+ "category": "arts",
+ "price": 619.99,
+ "list_price": 980.38,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 12818,
+ "stock": 468,
+ "seller_id": "s183",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "TitanGear Watercolor Set Neo Q532: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q532",
+  "weight_kg": 2.01,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "titangear",
+  "neo"
+ ]
+}

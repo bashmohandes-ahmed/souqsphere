@@ -1,0 +1,29 @@
+{
+ "id": "p0386",
+ "sku": "SS-APP-00386",
+ "name": "Frost Microwave Oven Grand V485",
+ "brand": "Frost",
+ "category": "appliances",
+ "price": 1391.29,
+ "list_price": 1516.3,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 42163,
+ "stock": 687,
+ "seller_id": "s136",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Frost Microwave Oven Grand V485: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V485",
+  "weight_kg": 6.92,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "frost",
+  "grand"
+ ]
+}

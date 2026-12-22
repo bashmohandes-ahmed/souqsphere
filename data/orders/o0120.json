@@ -1,0 +1,14 @@
+{
+ "id": "o0120",
+ "customer": "u120",
+ "items": [
+  {
+   "product_id": "p0331",
+   "qty": 3,
+   "price": 1957.56
+  }
+ ],
+ "total": 6694.86,
+ "status": "returned",
+ "city": "Austin"
+}

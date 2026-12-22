@@ -1,0 +1,14 @@
+{
+ "id": "o0138",
+ "customer": "u138",
+ "items": [
+  {
+   "product_id": "p1051",
+   "qty": 3,
+   "price": 7.15
+  }
+ ],
+ "total": 24.45,
+ "status": "shipped",
+ "city": "Berlin"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0266",
+ "sku": "SS-APP-00266",
+ "name": "Tundra Air Conditioner Grand F365",
+ "brand": "Tundra",
+ "category": "appliances",
+ "price": 841.21,
+ "list_price": 987.7,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 30965,
+ "stock": 712,
+ "seller_id": "s016",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Tundra Air Conditioner Grand F365: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F365",
+  "weight_kg": 14.98,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "tundra",
+  "grand"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "o0165",
+ "customer": "u165",
+ "items": [
+  {
+   "product_id": "p0614",
+   "qty": 3,
+   "price": 566.42
+  }
+ ],
+ "total": 1937.16,
+ "status": "delivered",
+ "city": "Austin"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0466",
+ "sku": "SS-APP-00466",
+ "name": "Raven Air Conditioner Grand X565",
+ "brand": "Raven",
+ "category": "appliances",
+ "price": 491.64,
+ "list_price": 676.67,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 42802,
+ "stock": 506,
+ "seller_id": "s216",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Raven Air Conditioner Grand X565: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X565",
+  "weight_kg": 7.42,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "raven",
+  "grand"
+ ]
+}

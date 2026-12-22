@@ -1,0 +1,14 @@
+{
+ "id": "o0001",
+ "customer": "u1",
+ "items": [
+  {
+   "product_id": "p0026",
+   "qty": 1,
+   "price": 2194.75
+  }
+ ],
+ "total": 2502.01,
+ "status": "delivered",
+ "city": "Cairo"
+}

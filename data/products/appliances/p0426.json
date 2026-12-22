@@ -1,0 +1,29 @@
+{
+ "id": "p0426",
+ "sku": "SS-APP-00426",
+ "name": "Vista Washing Machine Grand J525",
+ "brand": "Vista",
+ "category": "appliances",
+ "price": 1849.7,
+ "list_price": 2440.08,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 343,
+ "stock": 315,
+ "seller_id": "s176",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Vista Washing Machine Grand J525: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J525",
+  "weight_kg": 8.06,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "vista",
+  "grand"
+ ]
+}

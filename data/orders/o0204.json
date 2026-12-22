@@ -1,0 +1,14 @@
+{
+ "id": "o0204",
+ "customer": "u24",
+ "items": [
+  {
+   "product_id": "p0664",
+   "qty": 3,
+   "price": 2199.59
+  }
+ ],
+ "total": 7522.6,
+ "status": "returned",
+ "city": "Toronto"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0313",
+ "sku": "SS-ART-00313",
+ "name": "SilkRoad Sketchbook Neo A412",
+ "brand": "SilkRoad",
+ "category": "arts",
+ "price": 1518.01,
+ "list_price": 1997.24,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 22637,
+ "stock": 408,
+ "seller_id": "s063",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "SilkRoad Sketchbook Neo A412: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A412",
+  "weight_kg": 2.44,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "silkroad",
+  "neo"
+ ]
+}

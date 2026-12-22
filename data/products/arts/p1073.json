@@ -1,0 +1,29 @@
+{
+ "id": "p1073",
+ "sku": "SS-ART-01073",
+ "name": "Atlas Canvas Pack Neo G272",
+ "brand": "Atlas",
+ "category": "arts",
+ "price": 1581.69,
+ "list_price": 2166.46,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31916,
+ "stock": 82,
+ "seller_id": "s073",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Atlas Canvas Pack Neo G272: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G272",
+  "weight_kg": 0.21,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "atlas",
+  "neo"
+ ]
+}

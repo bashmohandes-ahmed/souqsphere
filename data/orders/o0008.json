@@ -1,0 +1,14 @@
+{
+ "id": "o0008",
+ "customer": "u8",
+ "items": [
+  {
+   "product_id": "p0306",
+   "qty": 2,
+   "price": 630.0
+  }
+ ],
+ "total": 1436.4,
+ "status": "returned",
+ "city": "Berlin"
+}

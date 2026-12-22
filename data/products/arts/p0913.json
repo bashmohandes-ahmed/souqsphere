@@ -1,0 +1,29 @@
+{
+ "id": "p0913",
+ "sku": "SS-ART-00913",
+ "name": "Crystal Sketchbook Neo C112",
+ "brand": "Crystal",
+ "category": "arts",
+ "price": 1565.72,
+ "list_price": 2813.4,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 1934,
+ "stock": 568,
+ "seller_id": "s163",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Crystal Sketchbook Neo C112: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C112",
+  "weight_kg": 17.09,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "crystal",
+  "neo"
+ ]
+}

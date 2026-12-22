@@ -1,0 +1,14 @@
+{
+ "id": "o0060",
+ "customer": "u60",
+ "items": [
+  {
+   "product_id": "p0913",
+   "qty": 3,
+   "price": 1565.72
+  }
+ ],
+ "total": 5354.76,
+ "status": "returned",
+ "city": "Austin"
+}

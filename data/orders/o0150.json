@@ -1,0 +1,14 @@
+{
+ "id": "o0150",
+ "customer": "u150",
+ "items": [
+  {
+   "product_id": "p0014",
+   "qty": 3,
+   "price": 791.73
+  }
+ ],
+ "total": 2707.72,
+ "status": "shipped",
+ "city": "Austin"
+}

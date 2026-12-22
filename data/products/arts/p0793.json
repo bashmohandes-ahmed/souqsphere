@@ -1,0 +1,29 @@
+{
+ "id": "p0793",
+ "sku": "SS-ART-00793",
+ "name": "Echo Acrylic Paints Neo M892",
+ "brand": "Echo",
+ "category": "arts",
+ "price": 611.72,
+ "list_price": 818.92,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 44671,
+ "stock": 471,
+ "seller_id": "s043",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Echo Acrylic Paints Neo M892: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M892",
+  "weight_kg": 16.15,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "echo",
+  "neo"
+ ]
+}

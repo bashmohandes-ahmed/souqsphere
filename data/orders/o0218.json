@@ -1,0 +1,14 @@
+{
+ "id": "o0218",
+ "customer": "u38",
+ "items": [
+  {
+   "product_id": "p1224",
+   "qty": 2,
+   "price": 144.47
+  }
+ ],
+ "total": 329.39,
+ "status": "shipped",
+ "city": "Berlin"
+}

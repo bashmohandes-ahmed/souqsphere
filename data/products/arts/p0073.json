@@ -1,0 +1,29 @@
+{
+ "id": "p0073",
+ "sku": "SS-ART-00073",
+ "name": "Sable Canvas Pack Neo U172",
+ "brand": "Sable",
+ "category": "arts",
+ "price": 1559.15,
+ "list_price": 2516.28,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 19684,
+ "stock": 519,
+ "seller_id": "s073",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Sable Canvas Pack Neo U172: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U172",
+  "weight_kg": 5.64,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "sable",
+  "neo"
+ ]
+}

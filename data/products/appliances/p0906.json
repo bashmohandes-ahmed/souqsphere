@@ -1,0 +1,29 @@
+{
+ "id": "p0906",
+ "sku": "SS-APP-00906",
+ "name": "Birch Refrigerator Grand V105",
+ "brand": "Birch",
+ "category": "appliances",
+ "price": 713.32,
+ "list_price": 1227.49,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 3481,
+ "stock": 476,
+ "seller_id": "s156",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Birch Refrigerator Grand V105: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V105",
+  "weight_kg": 11.82,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "birch",
+  "grand"
+ ]
+}

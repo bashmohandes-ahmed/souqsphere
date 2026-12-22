@@ -1,0 +1,29 @@
+{
+ "id": "p0346",
+ "sku": "SS-APP-00346",
+ "name": "VoltEdge Dishwasher Grand H445",
+ "brand": "VoltEdge",
+ "category": "appliances",
+ "price": 567.82,
+ "list_price": 708.59,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 21649,
+ "stock": 734,
+ "seller_id": "s096",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "VoltEdge Dishwasher Grand H445: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H445",
+  "weight_kg": 8.56,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "voltedge",
+  "grand"
+ ]
+}

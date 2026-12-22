@@ -1,0 +1,29 @@
+{
+ "id": "p0626",
+ "sku": "SS-APP-00626",
+ "name": "Topaz Washing Machine Grand B725",
+ "brand": "Topaz",
+ "category": "appliances",
+ "price": 753.68,
+ "list_price": 900.26,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 36588,
+ "stock": 185,
+ "seller_id": "s126",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Topaz Washing Machine Grand B725: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B725",
+  "weight_kg": 5.36,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "appliances",
+  "topaz",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1033",
+ "sku": "SS-ART-01033",
+ "name": "NovaTech Watercolor Set Neo S232",
+ "brand": "NovaTech",
+ "category": "arts",
+ "price": 1188.62,
+ "list_price": 1394.7,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 780,
+ "stock": 295,
+ "seller_id": "s033",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "NovaTech Watercolor Set Neo S232: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S232",
+  "weight_kg": 16.7,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "novatech",
+  "neo"
+ ]
+}

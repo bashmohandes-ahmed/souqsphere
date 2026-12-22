@@ -1,0 +1,29 @@
+{
+ "id": "p0993",
+ "sku": "SS-ART-00993",
+ "name": "Indigo Acrylic Paints Neo E192",
+ "brand": "Indigo",
+ "category": "arts",
+ "price": 1512.47,
+ "list_price": 1751.87,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 46813,
+ "stock": 815,
+ "seller_id": "s243",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Indigo Acrylic Paints Neo E192: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E192",
+  "weight_kg": 2.01,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "arts",
+  "indigo",
+  "neo"
+ ]
+}

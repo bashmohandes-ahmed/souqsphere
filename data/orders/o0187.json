@@ -1,0 +1,14 @@
+{
+ "id": "o0187",
+ "customer": "u7",
+ "items": [
+  {
+   "product_id": "p1494",
+   "qty": 1,
+   "price": 49.01
+  }
+ ],
+ "total": 55.87,
+ "status": "processing",
+ "city": "Mansoura"
+}

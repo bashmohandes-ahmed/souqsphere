@@ -1,0 +1,14 @@
+{
+ "id": "o0045",
+ "customer": "u45",
+ "items": [
+  {
+   "product_id": "p0313",
+   "qty": 3,
+   "price": 1518.01
+  }
+ ],
+ "total": 5191.59,
+ "status": "delivered",
+ "city": "Austin"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "o0100",
+ "customer": "u100",
+ "items": [
+  {
+   "product_id": "p1028",
+   "qty": 1,
+   "price": 87.52
+  }
+ ],
+ "total": 99.77,
+ "status": "returned",
+ "city": "Austin"
+}

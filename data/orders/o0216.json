@@ -1,0 +1,14 @@
+{
+ "id": "o0216",
+ "customer": "u36",
+ "items": [
+  {
+   "product_id": "p1144",
+   "qty": 3,
+   "price": 1045.38
+  }
+ ],
+ "total": 3575.2,
+ "status": "returned",
+ "city": "Cairo"
+}

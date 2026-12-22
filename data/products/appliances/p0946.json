@@ -1,0 +1,29 @@
+{
+ "id": "p0946",
+ "sku": "SS-APP-00946",
+ "name": "Xylem Dishwasher Grand J145",
+ "brand": "Xylem",
+ "category": "appliances",
+ "price": 2206.46,
+ "list_price": 2762.92,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 31179,
+ "stock": 464,
+ "seller_id": "s196",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Xylem Dishwasher Grand J145: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J145",
+  "weight_kg": 7.44,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "xylem",
+  "grand"
+ ]
+}

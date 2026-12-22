@@ -1,0 +1,29 @@
+{
+ "id": "p0826",
+ "sku": "SS-APP-00826",
+ "name": "PureLeaf Washing Machine Grand T925",
+ "brand": "PureLeaf",
+ "category": "appliances",
+ "price": 995.14,
+ "list_price": 1691.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 17203,
+ "stock": 632,
+ "seller_id": "s076",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "PureLeaf Washing Machine Grand T925: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T925",
+  "weight_kg": 2.88,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "pureleaf",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1386",
+ "sku": "SS-APP-01386",
+ "name": "Horizon Microwave Oven Grand H585",
+ "brand": "Horizon",
+ "category": "appliances",
+ "price": 897.4,
+ "list_price": 1010.9,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 19872,
+ "stock": 827,
+ "seller_id": "s136",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Horizon Microwave Oven Grand H585: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H585",
+  "weight_kg": 12.95,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "horizon",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1266",
+ "sku": "SS-APP-01266",
+ "name": "Breeze Air Conditioner Grand R465",
+ "brand": "Breeze",
+ "category": "appliances",
+ "price": 824.67,
+ "list_price": 1065.18,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 7997,
+ "stock": 403,
+ "seller_id": "s016",
+ "prime": true,
+ "emoji": "🧺",
+ "description": "Breeze Air Conditioner Grand R465: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R465",
+  "weight_kg": 6.79,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "appliances",
+  "breeze",
+  "grand"
+ ]
+}

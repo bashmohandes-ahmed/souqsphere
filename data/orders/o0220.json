@@ -1,0 +1,14 @@
+{
+ "id": "o0220",
+ "customer": "u40",
+ "items": [
+  {
+   "product_id": "p1304",
+   "qty": 1,
+   "price": 1643.45
+  }
+ ],
+ "total": 1873.53,
+ "status": "returned",
+ "city": "Austin"
+}

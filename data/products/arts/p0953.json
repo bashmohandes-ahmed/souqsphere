@@ -1,0 +1,29 @@
+{
+ "id": "p0953",
+ "sku": "SS-ART-00953",
+ "name": "Haven Calligraphy Kit Neo Q152",
+ "brand": "Haven",
+ "category": "arts",
+ "price": 950.07,
+ "list_price": 1052.22,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 36078,
+ "stock": 66,
+ "seller_id": "s203",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Haven Calligraphy Kit Neo Q152: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q152",
+  "weight_kg": 5.34,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "haven",
+  "neo"
+ ]
+}

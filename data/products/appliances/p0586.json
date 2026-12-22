@@ -1,0 +1,29 @@
+{
+ "id": "p0586",
+ "sku": "SS-APP-00586",
+ "name": "Xenon Microwave Oven Grand N685",
+ "brand": "Xenon",
+ "category": "appliances",
+ "price": 930.32,
+ "list_price": 1278.47,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 2927,
+ "stock": 269,
+ "seller_id": "s086",
+ "prime": false,
+ "emoji": "🧺",
+ "description": "Xenon Microwave Oven Grand N685: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N685",
+  "weight_kg": 7.97,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "appliances",
+  "xenon",
+  "grand"
+ ]
+}

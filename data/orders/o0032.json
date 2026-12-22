@@ -1,0 +1,14 @@
+{
+ "id": "o0032",
+ "customer": "u32",
+ "items": [
+  {
+   "product_id": "p1266",
+   "qty": 2,
+   "price": 824.67
+  }
+ ],
+ "total": 1880.25,
+ "status": "returned",
+ "city": "Mansoura"
+}

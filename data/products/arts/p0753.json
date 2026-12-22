@@ -1,0 +1,29 @@
+{
+ "id": "p0753",
+ "sku": "SS-ART-00753",
+ "name": "Heritage Calligraphy Kit Neo Y852",
+ "brand": "Heritage",
+ "category": "arts",
+ "price": 632.45,
+ "list_price": 1186.97,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 26600,
+ "stock": 361,
+ "seller_id": "s003",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Heritage Calligraphy Kit Neo Y852: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y852",
+  "weight_kg": 14.73,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "arts",
+  "heritage",
+  "neo"
+ ]
+}

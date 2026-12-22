@@ -1,0 +1,14 @@
+{
+ "id": "o0160",
+ "customer": "u160",
+ "items": [
+  {
+   "product_id": "p0414",
+   "qty": 1,
+   "price": 2113.25
+  }
+ ],
+ "total": 2409.11,
+ "status": "returned",
+ "city": "Austin"
+}

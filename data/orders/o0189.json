@@ -1,0 +1,14 @@
+{
+ "id": "o0189",
+ "customer": "u9",
+ "items": [
+  {
+   "product_id": "p0064",
+   "qty": 3,
+   "price": 623.92
+  }
+ ],
+ "total": 2133.81,
+ "status": "delivered",
+ "city": "Toronto"
+}
