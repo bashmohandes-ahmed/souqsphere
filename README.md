@@ -265,3 +265,6 @@ node tests/click_test.js        # 28 storefront clicks/pages, incl. merchant
 ## License
 
 **All Rights Reserved © Ahmed Farag.** No use, copying, modification, distribution, or commercial use without written permission. For licensing enquiries: ahmed.u.farag@gmail.com
+
+## Real product images
+All 240 seeded products carry a real product photo (`image` field in `data/real-products.json`, mirrored in `frontend/data.js`), shown on product cards, category tiles and product pages with lazy loading. Images are stable public URLs verified to load (228 unique product photos; the remaining products reuse a verified photo from their category). Offers/deals cards use a compact layout.
