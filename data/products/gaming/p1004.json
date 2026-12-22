@@ -1,0 +1,29 @@
+{
+ "id": "p1004",
+ "sku": "SS-GAM-01004",
+ "name": "Zephyr Gaming Controller Classic P203",
+ "brand": "Zephyr",
+ "category": "gaming",
+ "price": 764.54,
+ "list_price": 1415.8,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 22564,
+ "stock": 91,
+ "seller_id": "s004",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Zephyr Gaming Controller Classic P203: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P203",
+  "weight_kg": 10.53,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "zephyr",
+  "classic"
+ ]
+}

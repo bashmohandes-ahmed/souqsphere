@@ -1,0 +1,29 @@
+{
+ "id": "p0932",
+ "sku": "SS-GRO-00932",
+ "name": "Lagoon Protein Bars Turbo V131",
+ "brand": "Lagoon",
+ "category": "grocery",
+ "price": 277.63,
+ "list_price": 399.33,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 16106,
+ "stock": 531,
+ "seller_id": "s182",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Lagoon Protein Bars Turbo V131: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V131",
+  "weight_kg": 9.73,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "lagoon",
+  "turbo"
+ ]
+}

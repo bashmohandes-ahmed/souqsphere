@@ -1,0 +1,29 @@
+{
+ "id": "p0765",
+ "sku": "SS-HOM-00765",
+ "name": "EchoWave LED Lamp Eco K864",
+ "brand": "EchoWave",
+ "category": "home",
+ "price": 334.73,
+ "list_price": 356.18,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 33056,
+ "stock": 700,
+ "seller_id": "s015",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "EchoWave LED Lamp Eco K864: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K864",
+  "weight_kg": 7.61,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "home",
+  "echowave",
+  "eco"
+ ]
+}

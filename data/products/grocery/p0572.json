@@ -1,0 +1,29 @@
+{
+ "id": "p0572",
+ "sku": "SS-GRO-00572",
+ "name": "Drift Spice Set Turbo Z671",
+ "brand": "Drift",
+ "category": "grocery",
+ "price": 2216.31,
+ "list_price": 3168.52,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 16356,
+ "stock": 709,
+ "seller_id": "s072",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Drift Spice Set Turbo Z671: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z671",
+  "weight_kg": 1.31,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "drift",
+  "turbo"
+ ]
+}

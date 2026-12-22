@@ -1,0 +1,29 @@
+{
+ "id": "p0884",
+ "sku": "SS-GAM-00884",
+ "name": "Topaz Gaming Chair Classic Z983",
+ "brand": "Topaz",
+ "category": "gaming",
+ "price": 665.87,
+ "list_price": 1202.68,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 16796,
+ "stock": 830,
+ "seller_id": "s134",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Topaz Gaming Chair Classic Z983: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z983",
+  "weight_kg": 5.48,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "topaz",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0172",
+ "sku": "SS-GRO-00172",
+ "name": "Xylem Spice Set Turbo P271",
+ "brand": "Xylem",
+ "category": "grocery",
+ "price": 2113.19,
+ "list_price": 2576.69,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 31670,
+ "stock": 109,
+ "seller_id": "s172",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Xylem Spice Set Turbo P271: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P271",
+  "weight_kg": 4.35,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "xylem",
+  "turbo"
+ ]
+}

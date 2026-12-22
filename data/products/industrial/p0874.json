@@ -1,0 +1,29 @@
+{
+ "id": "p0874",
+ "sku": "SS-IND-00874",
+ "name": "GlowLab Industrial Fan Edge P973",
+ "brand": "GlowLab",
+ "category": "industrial",
+ "price": 451.16,
+ "list_price": 761.02,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 6917,
+ "stock": 784,
+ "seller_id": "s124",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "GlowLab Industrial Fan Edge P973: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P973",
+  "weight_kg": 11.53,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "glowlab",
+  "edge"
+ ]
+}

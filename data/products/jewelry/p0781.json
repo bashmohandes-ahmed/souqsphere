@@ -1,0 +1,29 @@
+{
+ "id": "p0781",
+ "sku": "SS-JEW-00781",
+ "name": "Haven Charm Pendant Pro A880",
+ "brand": "Haven",
+ "category": "jewelry",
+ "price": 2314.1,
+ "list_price": 3286.19,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 14536,
+ "stock": 379,
+ "seller_id": "s031",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Haven Charm Pendant Pro A880: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A880",
+  "weight_kg": 1.53,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "haven",
+  "pro"
+ ]
+}

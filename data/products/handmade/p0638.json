@@ -1,0 +1,29 @@
+{
+ "id": "p0638",
+ "sku": "SS-HAN-00638",
+ "name": "Raven Handwoven Rug Smart N737",
+ "brand": "Raven",
+ "category": "handmade",
+ "price": 935.51,
+ "list_price": 993.48,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 34804,
+ "stock": 195,
+ "seller_id": "s138",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Raven Handwoven Rug Smart N737: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N737",
+  "weight_kg": 0.42,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "raven",
+  "smart"
+ ]
+}

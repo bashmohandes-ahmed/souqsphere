@@ -1,0 +1,29 @@
+{
+ "id": "p1231",
+ "sku": "SS-FIT-01231",
+ "name": "Zenith Treadmill Deluxe I430",
+ "brand": "Zenith",
+ "category": "fitness",
+ "price": 2198.39,
+ "list_price": 3741.07,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 2223,
+ "stock": 280,
+ "seller_id": "s231",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Zenith Treadmill Deluxe I430: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I430",
+  "weight_kg": 15.61,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "zenith",
+  "deluxe"
+ ]
+}

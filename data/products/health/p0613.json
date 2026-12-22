@@ -1,0 +1,29 @@
+{
+ "id": "p0613",
+ "sku": "SS-HEA-00613",
+ "name": "Opal Vitamin D3 Neo O712",
+ "brand": "Opal",
+ "category": "health",
+ "price": 969.09,
+ "list_price": 1151.74,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 14048,
+ "stock": 877,
+ "seller_id": "s113",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Opal Vitamin D3 Neo O712: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O712",
+  "weight_kg": 4.06,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "opal",
+  "neo"
+ ]
+}

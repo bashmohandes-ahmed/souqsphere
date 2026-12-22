@@ -1,0 +1,29 @@
+{
+ "id": "p0324",
+ "sku": "SS-GAM-00324",
+ "name": "Harbor RGB Mouse Classic L423",
+ "brand": "Harbor",
+ "category": "gaming",
+ "price": 2466.05,
+ "list_price": 3758.65,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 9457,
+ "stock": 203,
+ "seller_id": "s074",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Harbor RGB Mouse Classic L423: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L423",
+  "weight_kg": 10.88,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "harbor",
+  "classic"
+ ]
+}

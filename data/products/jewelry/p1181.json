@@ -1,0 +1,29 @@
+{
+ "id": "p1181",
+ "sku": "SS-JEW-01181",
+ "name": "FlexFit Charm Pendant Pro K380",
+ "brand": "FlexFit",
+ "category": "jewelry",
+ "price": 1667.69,
+ "list_price": 3097.93,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 33519,
+ "stock": 285,
+ "seller_id": "s181",
+ "prime": true,
+ "emoji": "💎",
+ "description": "FlexFit Charm Pendant Pro K380: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K380",
+  "weight_kg": 2.74,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "flexfit",
+  "pro"
+ ]
+}

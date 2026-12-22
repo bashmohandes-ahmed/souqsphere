@@ -1,0 +1,29 @@
+{
+ "id": "p1018",
+ "sku": "SS-GAR-01018",
+ "name": "Lagoon Garden Hose Smart D217",
+ "brand": "Lagoon",
+ "category": "garden",
+ "price": 1310.25,
+ "list_price": 2055.21,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 41334,
+ "stock": 759,
+ "seller_id": "s018",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Lagoon Garden Hose Smart D217: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D217",
+  "weight_kg": 11.98,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "lagoon",
+  "smart"
+ ]
+}

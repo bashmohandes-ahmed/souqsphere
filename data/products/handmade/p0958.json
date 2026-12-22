@@ -1,0 +1,29 @@
+{
+ "id": "p0958",
+ "sku": "SS-HAN-00958",
+ "name": "Vapor Knitted Blanket Smart V157",
+ "brand": "Vapor",
+ "category": "handmade",
+ "price": 1537.04,
+ "list_price": 2262.43,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 32622,
+ "stock": 504,
+ "seller_id": "s208",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Vapor Knitted Blanket Smart V157: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V157",
+  "weight_kg": 14.56,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "vapor",
+  "smart"
+ ]
+}

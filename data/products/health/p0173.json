@@ -1,0 +1,29 @@
+{
+ "id": "p0173",
+ "sku": "SS-HEA-00173",
+ "name": "NovaTech Electric Toothbrush Neo Q272",
+ "brand": "NovaTech",
+ "category": "health",
+ "price": 1431.37,
+ "list_price": 2202.29,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 19351,
+ "stock": 22,
+ "seller_id": "s173",
+ "prime": true,
+ "emoji": "💊",
+ "description": "NovaTech Electric Toothbrush Neo Q272: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q272",
+  "weight_kg": 17.61,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "novatech",
+  "neo"
+ ]
+}

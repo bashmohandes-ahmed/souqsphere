@@ -1,0 +1,29 @@
+{
+ "id": "p1434",
+ "sku": "SS-IND-01434",
+ "name": "Zephyr Safety Helmet Edge D633",
+ "brand": "Zephyr",
+ "category": "industrial",
+ "price": 1248.47,
+ "list_price": 1803.57,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 24505,
+ "stock": 538,
+ "seller_id": "s184",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Zephyr Safety Helmet Edge D633: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D633",
+  "weight_kg": 12.53,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "zephyr",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0034",
+ "sku": "SS-IND-00034",
+ "name": "Delta Safety Helmet Edge H133",
+ "brand": "Delta",
+ "category": "industrial",
+ "price": 1961.84,
+ "list_price": 3406.48,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 6355,
+ "stock": 674,
+ "seller_id": "s034",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Delta Safety Helmet Edge H133: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H133",
+  "weight_kg": 7.82,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "delta",
+  "edge"
+ ]
+}

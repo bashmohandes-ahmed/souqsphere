@@ -1,0 +1,29 @@
+{
+ "id": "p0813",
+ "sku": "SS-HEA-00813",
+ "name": "AquaPure Vitamin D3 Neo G912",
+ "brand": "AquaPure",
+ "category": "health",
+ "price": 792.42,
+ "list_price": 1159.81,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 37216,
+ "stock": 48,
+ "seller_id": "s063",
+ "prime": true,
+ "emoji": "💊",
+ "description": "AquaPure Vitamin D3 Neo G912: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G912",
+  "weight_kg": 7.23,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "health",
+  "aquapure",
+  "neo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0612",
+ "sku": "SS-GRO-00612",
+ "name": "Horizon Organic Coffee Turbo N711",
+ "brand": "Horizon",
+ "category": "grocery",
+ "price": 863.55,
+ "list_price": 1521.58,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 45147,
+ "stock": 92,
+ "seller_id": "s112",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Horizon Organic Coffee Turbo N711: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N711",
+  "weight_kg": 5.2,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "horizon",
+  "turbo"
+ ]
+}

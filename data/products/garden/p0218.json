@@ -1,0 +1,29 @@
+{
+ "id": "p0218",
+ "sku": "SS-GAR-00218",
+ "name": "Birch Garden Hose Smart J317",
+ "brand": "Birch",
+ "category": "garden",
+ "price": 2303.31,
+ "list_price": 3105.71,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 9391,
+ "stock": 579,
+ "seller_id": "s218",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Birch Garden Hose Smart J317: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J317",
+  "weight_kg": 11.87,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "birch",
+  "smart"
+ ]
+}

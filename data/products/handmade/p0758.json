@@ -1,0 +1,29 @@
+{
+ "id": "p0758",
+ "sku": "SS-HAN-00758",
+ "name": "Xenon Knitted Blanket Smart D857",
+ "brand": "Xenon",
+ "category": "handmade",
+ "price": 1619.26,
+ "list_price": 2265.77,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 8384,
+ "stock": 587,
+ "seller_id": "s008",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Xenon Knitted Blanket Smart D857: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D857",
+  "weight_kg": 10.7,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "xenon",
+  "smart"
+ ]
+}

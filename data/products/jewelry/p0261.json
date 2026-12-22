@@ -1,0 +1,29 @@
+{
+ "id": "p0261",
+ "sku": "SS-JEW-00261",
+ "name": "TitanGear Silver Bracelet Pro A360",
+ "brand": "TitanGear",
+ "category": "jewelry",
+ "price": 1604.1,
+ "list_price": 2876.15,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 6726,
+ "stock": 728,
+ "seller_id": "s011",
+ "prime": true,
+ "emoji": "💎",
+ "description": "TitanGear Silver Bracelet Pro A360: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A360",
+  "weight_kg": 15.24,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "titangear",
+  "pro"
+ ]
+}

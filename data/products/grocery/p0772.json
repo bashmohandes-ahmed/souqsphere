@@ -1,0 +1,29 @@
+{
+ "id": "p0772",
+ "sku": "SS-GRO-00772",
+ "name": "Jade Spice Set Turbo R871",
+ "brand": "Jade",
+ "category": "grocery",
+ "price": 1361.06,
+ "list_price": 1727.37,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 469,
+ "stock": 591,
+ "seller_id": "s022",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Jade Spice Set Turbo R871: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R871",
+  "weight_kg": 9.45,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "jade",
+  "turbo"
+ ]
+}

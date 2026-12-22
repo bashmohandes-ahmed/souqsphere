@@ -1,0 +1,29 @@
+{
+ "id": "p0524",
+ "sku": "SS-GAM-00524",
+ "name": "Tundra RGB Mouse Classic D623",
+ "brand": "Tundra",
+ "category": "gaming",
+ "price": 2112.05,
+ "list_price": 2805.24,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 525,
+ "stock": 377,
+ "seller_id": "s024",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Tundra RGB Mouse Classic D623: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D623",
+  "weight_kg": 3.69,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "tundra",
+  "classic"
+ ]
+}

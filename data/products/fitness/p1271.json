@@ -1,0 +1,29 @@
+{
+ "id": "p1271",
+ "sku": "SS-FIT-01271",
+ "name": "Vertex Resistance Bands Deluxe W470",
+ "brand": "Vertex",
+ "category": "fitness",
+ "price": 2004.08,
+ "list_price": 2586.29,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 4637,
+ "stock": 560,
+ "seller_id": "s021",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Vertex Resistance Bands Deluxe W470: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W470",
+  "weight_kg": 17.14,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "vertex",
+  "deluxe"
+ ]
+}

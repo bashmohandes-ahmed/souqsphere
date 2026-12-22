@@ -1,0 +1,29 @@
+{
+ "id": "p1354",
+ "sku": "SS-IND-01354",
+ "name": "OrbitX Air Compressor Edge B553",
+ "brand": "OrbitX",
+ "category": "industrial",
+ "price": 585.65,
+ "list_price": 811.76,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43941,
+ "stock": 453,
+ "seller_id": "s104",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "OrbitX Air Compressor Edge B553: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B553",
+  "weight_kg": 13.27,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "orbitx",
+  "edge"
+ ]
+}

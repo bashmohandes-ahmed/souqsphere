@@ -1,0 +1,29 @@
+{
+ "id": "p0516",
+ "sku": "SS-GIF-00516",
+ "name": "Xylem Gift Card $100 Air V615",
+ "brand": "Xylem",
+ "category": "gift-cards",
+ "price": 1781.53,
+ "list_price": 2743.83,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 29834,
+ "stock": 523,
+ "seller_id": "s016",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Xylem Gift Card $100 Air V615: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V615",
+  "weight_kg": 6.55,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "xylem",
+  "air"
+ ]
+}

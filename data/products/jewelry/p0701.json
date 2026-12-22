@@ -1,0 +1,29 @@
+{
+ "id": "p0701",
+ "sku": "SS-JEW-00701",
+ "name": "Cedar Diamond Ring Pro Y800",
+ "brand": "Cedar",
+ "category": "jewelry",
+ "price": 139.17,
+ "list_price": 234.1,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 29039,
+ "stock": 849,
+ "seller_id": "s201",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Cedar Diamond Ring Pro Y800: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y800",
+  "weight_kg": 4.14,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "cedar",
+  "pro"
+ ]
+}

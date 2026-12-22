@@ -1,0 +1,29 @@
+{
+ "id": "p0156",
+ "sku": "SS-GIF-00156",
+ "name": "Xenon Gaming Credit Air Z255",
+ "brand": "Xenon",
+ "category": "gift-cards",
+ "price": 807.51,
+ "list_price": 977.37,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 37476,
+ "stock": 392,
+ "seller_id": "s156",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Xenon Gaming Credit Air Z255: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z255",
+  "weight_kg": 4.28,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "xenon",
+  "air"
+ ]
+}

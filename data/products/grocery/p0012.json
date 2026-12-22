@@ -1,0 +1,29 @@
+{
+ "id": "p0012",
+ "sku": "SS-GRO-00012",
+ "name": "Vapor Organic Coffee Turbo L111",
+ "brand": "Vapor",
+ "category": "grocery",
+ "price": 412.52,
+ "list_price": 566.2,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 41946,
+ "stock": 704,
+ "seller_id": "s012",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Vapor Organic Coffee Turbo L111: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L111",
+  "weight_kg": 10.07,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "vapor",
+  "turbo"
+ ]
+}

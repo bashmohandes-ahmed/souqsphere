@@ -1,0 +1,29 @@
+{
+ "id": "p0221",
+ "sku": "SS-JEW-00221",
+ "name": "Walnut Gold Necklace Pro M320",
+ "brand": "Walnut",
+ "category": "jewelry",
+ "price": 2352.87,
+ "list_price": 3662.92,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 10199,
+ "stock": 161,
+ "seller_id": "s221",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Walnut Gold Necklace Pro M320: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M320",
+  "weight_kg": 13.6,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "walnut",
+  "pro"
+ ]
+}

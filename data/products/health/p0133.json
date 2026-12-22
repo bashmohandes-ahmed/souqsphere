@@ -1,0 +1,29 @@
+{
+ "id": "p0133",
+ "sku": "SS-HEA-00133",
+ "name": "Indigo First Aid Kit Neo C232",
+ "brand": "Indigo",
+ "category": "health",
+ "price": 1758.25,
+ "list_price": 2524.72,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 17340,
+ "stock": 806,
+ "seller_id": "s133",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Indigo First Aid Kit Neo C232: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C232",
+  "weight_kg": 14.26,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "indigo",
+  "neo"
+ ]
+}

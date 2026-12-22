@@ -1,0 +1,29 @@
+{
+ "id": "p0293",
+ "sku": "SS-HEA-00293",
+ "name": "Kite Massage Gun Neo G392",
+ "brand": "Kite",
+ "category": "health",
+ "price": 1249.61,
+ "list_price": 1723.14,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 17158,
+ "stock": 793,
+ "seller_id": "s043",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Kite Massage Gun Neo G392: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G392",
+  "weight_kg": 4.76,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "kite",
+  "neo"
+ ]
+}

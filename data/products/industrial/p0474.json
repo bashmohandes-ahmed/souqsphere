@@ -1,0 +1,29 @@
+{
+ "id": "p0474",
+ "sku": "SS-IND-00474",
+ "name": "Lotus Industrial Fan Edge F573",
+ "brand": "Lotus",
+ "category": "industrial",
+ "price": 528.43,
+ "list_price": 886.16,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 46582,
+ "stock": 624,
+ "seller_id": "s224",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Lotus Industrial Fan Edge F573: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F573",
+  "weight_kg": 11.43,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "lotus",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1285",
+ "sku": "SS-HOM-01285",
+ "name": "Onyx Robot Vacuum Eco K484",
+ "brand": "Onyx",
+ "category": "home",
+ "price": 1761.72,
+ "list_price": 2319.93,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 43929,
+ "stock": 460,
+ "seller_id": "s035",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Onyx Robot Vacuum Eco K484: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K484",
+  "weight_kg": 11.27,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "onyx",
+  "eco"
+ ]
+}

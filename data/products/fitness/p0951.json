@@ -1,0 +1,29 @@
+{
+ "id": "p0951",
+ "sku": "SS-FIT-00951",
+ "name": "Ember Foam Roller Deluxe O150",
+ "brand": "Ember",
+ "category": "fitness",
+ "price": 1653.34,
+ "list_price": 2719.53,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 36845,
+ "stock": 181,
+ "seller_id": "s201",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Ember Foam Roller Deluxe O150: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O150",
+  "weight_kg": 17.4,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "ember",
+  "deluxe"
+ ]
+}

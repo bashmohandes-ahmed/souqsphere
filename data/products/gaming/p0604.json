@@ -1,0 +1,29 @@
+{
+ "id": "p0604",
+ "sku": "SS-GAM-00604",
+ "name": "VoltEdge Gaming Controller Classic F703",
+ "brand": "VoltEdge",
+ "category": "gaming",
+ "price": 2172.04,
+ "list_price": 2528.75,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 29042,
+ "stock": 792,
+ "seller_id": "s104",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "VoltEdge Gaming Controller Classic F703: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F703",
+  "weight_kg": 14.88,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "voltedge",
+  "classic"
+ ]
+}

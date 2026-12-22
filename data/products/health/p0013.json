@@ -1,0 +1,29 @@
+{
+ "id": "p0013",
+ "sku": "SS-HEA-00013",
+ "name": "Cedar Vitamin D3 Neo M112",
+ "brand": "Cedar",
+ "category": "health",
+ "price": 1712.42,
+ "list_price": 3024.86,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 15013,
+ "stock": 841,
+ "seller_id": "s013",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Cedar Vitamin D3 Neo M112: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M112",
+  "weight_kg": 0.67,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "cedar",
+  "neo"
+ ]
+}

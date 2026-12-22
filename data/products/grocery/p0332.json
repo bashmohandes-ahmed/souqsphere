@@ -1,0 +1,29 @@
+{
+ "id": "p0332",
+ "sku": "SS-GRO-00332",
+ "name": "Zinc Protein Bars Turbo T431",
+ "brand": "Zinc",
+ "category": "grocery",
+ "price": 430.25,
+ "list_price": 681.8,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 24919,
+ "stock": 151,
+ "seller_id": "s082",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Zinc Protein Bars Turbo T431: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T431",
+  "weight_kg": 14.81,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "zinc",
+  "turbo"
+ ]
+}

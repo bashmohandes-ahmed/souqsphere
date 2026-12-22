@@ -1,0 +1,29 @@
+{
+ "id": "p1333",
+ "sku": "SS-HEA-01333",
+ "name": "BluePeak First Aid Kit Neo G532",
+ "brand": "BluePeak",
+ "category": "health",
+ "price": 1935.75,
+ "list_price": 3227.93,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 7240,
+ "stock": 749,
+ "seller_id": "s083",
+ "prime": false,
+ "emoji": "💊",
+ "description": "BluePeak First Aid Kit Neo G532: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G532",
+  "weight_kg": 1.17,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "bluepeak",
+  "neo"
+ ]
+}

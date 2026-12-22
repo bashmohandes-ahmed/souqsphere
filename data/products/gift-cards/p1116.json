@@ -1,0 +1,29 @@
+{
+ "id": "p1116",
+ "sku": "SS-GIF-01116",
+ "name": "Jade Gift Card $100 Air X315",
+ "brand": "Jade",
+ "category": "gift-cards",
+ "price": 584.42,
+ "list_price": 1084.29,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 26983,
+ "stock": 592,
+ "seller_id": "s116",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Jade Gift Card $100 Air X315: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X315",
+  "weight_kg": 6.24,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "jade",
+  "air"
+ ]
+}

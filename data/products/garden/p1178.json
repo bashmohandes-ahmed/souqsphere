@@ -1,0 +1,29 @@
+{
+ "id": "p1178",
+ "sku": "SS-GAR-01178",
+ "name": "Nomad Lawn Mower Smart H377",
+ "brand": "Nomad",
+ "category": "garden",
+ "price": 2230.71,
+ "list_price": 2662.16,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 13050,
+ "stock": 346,
+ "seller_id": "s178",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Nomad Lawn Mower Smart H377: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H377",
+  "weight_kg": 3.68,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "nomad",
+  "smart"
+ ]
+}

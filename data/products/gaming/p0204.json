@@ -1,0 +1,29 @@
+{
+ "id": "p0204",
+ "sku": "SS-GAM-00204",
+ "name": "Prism Gaming Controller Classic V303",
+ "brand": "Prism",
+ "category": "gaming",
+ "price": 1227.73,
+ "list_price": 2238.45,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 5297,
+ "stock": 329,
+ "seller_id": "s204",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Prism Gaming Controller Classic V303: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V303",
+  "weight_kg": 10.99,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "prism",
+  "classic"
+ ]
+}

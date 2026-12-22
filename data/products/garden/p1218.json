@@ -1,0 +1,29 @@
+{
+ "id": "p1218",
+ "sku": "SS-GAR-01218",
+ "name": "GlowLab Garden Hose Smart V417",
+ "brand": "GlowLab",
+ "category": "garden",
+ "price": 214.31,
+ "list_price": 334.62,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 26676,
+ "stock": 372,
+ "seller_id": "s218",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "GlowLab Garden Hose Smart V417: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V417",
+  "weight_kg": 12.12,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "glowlab",
+  "smart"
+ ]
+}

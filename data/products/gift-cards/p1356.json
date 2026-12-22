@@ -1,0 +1,29 @@
+{
+ "id": "p1356",
+ "sku": "SS-GIF-01356",
+ "name": "Harbor Gaming Credit Air D555",
+ "brand": "Harbor",
+ "category": "gift-cards",
+ "price": 1769.25,
+ "list_price": 2701.45,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 36660,
+ "stock": 87,
+ "seller_id": "s106",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Harbor Gaming Credit Air D555: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D555",
+  "weight_kg": 3.54,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "harbor",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0911",
+ "sku": "SS-FIT-00911",
+ "name": "TerraHome Kettlebell Deluxe A110",
+ "brand": "TerraHome",
+ "category": "fitness",
+ "price": 2305.14,
+ "list_price": 3017.86,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 10292,
+ "stock": 18,
+ "seller_id": "s161",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "TerraHome Kettlebell Deluxe A110: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A110",
+  "weight_kg": 6.31,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "terrahome",
+  "deluxe"
+ ]
+}

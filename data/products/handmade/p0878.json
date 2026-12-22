@@ -1,0 +1,29 @@
+{
+ "id": "p0878",
+ "sku": "SS-HAN-00878",
+ "name": "Aroma Ceramic Mug Smart T977",
+ "brand": "Aroma",
+ "category": "handmade",
+ "price": 1910.87,
+ "list_price": 2705.79,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 39875,
+ "stock": 246,
+ "seller_id": "s128",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Aroma Ceramic Mug Smart T977: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T977",
+  "weight_kg": 10.18,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "aroma",
+  "smart"
+ ]
+}

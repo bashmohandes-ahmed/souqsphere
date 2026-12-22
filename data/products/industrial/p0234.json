@@ -1,0 +1,29 @@
+{
+ "id": "p0234",
+ "sku": "SS-IND-00234",
+ "name": "Breeze Safety Helmet Edge Z333",
+ "brand": "Breeze",
+ "category": "industrial",
+ "price": 876.34,
+ "list_price": 1461.97,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 9682,
+ "stock": 241,
+ "seller_id": "s234",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Breeze Safety Helmet Edge Z333: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z333",
+  "weight_kg": 1.94,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "breeze",
+  "edge"
+ ]
+}

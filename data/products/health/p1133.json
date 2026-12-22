@@ -1,0 +1,29 @@
+{
+ "id": "p1133",
+ "sku": "SS-HEA-01133",
+ "name": "CraftHouse First Aid Kit Neo O332",
+ "brand": "CraftHouse",
+ "category": "health",
+ "price": 1228.22,
+ "list_price": 1919.33,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 3676,
+ "stock": 682,
+ "seller_id": "s133",
+ "prime": true,
+ "emoji": "💊",
+ "description": "CraftHouse First Aid Kit Neo O332: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O332",
+  "weight_kg": 6.56,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "crafthouse",
+  "neo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0178",
+ "sku": "SS-GAR-00178",
+ "name": "IronWorks Lawn Mower Smart V277",
+ "brand": "IronWorks",
+ "category": "garden",
+ "price": 1616.97,
+ "list_price": 2122.42,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 37985,
+ "stock": 373,
+ "seller_id": "s178",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "IronWorks Lawn Mower Smart V277: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V277",
+  "weight_kg": 13.21,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "ironworks",
+  "smart"
+ ]
+}

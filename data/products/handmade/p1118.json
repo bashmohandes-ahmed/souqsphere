@@ -1,0 +1,29 @@
+{
+ "id": "p1118",
+ "sku": "SS-HAN-01118",
+ "name": "Xylem Wooden Clock Smart Z317",
+ "brand": "Xylem",
+ "category": "handmade",
+ "price": 1115.46,
+ "list_price": 1459.55,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 20089,
+ "stock": 175,
+ "seller_id": "s118",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Xylem Wooden Clock Smart Z317: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z317",
+  "weight_kg": 14.23,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "xylem",
+  "smart"
+ ]
+}

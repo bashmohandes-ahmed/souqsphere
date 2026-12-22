@@ -1,0 +1,29 @@
+{
+ "id": "p0412",
+ "sku": "SS-GRO-00412",
+ "name": "Pulse Organic Coffee Turbo V511",
+ "brand": "Pulse",
+ "category": "grocery",
+ "price": 2119.58,
+ "list_price": 3403.36,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 2079,
+ "stock": 95,
+ "seller_id": "s162",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Pulse Organic Coffee Turbo V511: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V511",
+  "weight_kg": 7.35,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "pulse",
+  "turbo"
+ ]
+}

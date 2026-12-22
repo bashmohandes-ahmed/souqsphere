@@ -1,0 +1,29 @@
+{
+ "id": "p1036",
+ "sku": "SS-GIF-01036",
+ "name": "Velvet Gift Card $25 Air V235",
+ "brand": "Velvet",
+ "category": "gift-cards",
+ "price": 840.4,
+ "list_price": 1073.21,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 42886,
+ "stock": 598,
+ "seller_id": "s036",
+ "prime": false,
+ "emoji": "🎁",
+ "description": "Velvet Gift Card $25 Air V235: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V235",
+  "weight_kg": 7.1,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gift-cards",
+  "velvet",
+  "air"
+ ]
+}

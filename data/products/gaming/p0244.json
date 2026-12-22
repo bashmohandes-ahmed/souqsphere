@@ -1,0 +1,29 @@
+{
+ "id": "p0244",
+ "sku": "SS-GAM-00244",
+ "name": "Lagoon VR Headset Classic J343",
+ "brand": "Lagoon",
+ "category": "gaming",
+ "price": 435.35,
+ "list_price": 548.79,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 28800,
+ "stock": 536,
+ "seller_id": "s244",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Lagoon VR Headset Classic J343: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J343",
+  "weight_kg": 9.46,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "lagoon",
+  "classic"
+ ]
+}

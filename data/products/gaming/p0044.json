@@ -1,0 +1,29 @@
+{
+ "id": "p0044",
+ "sku": "SS-GAM-00044",
+ "name": "Lotus VR Headset Classic R143",
+ "brand": "Lotus",
+ "category": "gaming",
+ "price": 130.05,
+ "list_price": 189.26,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 34810,
+ "stock": 161,
+ "seller_id": "s044",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Lotus VR Headset Classic R143: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R143",
+  "weight_kg": 1.12,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "lotus",
+  "classic"
+ ]
+}

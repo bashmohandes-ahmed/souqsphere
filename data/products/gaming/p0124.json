@@ -1,0 +1,29 @@
+{
+ "id": "p0124",
+ "sku": "SS-GAM-00124",
+ "name": "AeroSound RGB Mouse Classic T223",
+ "brand": "AeroSound",
+ "category": "gaming",
+ "price": 319.93,
+ "list_price": 572.1,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 806,
+ "stock": 587,
+ "seller_id": "s124",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "AeroSound RGB Mouse Classic T223: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T223",
+  "weight_kg": 5.19,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "aerosound",
+  "classic"
+ ]
+}

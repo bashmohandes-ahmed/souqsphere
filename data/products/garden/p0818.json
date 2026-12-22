@@ -1,0 +1,29 @@
+{
+ "id": "p0818",
+ "sku": "SS-GAR-00818",
+ "name": "Lotus Garden Hose Smart L917",
+ "brand": "Lotus",
+ "category": "garden",
+ "price": 1278.04,
+ "list_price": 2183.57,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 5141,
+ "stock": 390,
+ "seller_id": "s068",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Lotus Garden Hose Smart L917: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L917",
+  "weight_kg": 11.08,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "lotus",
+  "smart"
+ ]
+}

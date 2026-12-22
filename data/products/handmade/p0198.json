@@ -1,0 +1,29 @@
+{
+ "id": "p0198",
+ "sku": "SS-HAN-00198",
+ "name": "UrbanNest Leather Journal Smart P297",
+ "brand": "UrbanNest",
+ "category": "handmade",
+ "price": 365.84,
+ "list_price": 424.55,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 11438,
+ "stock": 112,
+ "seller_id": "s198",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "UrbanNest Leather Journal Smart P297: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P297",
+  "weight_kg": 11.93,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "urbannest",
+  "smart"
+ ]
+}

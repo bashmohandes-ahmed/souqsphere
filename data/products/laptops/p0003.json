@@ -1,0 +1,29 @@
+{
+ "id": "p0003",
+ "sku": "SS-LAP-00003",
+ "name": "TitanGear Ultrabook Plus C102",
+ "brand": "TitanGear",
+ "category": "laptops",
+ "price": 550.28,
+ "list_price": 814.17,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 13034,
+ "stock": 733,
+ "seller_id": "s003",
+ "prime": true,
+ "emoji": "💻",
+ "description": "TitanGear Ultrabook Plus C102: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C102",
+  "weight_kg": 11.73,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "titangear",
+  "plus"
+ ]
+}

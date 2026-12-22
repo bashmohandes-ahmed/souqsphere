@@ -1,0 +1,29 @@
+{
+ "id": "p1474",
+ "sku": "SS-IND-01474",
+ "name": "Vapor Industrial Fan Edge R673",
+ "brand": "Vapor",
+ "category": "industrial",
+ "price": 955.6,
+ "list_price": 1609.29,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 25999,
+ "stock": 38,
+ "seller_id": "s224",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Vapor Industrial Fan Edge R673: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R673",
+  "weight_kg": 0.29,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "vapor",
+  "edge"
+ ]
+}

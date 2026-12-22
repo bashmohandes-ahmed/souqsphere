@@ -1,0 +1,29 @@
+{
+ "id": "p1151",
+ "sku": "SS-FIT-01151",
+ "name": "Wave Foam Roller Deluxe G350",
+ "brand": "Wave",
+ "category": "fitness",
+ "price": 1882.05,
+ "list_price": 2845.95,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 44893,
+ "stock": 819,
+ "seller_id": "s151",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Wave Foam Roller Deluxe G350: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G350",
+  "weight_kg": 5.49,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "wave",
+  "deluxe"
+ ]
+}

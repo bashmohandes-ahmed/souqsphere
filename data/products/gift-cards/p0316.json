@@ -1,0 +1,29 @@
+{
+ "id": "p0316",
+ "sku": "SS-GIF-00316",
+ "name": "Zephyr Gift Card $100 Air D415",
+ "brand": "Zephyr",
+ "category": "gift-cards",
+ "price": 624.18,
+ "list_price": 1114.48,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 21461,
+ "stock": 591,
+ "seller_id": "s066",
+ "prime": false,
+ "emoji": "🎁",
+ "description": "Zephyr Gift Card $100 Air D415: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D415",
+  "weight_kg": 13.01,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gift-cards",
+  "zephyr",
+  "air"
+ ]
+}

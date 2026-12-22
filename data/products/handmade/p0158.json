@@ -1,0 +1,29 @@
+{
+ "id": "p0158",
+ "sku": "SS-HAN-00158",
+ "name": "Lagoon Knitted Blanket Smart B257",
+ "brand": "Lagoon",
+ "category": "handmade",
+ "price": 2470.1,
+ "list_price": 4257.3,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 9971,
+ "stock": 507,
+ "seller_id": "s158",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Lagoon Knitted Blanket Smart B257: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B257",
+  "weight_kg": 17.37,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "lagoon",
+  "smart"
+ ]
+}

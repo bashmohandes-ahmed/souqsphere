@@ -1,0 +1,29 @@
+{
+ "id": "p1418",
+ "sku": "SS-GAR-01418",
+ "name": "Frost Garden Hose Smart N617",
+ "brand": "Frost",
+ "category": "garden",
+ "price": 266.48,
+ "list_price": 478.25,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 32504,
+ "stock": 224,
+ "seller_id": "s168",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Frost Garden Hose Smart N617: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N617",
+  "weight_kg": 16.57,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "frost",
+  "smart"
+ ]
+}

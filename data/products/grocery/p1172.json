@@ -1,0 +1,29 @@
+{
+ "id": "p1172",
+ "sku": "SS-GRO-01172",
+ "name": "Willow Spice Set Turbo B371",
+ "brand": "Willow",
+ "category": "grocery",
+ "price": 343.96,
+ "list_price": 584.02,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 36515,
+ "stock": 739,
+ "seller_id": "s172",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Willow Spice Set Turbo B371: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B371",
+  "weight_kg": 0.83,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "willow",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0754",
+ "sku": "SS-IND-00754",
+ "name": "Harbor Air Compressor Edge Z853",
+ "brand": "Harbor",
+ "category": "industrial",
+ "price": 865.5,
+ "list_price": 1491.91,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 435,
+ "stock": 513,
+ "seller_id": "s004",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Harbor Air Compressor Edge Z853: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z853",
+  "weight_kg": 15.89,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "harbor",
+  "edge"
+ ]
+}

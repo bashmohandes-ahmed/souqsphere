@@ -1,0 +1,29 @@
+{
+ "id": "p0996",
+ "sku": "SS-GIF-00996",
+ "name": "Dune Streaming Credit Air H195",
+ "brand": "Dune",
+ "category": "gift-cards",
+ "price": 524.34,
+ "list_price": 859.89,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 28534,
+ "stock": 580,
+ "seller_id": "s246",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Dune Streaming Credit Air H195: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H195",
+  "weight_kg": 14.19,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "dune",
+  "air"
+ ]
+}

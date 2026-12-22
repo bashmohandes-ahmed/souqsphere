@@ -1,0 +1,29 @@
+{
+ "id": "p0154",
+ "sku": "SS-IND-00154",
+ "name": "Pulse Air Compressor Edge X253",
+ "brand": "Pulse",
+ "category": "industrial",
+ "price": 710.39,
+ "list_price": 926.19,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43252,
+ "stock": 501,
+ "seller_id": "s154",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Pulse Air Compressor Edge X253: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X253",
+  "weight_kg": 15.59,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "pulse",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0564",
+ "sku": "SS-GAM-00564",
+ "name": "Pioneer Capture Card Classic R663",
+ "brand": "Pioneer",
+ "category": "gaming",
+ "price": 2354.16,
+ "list_price": 3263.47,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 19779,
+ "stock": 330,
+ "seller_id": "s064",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Pioneer Capture Card Classic R663: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R663",
+  "weight_kg": 2.54,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "pioneer",
+  "classic"
+ ]
+}

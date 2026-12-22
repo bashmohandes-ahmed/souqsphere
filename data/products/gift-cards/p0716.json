@@ -1,0 +1,29 @@
+{
+ "id": "p0716",
+ "sku": "SS-GIF-00716",
+ "name": "Skyline Gift Card $100 Air N815",
+ "brand": "Skyline",
+ "category": "gift-cards",
+ "price": 2369.84,
+ "list_price": 2825.53,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 35259,
+ "stock": 546,
+ "seller_id": "s216",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Skyline Gift Card $100 Air N815: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N815",
+  "weight_kg": 0.23,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "skyline",
+  "air"
+ ]
+}

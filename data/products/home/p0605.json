@@ -1,0 +1,29 @@
+{
+ "id": "p0605",
+ "sku": "SS-HOM-00605",
+ "name": "TitanGear Air Fryer Eco G704",
+ "brand": "TitanGear",
+ "category": "home",
+ "price": 676.93,
+ "list_price": 950.58,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 12319,
+ "stock": 452,
+ "seller_id": "s105",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "TitanGear Air Fryer Eco G704: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G704",
+  "weight_kg": 3.88,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "titangear",
+  "eco"
+ ]
+}

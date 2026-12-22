@@ -1,0 +1,29 @@
+{
+ "id": "p0585",
+ "sku": "SS-FUR-00585",
+ "name": "Quartz Bed Frame Eco M684",
+ "brand": "Quartz",
+ "category": "furniture",
+ "price": 1179.53,
+ "list_price": 2135.71,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 42068,
+ "stock": 557,
+ "seller_id": "s085",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Quartz Bed Frame Eco M684: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M684",
+  "weight_kg": 7.04,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "furniture",
+  "quartz",
+  "eco"
+ ]
+}

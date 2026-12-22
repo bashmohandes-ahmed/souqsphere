@@ -1,0 +1,29 @@
+{
+ "id": "p0714",
+ "sku": "SS-IND-00714",
+ "name": "UrbanNest Workbench Edge L813",
+ "brand": "UrbanNest",
+ "category": "industrial",
+ "price": 1810.59,
+ "list_price": 1939.14,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 24576,
+ "stock": 526,
+ "seller_id": "s214",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "UrbanNest Workbench Edge L813: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L813",
+  "weight_kg": 14.47,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "urbannest",
+  "edge"
+ ]
+}

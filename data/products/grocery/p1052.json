@@ -1,0 +1,29 @@
+{
+ "id": "p1052",
+ "sku": "SS-GRO-01052",
+ "name": "Ridge Olive Oil Turbo L251",
+ "brand": "Ridge",
+ "category": "grocery",
+ "price": 980.97,
+ "list_price": 1033.11,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 32160,
+ "stock": 489,
+ "seller_id": "s052",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Ridge Olive Oil Turbo L251: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L251",
+  "weight_kg": 7.91,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "ridge",
+  "turbo"
+ ]
+}

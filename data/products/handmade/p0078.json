@@ -1,0 +1,29 @@
+{
+ "id": "p0078",
+ "sku": "SS-HAN-00078",
+ "name": "Oasis Ceramic Mug Smart Z177",
+ "brand": "Oasis",
+ "category": "handmade",
+ "price": 2252.54,
+ "list_price": 3889.28,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 5560,
+ "stock": 290,
+ "seller_id": "s078",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Oasis Ceramic Mug Smart Z177: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z177",
+  "weight_kg": 9.33,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "oasis",
+  "smart"
+ ]
+}

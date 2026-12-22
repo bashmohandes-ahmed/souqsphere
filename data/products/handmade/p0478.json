@@ -1,0 +1,29 @@
+{
+ "id": "p0478",
+ "sku": "SS-HAN-00478",
+ "name": "Pioneer Ceramic Mug Smart J577",
+ "brand": "Pioneer",
+ "category": "handmade",
+ "price": 2406.15,
+ "list_price": 4133.37,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 18177,
+ "stock": 887,
+ "seller_id": "s228",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Pioneer Ceramic Mug Smart J577: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J577",
+  "weight_kg": 11.84,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "pioneer",
+  "smart"
+ ]
+}

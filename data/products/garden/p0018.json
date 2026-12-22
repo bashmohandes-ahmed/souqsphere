@@ -1,0 +1,29 @@
+{
+ "id": "p0018",
+ "sku": "SS-GAR-00018",
+ "name": "Aroma Garden Hose Smart R117",
+ "brand": "Aroma",
+ "category": "garden",
+ "price": 122.5,
+ "list_price": 140.04,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 44599,
+ "stock": 432,
+ "seller_id": "s018",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Aroma Garden Hose Smart R117: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R117",
+  "weight_kg": 10.78,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "aroma",
+  "smart"
+ ]
+}

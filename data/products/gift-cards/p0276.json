@@ -1,0 +1,29 @@
+{
+ "id": "p0276",
+ "sku": "SS-GIF-00276",
+ "name": "Aroma Gift Card $50 Air P375",
+ "brand": "Aroma",
+ "category": "gift-cards",
+ "price": 1456.26,
+ "list_price": 2465.71,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 23091,
+ "stock": 559,
+ "seller_id": "s026",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Aroma Gift Card $50 Air P375: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P375",
+  "weight_kg": 6.16,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "aroma",
+  "air"
+ ]
+}

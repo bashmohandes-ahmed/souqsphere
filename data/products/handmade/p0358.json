@@ -1,0 +1,29 @@
+{
+ "id": "p0358",
+ "sku": "SS-HAN-00358",
+ "name": "GlowLab Knitted Blanket Smart T457",
+ "brand": "GlowLab",
+ "category": "handmade",
+ "price": 242.88,
+ "list_price": 457.69,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 16259,
+ "stock": 6,
+ "seller_id": "s108",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "GlowLab Knitted Blanket Smart T457: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T457",
+  "weight_kg": 4.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "glowlab",
+  "smart"
+ ]
+}

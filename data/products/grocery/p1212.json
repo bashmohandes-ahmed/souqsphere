@@ -1,0 +1,29 @@
+{
+ "id": "p1212",
+ "sku": "SS-GRO-01212",
+ "name": "Tundra Organic Coffee Turbo P411",
+ "brand": "Tundra",
+ "category": "grocery",
+ "price": 1090.85,
+ "list_price": 1440.85,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 4225,
+ "stock": 649,
+ "seller_id": "s212",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Tundra Organic Coffee Turbo P411: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P411",
+  "weight_kg": 3.74,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "tundra",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0053",
+ "sku": "SS-HEA-00053",
+ "name": "Crystal Blood Pressure Monitor Neo A152",
+ "brand": "Crystal",
+ "category": "health",
+ "price": 2042.86,
+ "list_price": 2664.85,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 8803,
+ "stock": 270,
+ "seller_id": "s053",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Crystal Blood Pressure Monitor Neo A152: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A152",
+  "weight_kg": 2.17,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "crystal",
+  "neo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1292",
+ "sku": "SS-GRO-01292",
+ "name": "VoltEdge Honey Jar Turbo R491",
+ "brand": "VoltEdge",
+ "category": "grocery",
+ "price": 2425.48,
+ "list_price": 4317.74,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 42511,
+ "stock": 148,
+ "seller_id": "s042",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "VoltEdge Honey Jar Turbo R491: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R491",
+  "weight_kg": 11.73,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "voltedge",
+  "turbo"
+ ]
+}

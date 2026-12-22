@@ -1,0 +1,29 @@
+{
+ "id": "p1438",
+ "sku": "SS-HAN-01438",
+ "name": "Breeze Handwoven Rug Smart H637",
+ "brand": "Breeze",
+ "category": "handmade",
+ "price": 938.02,
+ "list_price": 1423.89,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 5509,
+ "stock": 302,
+ "seller_id": "s188",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Breeze Handwoven Rug Smart H637: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H637",
+  "weight_kg": 8.06,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "breeze",
+  "smart"
+ ]
+}

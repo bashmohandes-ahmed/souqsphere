@@ -1,0 +1,29 @@
+{
+ "id": "p1492",
+ "sku": "SS-GRO-01492",
+ "name": "Nebula Honey Jar Turbo J691",
+ "brand": "Nebula",
+ "category": "grocery",
+ "price": 1741.61,
+ "list_price": 2832.23,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 45466,
+ "stock": 136,
+ "seller_id": "s242",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Nebula Honey Jar Turbo J691: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J691",
+  "weight_kg": 6.04,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "nebula",
+  "turbo"
+ ]
+}

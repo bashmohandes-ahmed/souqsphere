@@ -1,0 +1,29 @@
+{
+ "id": "p1341",
+ "sku": "SS-JEW-01341",
+ "name": "TerraHome Pearl Earrings Pro O540",
+ "brand": "TerraHome",
+ "category": "jewelry",
+ "price": 926.01,
+ "list_price": 1386.53,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 34012,
+ "stock": 797,
+ "seller_id": "s091",
+ "prime": true,
+ "emoji": "💎",
+ "description": "TerraHome Pearl Earrings Pro O540: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O540",
+  "weight_kg": 7.17,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "terrahome",
+  "pro"
+ ]
+}

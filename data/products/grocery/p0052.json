@@ -1,0 +1,29 @@
+{
+ "id": "p0052",
+ "sku": "SS-GRO-00052",
+ "name": "PureLeaf Olive Oil Turbo Z151",
+ "brand": "PureLeaf",
+ "category": "grocery",
+ "price": 1759.63,
+ "list_price": 2762.49,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 42861,
+ "stock": 541,
+ "seller_id": "s052",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "PureLeaf Olive Oil Turbo Z151: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z151",
+  "weight_kg": 0.24,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "pureleaf",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0674",
+ "sku": "SS-IND-00674",
+ "name": "Lagoon Industrial Fan Edge X773",
+ "brand": "Lagoon",
+ "category": "industrial",
+ "price": 260.98,
+ "list_price": 365.5,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 14,
+ "stock": 845,
+ "seller_id": "s174",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Lagoon Industrial Fan Edge X773: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X773",
+  "weight_kg": 1.73,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "lagoon",
+  "edge"
+ ]
+}

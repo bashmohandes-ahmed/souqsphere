@@ -1,0 +1,29 @@
+{
+ "id": "p1084",
+ "sku": "SS-GAM-01084",
+ "name": "PureLeaf Gaming Chair Classic R283",
+ "brand": "PureLeaf",
+ "category": "gaming",
+ "price": 2237.33,
+ "list_price": 3721.11,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 21365,
+ "stock": 429,
+ "seller_id": "s084",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "PureLeaf Gaming Chair Classic R283: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R283",
+  "weight_kg": 3.66,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "pureleaf",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0238",
+ "sku": "SS-HAN-00238",
+ "name": "Harbor Handwoven Rug Smart D337",
+ "brand": "Harbor",
+ "category": "handmade",
+ "price": 793.44,
+ "list_price": 1129.7,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 41381,
+ "stock": 310,
+ "seller_id": "s238",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Harbor Handwoven Rug Smart D337: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D337",
+  "weight_kg": 14.35,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "harbor",
+  "smart"
+ ]
+}

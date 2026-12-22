@@ -1,0 +1,29 @@
+{
+ "id": "p1332",
+ "sku": "SS-GRO-01332",
+ "name": "Frost Protein Bars Turbo F531",
+ "brand": "Frost",
+ "category": "grocery",
+ "price": 404.1,
+ "list_price": 433.89,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 38833,
+ "stock": 264,
+ "seller_id": "s082",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Frost Protein Bars Turbo F531: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F531",
+  "weight_kg": 4.42,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "frost",
+  "turbo"
+ ]
+}

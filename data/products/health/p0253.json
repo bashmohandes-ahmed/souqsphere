@@ -1,0 +1,29 @@
+{
+ "id": "p0253",
+ "sku": "SS-HEA-00253",
+ "name": "Onyx Blood Pressure Monitor Neo S352",
+ "brand": "Onyx",
+ "category": "health",
+ "price": 569.99,
+ "list_price": 665.14,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6631,
+ "stock": 519,
+ "seller_id": "s003",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Onyx Blood Pressure Monitor Neo S352: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S352",
+  "weight_kg": 13.9,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "onyx",
+  "neo"
+ ]
+}

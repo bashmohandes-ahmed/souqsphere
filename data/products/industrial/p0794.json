@@ -1,0 +1,29 @@
+{
+ "id": "p0794",
+ "sku": "SS-IND-00794",
+ "name": "Ridge Welding Mask Edge N893",
+ "brand": "Ridge",
+ "category": "industrial",
+ "price": 2154.88,
+ "list_price": 3145.42,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 25081,
+ "stock": 648,
+ "seller_id": "s044",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Ridge Welding Mask Edge N893: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N893",
+  "weight_kg": 14.22,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "ridge",
+  "edge"
+ ]
+}

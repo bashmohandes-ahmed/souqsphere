@@ -1,0 +1,29 @@
+{
+ "id": "p1158",
+ "sku": "SS-HAN-01158",
+ "name": "Lumina Knitted Blanket Smart N357",
+ "brand": "Lumina",
+ "category": "handmade",
+ "price": 1107.19,
+ "list_price": 2091.97,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 22419,
+ "stock": 176,
+ "seller_id": "s158",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Lumina Knitted Blanket Smart N357: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N357",
+  "weight_kg": 12.81,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "lumina",
+  "smart"
+ ]
+}

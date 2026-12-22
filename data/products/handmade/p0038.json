@@ -1,0 +1,29 @@
+{
+ "id": "p0038",
+ "sku": "SS-HAN-00038",
+ "name": "AeroSound Handwoven Rug Smart L137",
+ "brand": "AeroSound",
+ "category": "handmade",
+ "price": 193.0,
+ "list_price": 335.21,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 6419,
+ "stock": 51,
+ "seller_id": "s038",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "AeroSound Handwoven Rug Smart L137: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L137",
+  "weight_kg": 11.77,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "aerosound",
+  "smart"
+ ]
+}

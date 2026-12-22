@@ -1,0 +1,29 @@
+{
+ "id": "p1071",
+ "sku": "SS-FIT-01071",
+ "name": "AquaPure Resistance Bands Deluxe E270",
+ "brand": "AquaPure",
+ "category": "fitness",
+ "price": 162.67,
+ "list_price": 208.67,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 11016,
+ "stock": 713,
+ "seller_id": "s071",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "AquaPure Resistance Bands Deluxe E270: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E270",
+  "weight_kg": 6.72,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "aquapure",
+  "deluxe"
+ ]
+}

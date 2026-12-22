@@ -1,0 +1,29 @@
+{
+ "id": "p1141",
+ "sku": "SS-JEW-01141",
+ "name": "Marble Pearl Earrings Pro W340",
+ "brand": "Marble",
+ "category": "jewelry",
+ "price": 957.13,
+ "list_price": 1455.59,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 19794,
+ "stock": 854,
+ "seller_id": "s141",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Marble Pearl Earrings Pro W340: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W340",
+  "weight_kg": 10.58,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "marble",
+  "pro"
+ ]
+}

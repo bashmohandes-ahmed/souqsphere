@@ -1,0 +1,29 @@
+{
+ "id": "p0145",
+ "sku": "SS-FUR-00145",
+ "name": "Granite Office Desk Eco O244",
+ "brand": "Granite",
+ "category": "furniture",
+ "price": 1013.01,
+ "list_price": 1506.76,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 43103,
+ "stock": 890,
+ "seller_id": "s145",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Granite Office Desk Eco O244: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O244",
+  "weight_kg": 9.81,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "granite",
+  "eco"
+ ]
+}

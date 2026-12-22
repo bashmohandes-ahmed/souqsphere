@@ -1,0 +1,29 @@
+{
+ "id": "p1165",
+ "sku": "SS-HOM-01165",
+ "name": "Indigo LED Lamp Eco U364",
+ "brand": "Indigo",
+ "category": "home",
+ "price": 368.01,
+ "list_price": 619.83,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 37997,
+ "stock": 356,
+ "seller_id": "s165",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Indigo LED Lamp Eco U364: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U364",
+  "weight_kg": 6.4,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "indigo",
+  "eco"
+ ]
+}

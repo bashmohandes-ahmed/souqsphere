@@ -1,0 +1,29 @@
+{
+ "id": "p1156",
+ "sku": "SS-GIF-01156",
+ "name": "AeroSound Gaming Credit Air L355",
+ "brand": "AeroSound",
+ "category": "gift-cards",
+ "price": 1379.47,
+ "list_price": 2335.25,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 30181,
+ "stock": 78,
+ "seller_id": "s156",
+ "prime": false,
+ "emoji": "🎁",
+ "description": "AeroSound Gaming Credit Air L355: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L355",
+  "weight_kg": 2.19,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gift-cards",
+  "aerosound",
+  "air"
+ ]
+}

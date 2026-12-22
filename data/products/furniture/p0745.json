@@ -1,0 +1,29 @@
+{
+ "id": "p0745",
+ "sku": "SS-FUR-00745",
+ "name": "Sierra Office Desk Eco Q844",
+ "brand": "Sierra",
+ "category": "furniture",
+ "price": 230.83,
+ "list_price": 313.76,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 15658,
+ "stock": 868,
+ "seller_id": "s245",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Sierra Office Desk Eco Q844: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q844",
+  "weight_kg": 17.36,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "sierra",
+  "eco"
+ ]
+}

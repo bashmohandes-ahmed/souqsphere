@@ -1,0 +1,29 @@
+{
+ "id": "p0434",
+ "sku": "SS-IND-00434",
+ "name": "Velvet Safety Helmet Edge R533",
+ "brand": "Velvet",
+ "category": "industrial",
+ "price": 764.81,
+ "list_price": 1419.87,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 40647,
+ "stock": 389,
+ "seller_id": "s184",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Velvet Safety Helmet Edge R533: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R533",
+  "weight_kg": 14.49,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "velvet",
+  "edge"
+ ]
+}

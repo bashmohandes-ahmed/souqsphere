@@ -1,0 +1,29 @@
+{
+ "id": "p0125",
+ "sku": "SS-HOM-00125",
+ "name": "AquaPure Ceramic Dinner Set Eco U224",
+ "brand": "AquaPure",
+ "category": "home",
+ "price": 1198.91,
+ "list_price": 1606.06,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 16549,
+ "stock": 882,
+ "seller_id": "s125",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "AquaPure Ceramic Dinner Set Eco U224: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U224",
+  "weight_kg": 8.65,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "aquapure",
+  "eco"
+ ]
+}

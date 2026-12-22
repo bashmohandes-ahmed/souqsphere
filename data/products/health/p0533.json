@@ -1,0 +1,29 @@
+{
+ "id": "p0533",
+ "sku": "SS-HEA-00533",
+ "name": "Summit First Aid Kit Neo M632",
+ "brand": "Summit",
+ "category": "health",
+ "price": 160.32,
+ "list_price": 258.61,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 19118,
+ "stock": 267,
+ "seller_id": "s033",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Summit First Aid Kit Neo M632: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M632",
+  "weight_kg": 15.33,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "summit",
+  "neo"
+ ]
+}

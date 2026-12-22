@@ -1,0 +1,29 @@
+{
+ "id": "p0305",
+ "sku": "SS-FUR-00305",
+ "name": "Indigo Bookshelf Eco S404",
+ "brand": "Indigo",
+ "category": "furniture",
+ "price": 2336.24,
+ "list_price": 2900.79,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 34009,
+ "stock": 290,
+ "seller_id": "s055",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Indigo Bookshelf Eco S404: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S404",
+  "weight_kg": 15.24,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "indigo",
+  "eco"
+ ]
+}

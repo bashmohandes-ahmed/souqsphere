@@ -1,0 +1,29 @@
+{
+ "id": "p0132",
+ "sku": "SS-GRO-00132",
+ "name": "Birch Protein Bars Turbo B231",
+ "brand": "Birch",
+ "category": "grocery",
+ "price": 1128.55,
+ "list_price": 1754.6,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 15173,
+ "stock": 295,
+ "seller_id": "s132",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Birch Protein Bars Turbo B231: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B231",
+  "weight_kg": 12.75,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "birch",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1394",
+ "sku": "SS-IND-01394",
+ "name": "Aroma Welding Mask Edge P593",
+ "brand": "Aroma",
+ "category": "industrial",
+ "price": 1626.17,
+ "list_price": 2887.72,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 26668,
+ "stock": 280,
+ "seller_id": "s144",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Aroma Welding Mask Edge P593: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P593",
+  "weight_kg": 2.28,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "aroma",
+  "edge"
+ ]
+}

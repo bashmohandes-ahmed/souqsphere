@@ -1,0 +1,29 @@
+{
+ "id": "p0465",
+ "sku": "SS-FUR-00465",
+ "name": "Kite Oak Dining Table Eco W564",
+ "brand": "Kite",
+ "category": "furniture",
+ "price": 471.62,
+ "list_price": 832.73,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 23532,
+ "stock": 9,
+ "seller_id": "s215",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Kite Oak Dining Table Eco W564: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W564",
+  "weight_kg": 8.77,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "furniture",
+  "kite",
+  "eco"
+ ]
+}

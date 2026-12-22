@@ -1,0 +1,29 @@
+{
+ "id": "p1378",
+ "sku": "SS-GAR-01378",
+ "name": "VoltEdge Lawn Mower Smart Z577",
+ "brand": "VoltEdge",
+ "category": "garden",
+ "price": 1770.14,
+ "list_price": 2269.43,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 21081,
+ "stock": 349,
+ "seller_id": "s128",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "VoltEdge Lawn Mower Smart Z577: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z577",
+  "weight_kg": 3.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "voltedge",
+  "smart"
+ ]
+}

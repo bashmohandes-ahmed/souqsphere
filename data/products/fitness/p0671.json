@@ -1,0 +1,29 @@
+{
+ "id": "p0671",
+ "sku": "SS-FIT-00671",
+ "name": "Quartz Resistance Bands Deluxe U770",
+ "brand": "Quartz",
+ "category": "fitness",
+ "price": 804.65,
+ "list_price": 1071.2,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 33225,
+ "stock": 228,
+ "seller_id": "s171",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Quartz Resistance Bands Deluxe U770: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U770",
+  "weight_kg": 9.95,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "quartz",
+  "deluxe"
+ ]
+}

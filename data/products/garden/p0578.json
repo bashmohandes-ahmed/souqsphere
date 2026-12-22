@@ -1,0 +1,29 @@
+{
+ "id": "p0578",
+ "sku": "SS-GAR-00578",
+ "name": "Breeze Lawn Mower Smart F677",
+ "brand": "Breeze",
+ "category": "garden",
+ "price": 1369.33,
+ "list_price": 2483.15,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 38933,
+ "stock": 628,
+ "seller_id": "s078",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Breeze Lawn Mower Smart F677: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F677",
+  "weight_kg": 16.09,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "breeze",
+  "smart"
+ ]
+}

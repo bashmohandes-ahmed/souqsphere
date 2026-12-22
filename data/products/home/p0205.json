@@ -1,0 +1,29 @@
+{
+ "id": "p0205",
+ "sku": "SS-HOM-00205",
+ "name": "Wave Air Fryer Eco W304",
+ "brand": "Wave",
+ "category": "home",
+ "price": 168.8,
+ "list_price": 216.7,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35940,
+ "stock": 729,
+ "seller_id": "s205",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Wave Air Fryer Eco W304: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W304",
+  "weight_kg": 5.92,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "wave",
+  "eco"
+ ]
+}

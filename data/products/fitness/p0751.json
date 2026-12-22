@@ -1,0 +1,29 @@
+{
+ "id": "p0751",
+ "sku": "SS-FIT-00751",
+ "name": "FlexFit Foam Roller Deluxe W850",
+ "brand": "FlexFit",
+ "category": "fitness",
+ "price": 1305.3,
+ "list_price": 2291.06,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 17259,
+ "stock": 592,
+ "seller_id": "s001",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "FlexFit Foam Roller Deluxe W850: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W850",
+  "weight_kg": 9.84,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "flexfit",
+  "deluxe"
+ ]
+}

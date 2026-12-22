@@ -1,0 +1,29 @@
+{
+ "id": "p0718",
+ "sku": "SS-HAN-00718",
+ "name": "Nebula Wooden Clock Smart P817",
+ "brand": "Nebula",
+ "category": "handmade",
+ "price": 517.71,
+ "list_price": 908.29,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 28526,
+ "stock": 662,
+ "seller_id": "s218",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Nebula Wooden Clock Smart P817: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P817",
+  "weight_kg": 14.72,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "nebula",
+  "smart"
+ ]
+}

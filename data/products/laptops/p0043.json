@@ -1,0 +1,29 @@
+{
+ "id": "p0043",
+ "sku": "SS-LAP-00043",
+ "name": "BluePeak Gaming Laptop Plus Q142",
+ "brand": "BluePeak",
+ "category": "laptops",
+ "price": 547.94,
+ "list_price": 602.58,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 3997,
+ "stock": 765,
+ "seller_id": "s043",
+ "prime": false,
+ "emoji": "💻",
+ "description": "BluePeak Gaming Laptop Plus Q142: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q142",
+  "weight_kg": 5.71,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "bluepeak",
+  "plus"
+ ]
+}

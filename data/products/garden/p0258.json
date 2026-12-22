@@ -1,0 +1,29 @@
+{
+ "id": "p0258",
+ "sku": "SS-GAR-00258",
+ "name": "Xylem Pruning Shears Smart X357",
+ "brand": "Xylem",
+ "category": "garden",
+ "price": 776.81,
+ "list_price": 1349.58,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 12718,
+ "stock": 376,
+ "seller_id": "s008",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Xylem Pruning Shears Smart X357: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X357",
+  "weight_kg": 12.24,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "xylem",
+  "smart"
+ ]
+}

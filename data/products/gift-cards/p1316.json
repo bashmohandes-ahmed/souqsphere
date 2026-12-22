@@ -1,0 +1,29 @@
+{
+ "id": "p1316",
+ "sku": "SS-GIF-01316",
+ "name": "UrbanNest Gift Card $100 Air P515",
+ "brand": "UrbanNest",
+ "category": "gift-cards",
+ "price": 1266.7,
+ "list_price": 2118.77,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 42410,
+ "stock": 372,
+ "seller_id": "s066",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "UrbanNest Gift Card $100 Air P515: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P515",
+  "weight_kg": 6.09,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "urbannest",
+  "air"
+ ]
+}

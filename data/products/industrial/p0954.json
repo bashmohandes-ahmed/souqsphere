@@ -1,0 +1,29 @@
+{
+ "id": "p0954",
+ "sku": "SS-IND-00954",
+ "name": "Tundra Air Compressor Edge R153",
+ "brand": "Tundra",
+ "category": "industrial",
+ "price": 340.55,
+ "list_price": 558.65,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 34543,
+ "stock": 423,
+ "seller_id": "s204",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Tundra Air Compressor Edge R153: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R153",
+  "weight_kg": 9.49,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "tundra",
+  "edge"
+ ]
+}

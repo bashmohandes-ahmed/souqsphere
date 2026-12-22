@@ -1,0 +1,29 @@
+{
+ "id": "p0225",
+ "sku": "SS-FUR-00225",
+ "name": "Crystal Sofa 3-Seater Eco Q324",
+ "brand": "Crystal",
+ "category": "furniture",
+ "price": 2460.21,
+ "list_price": 2697.78,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 13846,
+ "stock": 785,
+ "seller_id": "s225",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Crystal Sofa 3-Seater Eco Q324: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q324",
+  "weight_kg": 2.56,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "furniture",
+  "crystal",
+  "eco"
+ ]
+}

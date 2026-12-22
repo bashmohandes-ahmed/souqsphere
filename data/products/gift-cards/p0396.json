@@ -1,0 +1,29 @@
+{
+ "id": "p0396",
+ "sku": "SS-GIF-00396",
+ "name": "PureLeaf Streaming Credit Air F495",
+ "brand": "PureLeaf",
+ "category": "gift-cards",
+ "price": 1167.82,
+ "list_price": 1870.16,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 23572,
+ "stock": 525,
+ "seller_id": "s146",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "PureLeaf Streaming Credit Air F495: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F495",
+  "weight_kg": 15.9,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "pureleaf",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0938",
+ "sku": "SS-GAR-00938",
+ "name": "Oasis Planter Set Smart B137",
+ "brand": "Oasis",
+ "category": "garden",
+ "price": 2239.11,
+ "list_price": 4030.77,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 21241,
+ "stock": 708,
+ "seller_id": "s188",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Oasis Planter Set Smart B137: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B137",
+  "weight_kg": 11.71,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "oasis",
+  "smart"
+ ]
+}

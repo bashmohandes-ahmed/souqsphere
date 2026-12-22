@@ -1,0 +1,29 @@
+{
+ "id": "p1412",
+ "sku": "SS-GRO-01412",
+ "name": "Raven Organic Coffee Turbo H611",
+ "brand": "Raven",
+ "category": "grocery",
+ "price": 1630.35,
+ "list_price": 2207.63,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 35467,
+ "stock": 794,
+ "seller_id": "s162",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Raven Organic Coffee Turbo H611: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H611",
+  "weight_kg": 2.71,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "raven",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0653",
+ "sku": "SS-HEA-00653",
+ "name": "TerraHome Blood Pressure Monitor Neo C752",
+ "brand": "TerraHome",
+ "category": "health",
+ "price": 36.79,
+ "list_price": 41.41,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 37630,
+ "stock": 685,
+ "seller_id": "s153",
+ "prime": true,
+ "emoji": "💊",
+ "description": "TerraHome Blood Pressure Monitor Neo C752: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C752",
+  "weight_kg": 8.94,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "terrahome",
+  "neo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0284",
+ "sku": "SS-GAM-00284",
+ "name": "UrbanNest Gaming Chair Classic X383",
+ "brand": "UrbanNest",
+ "category": "gaming",
+ "price": 1818.34,
+ "list_price": 2031.25,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 11829,
+ "stock": 558,
+ "seller_id": "s034",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "UrbanNest Gaming Chair Classic X383: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X383",
+  "weight_kg": 5.36,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "urbannest",
+  "classic"
+ ]
+}

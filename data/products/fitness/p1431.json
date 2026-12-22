@@ -1,0 +1,29 @@
+{
+ "id": "p1431",
+ "sku": "SS-FIT-01431",
+ "name": "SilkRoad Treadmill Deluxe A630",
+ "brand": "SilkRoad",
+ "category": "fitness",
+ "price": 621.44,
+ "list_price": 985.01,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 8290,
+ "stock": 871,
+ "seller_id": "s181",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "SilkRoad Treadmill Deluxe A630: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A630",
+  "weight_kg": 9.2,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "silkroad",
+  "deluxe"
+ ]
+}

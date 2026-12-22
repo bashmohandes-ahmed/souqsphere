@@ -1,0 +1,29 @@
+{
+ "id": "p0438",
+ "sku": "SS-HAN-00438",
+ "name": "Tundra Handwoven Rug Smart V537",
+ "brand": "Tundra",
+ "category": "handmade",
+ "price": 817.75,
+ "list_price": 1053.47,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 23924,
+ "stock": 116,
+ "seller_id": "s188",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Tundra Handwoven Rug Smart V537: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V537",
+  "weight_kg": 16.78,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "tundra",
+  "smart"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0518",
+ "sku": "SS-HAN-00518",
+ "name": "VoltEdge Wooden Clock Smart X617",
+ "brand": "VoltEdge",
+ "category": "handmade",
+ "price": 1436.33,
+ "list_price": 2390.57,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 33349,
+ "stock": 2,
+ "seller_id": "s018",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "VoltEdge Wooden Clock Smart X617: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X617",
+  "weight_kg": 0.89,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "voltedge",
+  "smart"
+ ]
+}

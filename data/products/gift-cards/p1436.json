@@ -1,0 +1,29 @@
+{
+ "id": "p1436",
+ "sku": "SS-GIF-01436",
+ "name": "Nomad Gift Card $25 Air F635",
+ "brand": "Nomad",
+ "category": "gift-cards",
+ "price": 1461.45,
+ "list_price": 1579.99,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 13306,
+ "stock": 462,
+ "seller_id": "s186",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Nomad Gift Card $25 Air F635: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F635",
+  "weight_kg": 15.55,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "nomad",
+  "air"
+ ]
+}

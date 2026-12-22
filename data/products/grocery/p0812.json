@@ -1,0 +1,29 @@
+{
+ "id": "p0812",
+ "sku": "SS-GRO-00812",
+ "name": "AeroSound Organic Coffee Turbo F911",
+ "brand": "AeroSound",
+ "category": "grocery",
+ "price": 445.45,
+ "list_price": 656.89,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 41333,
+ "stock": 529,
+ "seller_id": "s062",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "AeroSound Organic Coffee Turbo F911: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F911",
+  "weight_kg": 9.66,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "aerosound",
+  "turbo"
+ ]
+}

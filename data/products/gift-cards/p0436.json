@@ -1,0 +1,29 @@
+{
+ "id": "p0436",
+ "sku": "SS-GIF-00436",
+ "name": "IronWorks Gift Card $25 Air T535",
+ "brand": "IronWorks",
+ "category": "gift-cards",
+ "price": 804.73,
+ "list_price": 1492.92,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 20593,
+ "stock": 181,
+ "seller_id": "s186",
+ "prime": false,
+ "emoji": "🎁",
+ "description": "IronWorks Gift Card $25 Air T535: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T535",
+  "weight_kg": 17.37,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gift-cards",
+  "ironworks",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0181",
+ "sku": "SS-JEW-00181",
+ "name": "Amber Charm Pendant Pro Y280",
+ "brand": "Amber",
+ "category": "jewelry",
+ "price": 2284.64,
+ "list_price": 4232.43,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 19345,
+ "stock": 764,
+ "seller_id": "s181",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Amber Charm Pendant Pro Y280: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y280",
+  "weight_kg": 15.68,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "amber",
+  "pro"
+ ]
+}

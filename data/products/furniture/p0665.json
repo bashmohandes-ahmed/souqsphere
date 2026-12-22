@@ -1,0 +1,29 @@
+{
+ "id": "p0665",
+ "sku": "SS-FUR-00665",
+ "name": "FlexFit Oak Dining Table Eco O764",
+ "brand": "FlexFit",
+ "category": "furniture",
+ "price": 1030.74,
+ "list_price": 1122.55,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 20596,
+ "stock": 12,
+ "seller_id": "s165",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "FlexFit Oak Dining Table Eco O764: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O764",
+  "weight_kg": 12.71,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "flexfit",
+  "eco"
+ ]
+}

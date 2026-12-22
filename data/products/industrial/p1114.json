@@ -1,0 +1,29 @@
+{
+ "id": "p1114",
+ "sku": "SS-IND-01114",
+ "name": "Vista Workbench Edge V313",
+ "brand": "Vista",
+ "category": "industrial",
+ "price": 61.58,
+ "list_price": 86.46,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 8655,
+ "stock": 485,
+ "seller_id": "s114",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Vista Workbench Edge V313: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V313",
+  "weight_kg": 6.31,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "vista",
+  "edge"
+ ]
+}

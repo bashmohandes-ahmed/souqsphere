@@ -1,0 +1,29 @@
+{
+ "id": "p1391",
+ "sku": "SS-FIT-01391",
+ "name": "CraftHouse Pull-Up Bar Deluxe M590",
+ "brand": "CraftHouse",
+ "category": "fitness",
+ "price": 322.8,
+ "list_price": 595.09,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 34283,
+ "stock": 746,
+ "seller_id": "s141",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "CraftHouse Pull-Up Bar Deluxe M590: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M590",
+  "weight_kg": 14.1,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "crafthouse",
+  "deluxe"
+ ]
+}

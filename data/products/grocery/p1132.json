@@ -1,0 +1,29 @@
+{
+ "id": "p1132",
+ "sku": "SS-GRO-01132",
+ "name": "GlowLab Protein Bars Turbo N331",
+ "brand": "GlowLab",
+ "category": "grocery",
+ "price": 1347.8,
+ "list_price": 1925.52,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 5729,
+ "stock": 524,
+ "seller_id": "s132",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "GlowLab Protein Bars Turbo N331: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N331",
+  "weight_kg": 7.16,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "glowlab",
+  "turbo"
+ ]
+}

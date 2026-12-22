@@ -1,0 +1,29 @@
+{
+ "id": "p0194",
+ "sku": "SS-IND-00194",
+ "name": "Flora Welding Mask Edge L293",
+ "brand": "Flora",
+ "category": "industrial",
+ "price": 2371.83,
+ "list_price": 4152.04,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 13903,
+ "stock": 657,
+ "seller_id": "s194",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Flora Welding Mask Edge L293: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L293",
+  "weight_kg": 11.55,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "flora",
+  "edge"
+ ]
+}

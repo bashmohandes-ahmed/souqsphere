@@ -1,0 +1,29 @@
+{
+ "id": "p0773",
+ "sku": "SS-HEA-00773",
+ "name": "Quest Electric Toothbrush Neo S872",
+ "brand": "Quest",
+ "category": "health",
+ "price": 1301.28,
+ "list_price": 1781.16,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 20705,
+ "stock": 418,
+ "seller_id": "s023",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Quest Electric Toothbrush Neo S872: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S872",
+  "weight_kg": 6.58,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "quest",
+  "neo"
+ ]
+}

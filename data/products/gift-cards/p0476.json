@@ -1,0 +1,29 @@
+{
+ "id": "p0476",
+ "sku": "SS-GIF-00476",
+ "name": "Birch Gift Card $50 Air H575",
+ "brand": "Birch",
+ "category": "gift-cards",
+ "price": 879.93,
+ "list_price": 1134.16,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 21213,
+ "stock": 720,
+ "seller_id": "s226",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Birch Gift Card $50 Air H575: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H575",
+  "weight_kg": 5.34,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "birch",
+  "air"
+ ]
+}

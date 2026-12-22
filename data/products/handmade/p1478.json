@@ -1,0 +1,29 @@
+{
+ "id": "p1478",
+ "sku": "SS-HAN-01478",
+ "name": "MotionLab Ceramic Mug Smart V677",
+ "brand": "MotionLab",
+ "category": "handmade",
+ "price": 314.62,
+ "list_price": 528.63,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44003,
+ "stock": 781,
+ "seller_id": "s228",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "MotionLab Ceramic Mug Smart V677: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V677",
+  "weight_kg": 0.3,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "motionlab",
+  "smart"
+ ]
+}

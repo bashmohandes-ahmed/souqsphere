@@ -1,0 +1,29 @@
+{
+ "id": "p1325",
+ "sku": "SS-HOM-01325",
+ "name": "Kite Ceramic Dinner Set Eco Y524",
+ "brand": "Kite",
+ "category": "home",
+ "price": 1997.88,
+ "list_price": 3585.08,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 27482,
+ "stock": 411,
+ "seller_id": "s075",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Kite Ceramic Dinner Set Eco Y524: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y524",
+  "weight_kg": 15.96,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "kite",
+  "eco"
+ ]
+}

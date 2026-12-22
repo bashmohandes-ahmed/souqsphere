@@ -1,0 +1,29 @@
+{
+ "id": "p0558",
+ "sku": "SS-HAN-00558",
+ "name": "Frost Knitted Blanket Smart L657",
+ "brand": "Frost",
+ "category": "handmade",
+ "price": 75.34,
+ "list_price": 123.97,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 36939,
+ "stock": 145,
+ "seller_id": "s058",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Frost Knitted Blanket Smart L657: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L657",
+  "weight_kg": 10.18,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "frost",
+  "smart"
+ ]
+}

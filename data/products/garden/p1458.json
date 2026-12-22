@@ -1,0 +1,29 @@
+{
+ "id": "p1458",
+ "sku": "SS-GAR-01458",
+ "name": "Vista Pruning Shears Smart B657",
+ "brand": "Vista",
+ "category": "garden",
+ "price": 2066.23,
+ "list_price": 3229.23,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 13044,
+ "stock": 71,
+ "seller_id": "s208",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Vista Pruning Shears Smart B657: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B657",
+  "weight_kg": 16.41,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "vista",
+  "smart"
+ ]
+}

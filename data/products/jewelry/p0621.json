@@ -1,0 +1,29 @@
+{
+ "id": "p0621",
+ "sku": "SS-JEW-00621",
+ "name": "Echo Gold Necklace Pro W720",
+ "brand": "Echo",
+ "category": "jewelry",
+ "price": 1602.64,
+ "list_price": 2856.33,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 46605,
+ "stock": 667,
+ "seller_id": "s121",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Echo Gold Necklace Pro W720: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W720",
+  "weight_kg": 5.45,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "echo",
+  "pro"
+ ]
+}

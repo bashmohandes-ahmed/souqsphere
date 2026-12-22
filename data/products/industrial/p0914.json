@@ -1,0 +1,29 @@
+{
+ "id": "p0914",
+ "sku": "SS-IND-00914",
+ "name": "Willow Workbench Edge D113",
+ "brand": "Willow",
+ "category": "industrial",
+ "price": 567.6,
+ "list_price": 760.88,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 8998,
+ "stock": 89,
+ "seller_id": "s164",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Willow Workbench Edge D113: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D113",
+  "weight_kg": 13.17,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "willow",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0364",
+ "sku": "SS-GAM-00364",
+ "name": "Ridge Capture Card Classic Z463",
+ "brand": "Ridge",
+ "category": "gaming",
+ "price": 1374.79,
+ "list_price": 1993.73,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43525,
+ "stock": 845,
+ "seller_id": "s114",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Ridge Capture Card Classic Z463: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z463",
+  "weight_kg": 4.01,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "ridge",
+  "classic"
+ ]
+}

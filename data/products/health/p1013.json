@@ -1,0 +1,29 @@
+{
+ "id": "p1013",
+ "sku": "SS-HEA-01013",
+ "name": "Vertex Vitamin D3 Neo Y212",
+ "brand": "Vertex",
+ "category": "health",
+ "price": 1559.38,
+ "list_price": 2239.64,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 29497,
+ "stock": 393,
+ "seller_id": "s013",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Vertex Vitamin D3 Neo Y212: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y212",
+  "weight_kg": 6.46,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "vertex",
+  "neo"
+ ]
+}

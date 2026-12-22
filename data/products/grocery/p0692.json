@@ -1,0 +1,29 @@
+{
+ "id": "p0692",
+ "sku": "SS-GRO-00692",
+ "name": "Velvet Honey Jar Turbo P791",
+ "brand": "Velvet",
+ "category": "grocery",
+ "price": 1626.31,
+ "list_price": 3032.38,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 45505,
+ "stock": 652,
+ "seller_id": "s192",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Velvet Honey Jar Turbo P791: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P791",
+  "weight_kg": 5.87,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "velvet",
+  "turbo"
+ ]
+}

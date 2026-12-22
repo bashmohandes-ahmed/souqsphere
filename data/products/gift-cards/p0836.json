@@ -1,0 +1,29 @@
+{
+ "id": "p0836",
+ "sku": "SS-GIF-00836",
+ "name": "Breeze Gift Card $25 Air D935",
+ "brand": "Breeze",
+ "category": "gift-cards",
+ "price": 22.99,
+ "list_price": 31.44,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 36739,
+ "stock": 447,
+ "seller_id": "s086",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Breeze Gift Card $25 Air D935: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D935",
+  "weight_kg": 7.17,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "breeze",
+  "air"
+ ]
+}

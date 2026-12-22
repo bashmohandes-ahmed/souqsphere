@@ -1,0 +1,29 @@
+{
+ "id": "p1351",
+ "sku": "SS-FIT-01351",
+ "name": "Unity Foam Roller Deluxe Y550",
+ "brand": "Unity",
+ "category": "fitness",
+ "price": 2250.32,
+ "list_price": 3857.38,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 47191,
+ "stock": 853,
+ "seller_id": "s101",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Unity Foam Roller Deluxe Y550: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y550",
+  "weight_kg": 10.94,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "unity",
+  "deluxe"
+ ]
+}

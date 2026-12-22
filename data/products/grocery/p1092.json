@@ -1,0 +1,29 @@
+{
+ "id": "p1092",
+ "sku": "SS-GRO-01092",
+ "name": "Nomad Honey Jar Turbo Z291",
+ "brand": "Nomad",
+ "category": "grocery",
+ "price": 220.66,
+ "list_price": 392.43,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 14187,
+ "stock": 605,
+ "seller_id": "s092",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Nomad Honey Jar Turbo Z291: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z291",
+  "weight_kg": 8.58,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "nomad",
+  "turbo"
+ ]
+}

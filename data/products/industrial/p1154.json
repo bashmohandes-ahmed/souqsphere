@@ -1,0 +1,29 @@
+{
+ "id": "p1154",
+ "sku": "SS-IND-01154",
+ "name": "Raven Air Compressor Edge J353",
+ "brand": "Raven",
+ "category": "industrial",
+ "price": 2276.5,
+ "list_price": 2588.51,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 14493,
+ "stock": 851,
+ "seller_id": "s154",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Raven Air Compressor Edge J353: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J353",
+  "weight_kg": 3.47,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "raven",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1196",
+ "sku": "SS-GIF-01196",
+ "name": "Oasis Streaming Credit Air Z395",
+ "brand": "Oasis",
+ "category": "gift-cards",
+ "price": 590.14,
+ "list_price": 776.2,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 45091,
+ "stock": 67,
+ "seller_id": "s196",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Oasis Streaming Credit Air Z395: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z395",
+  "weight_kg": 15.65,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "oasis",
+  "air"
+ ]
+}

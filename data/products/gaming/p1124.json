@@ -1,0 +1,29 @@
+{
+ "id": "p1124",
+ "sku": "SS-GAM-01124",
+ "name": "IronWorks RGB Mouse Classic F323",
+ "brand": "IronWorks",
+ "category": "gaming",
+ "price": 1123.38,
+ "list_price": 2110.99,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 7964,
+ "stock": 25,
+ "seller_id": "s124",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "IronWorks RGB Mouse Classic F323: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F323",
+  "weight_kg": 7.34,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "ironworks",
+  "classic"
+ ]
+}

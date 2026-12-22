@@ -1,0 +1,29 @@
+{
+ "id": "p0341",
+ "sku": "SS-JEW-00341",
+ "name": "Cobalt Pearl Earrings Pro C440",
+ "brand": "Cobalt",
+ "category": "jewelry",
+ "price": 1988.74,
+ "list_price": 2550.44,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44346,
+ "stock": 556,
+ "seller_id": "s091",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Cobalt Pearl Earrings Pro C440: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C440",
+  "weight_kg": 6.9,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "cobalt",
+  "pro"
+ ]
+}

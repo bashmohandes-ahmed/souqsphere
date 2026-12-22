@@ -1,0 +1,29 @@
+{
+ "id": "p1061",
+ "sku": "SS-JEW-01061",
+ "name": "Quantum Silver Bracelet Pro U260",
+ "brand": "Quantum",
+ "category": "jewelry",
+ "price": 1336.64,
+ "list_price": 2351.3,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 1078,
+ "stock": 37,
+ "seller_id": "s061",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Quantum Silver Bracelet Pro U260: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U260",
+  "weight_kg": 6.17,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "quantum",
+  "pro"
+ ]
+}

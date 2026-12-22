@@ -1,0 +1,29 @@
+{
+ "id": "p0493",
+ "sku": "SS-HEA-00493",
+ "name": "FlexFit Massage Gun Neo Y592",
+ "brand": "FlexFit",
+ "category": "health",
+ "price": 861.87,
+ "list_price": 993.31,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 45487,
+ "stock": 135,
+ "seller_id": "s243",
+ "prime": false,
+ "emoji": "💊",
+ "description": "FlexFit Massage Gun Neo Y592: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y592",
+  "weight_kg": 8.65,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "flexfit",
+  "neo"
+ ]
+}

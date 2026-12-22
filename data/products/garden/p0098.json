@@ -1,0 +1,29 @@
+{
+ "id": "p0098",
+ "sku": "SS-GAR-00098",
+ "name": "Vapor Solar Lights Smart T197",
+ "brand": "Vapor",
+ "category": "garden",
+ "price": 1139.01,
+ "list_price": 1522.71,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 18238,
+ "stock": 770,
+ "seller_id": "s098",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Vapor Solar Lights Smart T197: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T197",
+  "weight_kg": 17.13,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "vapor",
+  "smart"
+ ]
+}

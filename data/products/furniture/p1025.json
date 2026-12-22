@@ -1,0 +1,29 @@
+{
+ "id": "p1025",
+ "sku": "SS-FUR-01025",
+ "name": "Solaris Sofa 3-Seater Eco K224",
+ "brand": "Solaris",
+ "category": "furniture",
+ "price": 633.61,
+ "list_price": 996.94,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 16842,
+ "stock": 14,
+ "seller_id": "s025",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Solaris Sofa 3-Seater Eco K224: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K224",
+  "weight_kg": 13.37,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "solaris",
+  "eco"
+ ]
+}

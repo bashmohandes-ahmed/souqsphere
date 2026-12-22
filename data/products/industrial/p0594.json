@@ -1,0 +1,29 @@
+{
+ "id": "p0594",
+ "sku": "SS-IND-00594",
+ "name": "Oasis Welding Mask Edge V693",
+ "brand": "Oasis",
+ "category": "industrial",
+ "price": 1708.71,
+ "list_price": 2087.41,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 9694,
+ "stock": 854,
+ "seller_id": "s094",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Oasis Welding Mask Edge V693: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V693",
+  "weight_kg": 10.75,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "oasis",
+  "edge"
+ ]
+}

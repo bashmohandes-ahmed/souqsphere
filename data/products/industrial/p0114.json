@@ -1,0 +1,29 @@
+{
+ "id": "p0114",
+ "sku": "SS-IND-00114",
+ "name": "Skyline Workbench Edge J213",
+ "brand": "Skyline",
+ "category": "industrial",
+ "price": 1220.94,
+ "list_price": 1650.22,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 18330,
+ "stock": 610,
+ "seller_id": "s114",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Skyline Workbench Edge J213: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J213",
+  "weight_kg": 12.65,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "skyline",
+  "edge"
+ ]
+}

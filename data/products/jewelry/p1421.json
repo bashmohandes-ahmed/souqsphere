@@ -1,0 +1,29 @@
+{
+ "id": "p1421",
+ "sku": "SS-JEW-01421",
+ "name": "Umbra Gold Necklace Pro Q620",
+ "brand": "Umbra",
+ "category": "jewelry",
+ "price": 2065.25,
+ "list_price": 2180.32,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 23457,
+ "stock": 30,
+ "seller_id": "s171",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Umbra Gold Necklace Pro Q620: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q620",
+  "weight_kg": 10.03,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "umbra",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0636",
+ "sku": "SS-GIF-00636",
+ "name": "Delta Gift Card $25 Air L735",
+ "brand": "Delta",
+ "category": "gift-cards",
+ "price": 1226.0,
+ "list_price": 2083.02,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 40273,
+ "stock": 444,
+ "seller_id": "s136",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Delta Gift Card $25 Air L735: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L735",
+  "weight_kg": 11.44,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "delta",
+  "air"
+ ]
+}

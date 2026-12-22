@@ -1,0 +1,29 @@
+{
+ "id": "p0871",
+ "sku": "SS-FIT-00871",
+ "name": "Opal Resistance Bands Deluxe M970",
+ "brand": "Opal",
+ "category": "fitness",
+ "price": 1771.83,
+ "list_price": 3100.87,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 2667,
+ "stock": 751,
+ "seller_id": "s121",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Opal Resistance Bands Deluxe M970: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M970",
+  "weight_kg": 1.36,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "opal",
+  "deluxe"
+ ]
+}

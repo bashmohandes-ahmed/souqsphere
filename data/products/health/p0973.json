@@ -1,0 +1,29 @@
+{
+ "id": "p0973",
+ "sku": "SS-HEA-00973",
+ "name": "Zenith Electric Toothbrush Neo K172",
+ "brand": "Zenith",
+ "category": "health",
+ "price": 2376.11,
+ "list_price": 2931.45,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 7358,
+ "stock": 383,
+ "seller_id": "s223",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Zenith Electric Toothbrush Neo K172: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K172",
+  "weight_kg": 14.15,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "zenith",
+  "neo"
+ ]
+}

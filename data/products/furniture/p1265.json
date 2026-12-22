@@ -1,0 +1,29 @@
+{
+ "id": "p1265",
+ "sku": "SS-FUR-01265",
+ "name": "Unity Oak Dining Table Eco Q464",
+ "brand": "Unity",
+ "category": "furniture",
+ "price": 455.33,
+ "list_price": 834.32,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32647,
+ "stock": 693,
+ "seller_id": "s015",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Unity Oak Dining Table Eco Q464: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q464",
+  "weight_kg": 1.79,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "unity",
+  "eco"
+ ]
+}

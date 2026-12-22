@@ -1,0 +1,29 @@
+{
+ "id": "p0278",
+ "sku": "SS-HAN-00278",
+ "name": "Ridge Ceramic Mug Smart R377",
+ "brand": "Ridge",
+ "category": "handmade",
+ "price": 2028.87,
+ "list_price": 2239.13,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 29997,
+ "stock": 37,
+ "seller_id": "s028",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Ridge Ceramic Mug Smart R377: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R377",
+  "weight_kg": 5.35,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "ridge",
+  "smart"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0985",
+ "sku": "SS-FUR-00985",
+ "name": "AquaPure Bed Frame Eco W184",
+ "brand": "AquaPure",
+ "category": "furniture",
+ "price": 1179.01,
+ "list_price": 1914.91,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 3528,
+ "stock": 88,
+ "seller_id": "s235",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "AquaPure Bed Frame Eco W184: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W184",
+  "weight_kg": 7.73,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "aquapure",
+  "eco"
+ ]
+}

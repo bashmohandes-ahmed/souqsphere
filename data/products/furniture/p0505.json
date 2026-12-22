@@ -1,0 +1,29 @@
+{
+ "id": "p0505",
+ "sku": "SS-FUR-00505",
+ "name": "PixelPro Bookshelf Eco K604",
+ "brand": "PixelPro",
+ "category": "furniture",
+ "price": 1907.24,
+ "list_price": 3549.92,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 1096,
+ "stock": 601,
+ "seller_id": "s005",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "PixelPro Bookshelf Eco K604: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K604",
+  "weight_kg": 1.31,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "pixelpro",
+  "eco"
+ ]
+}

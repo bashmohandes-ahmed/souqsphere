@@ -1,0 +1,29 @@
+{
+ "id": "p0732",
+ "sku": "SS-GRO-00732",
+ "name": "Lotus Protein Bars Turbo D831",
+ "brand": "Lotus",
+ "category": "grocery",
+ "price": 1878.1,
+ "list_price": 3552.55,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 42252,
+ "stock": 562,
+ "seller_id": "s232",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Lotus Protein Bars Turbo D831: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D831",
+  "weight_kg": 1.41,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "lotus",
+  "turbo"
+ ]
+}

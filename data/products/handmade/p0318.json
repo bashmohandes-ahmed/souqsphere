@@ -1,0 +1,29 @@
+{
+ "id": "p0318",
+ "sku": "SS-HAN-00318",
+ "name": "Nomad Wooden Clock Smart F417",
+ "brand": "Nomad",
+ "category": "handmade",
+ "price": 1245.44,
+ "list_price": 1403.04,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 29968,
+ "stock": 246,
+ "seller_id": "s068",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Nomad Wooden Clock Smart F417: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F417",
+  "weight_kg": 3.95,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "nomad",
+  "smart"
+ ]
+}

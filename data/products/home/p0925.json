@@ -1,0 +1,29 @@
+{
+ "id": "p0925",
+ "sku": "SS-HOM-00925",
+ "name": "Heritage Ceramic Dinner Set Eco O124",
+ "brand": "Heritage",
+ "category": "home",
+ "price": 1949.88,
+ "list_price": 2269.61,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 30723,
+ "stock": 729,
+ "seller_id": "s175",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Heritage Ceramic Dinner Set Eco O124: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O124",
+  "weight_kg": 11.73,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "heritage",
+  "eco"
+ ]
+}

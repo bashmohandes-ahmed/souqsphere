@@ -1,0 +1,29 @@
+{
+ "id": "p0941",
+ "sku": "SS-JEW-00941",
+ "name": "Onyx Pearl Earrings Pro E140",
+ "brand": "Onyx",
+ "category": "jewelry",
+ "price": 1531.51,
+ "list_price": 1816.24,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2880,
+ "stock": 786,
+ "seller_id": "s191",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Onyx Pearl Earrings Pro E140: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E140",
+  "weight_kg": 3.16,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "onyx",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0398",
+ "sku": "SS-HAN-00398",
+ "name": "Willow Leather Journal Smart H497",
+ "brand": "Willow",
+ "category": "handmade",
+ "price": 1037.34,
+ "list_price": 1585.21,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 9566,
+ "stock": 16,
+ "seller_id": "s148",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Willow Leather Journal Smart H497: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H497",
+  "weight_kg": 4.77,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "willow",
+  "smart"
+ ]
+}

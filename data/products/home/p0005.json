@@ -1,0 +1,29 @@
+{
+ "id": "p0005",
+ "sku": "SS-HOM-00005",
+ "name": "Ember Air Fryer Eco E104",
+ "brand": "Ember",
+ "category": "home",
+ "price": 1746.16,
+ "list_price": 2338.48,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 22062,
+ "stock": 104,
+ "seller_id": "s005",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Ember Air Fryer Eco E104: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E104",
+  "weight_kg": 1.76,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "ember",
+  "eco"
+ ]
+}

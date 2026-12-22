@@ -1,0 +1,29 @@
+{
+ "id": "p0118",
+ "sku": "SS-HAN-00118",
+ "name": "Prism Wooden Clock Smart N217",
+ "brand": "Prism",
+ "category": "handmade",
+ "price": 1455.4,
+ "list_price": 2113.64,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 27888,
+ "stock": 763,
+ "seller_id": "s118",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Prism Wooden Clock Smart N217: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N217",
+  "weight_kg": 9.95,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "prism",
+  "smart"
+ ]
+}

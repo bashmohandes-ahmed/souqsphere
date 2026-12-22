@@ -1,0 +1,29 @@
+{
+ "id": "p1364",
+ "sku": "SS-GAM-01364",
+ "name": "Zinc Capture Card Classic L563",
+ "brand": "Zinc",
+ "category": "gaming",
+ "price": 2402.04,
+ "list_price": 2892.63,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 19534,
+ "stock": 399,
+ "seller_id": "s114",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Zinc Capture Card Classic L563: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L563",
+  "weight_kg": 1.87,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "zinc",
+  "classic"
+ ]
+}

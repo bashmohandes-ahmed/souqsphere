@@ -1,0 +1,29 @@
+{
+ "id": "p0492",
+ "sku": "SS-GRO-00492",
+ "name": "Breeze Honey Jar Turbo X591",
+ "brand": "Breeze",
+ "category": "grocery",
+ "price": 199.37,
+ "list_price": 309.95,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 29170,
+ "stock": 9,
+ "seller_id": "s242",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Breeze Honey Jar Turbo X591: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X591",
+  "weight_kg": 0.24,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "breeze",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1213",
+ "sku": "SS-HEA-01213",
+ "name": "Amber Vitamin D3 Neo Q412",
+ "brand": "Amber",
+ "category": "health",
+ "price": 1033.62,
+ "list_price": 1808.99,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 16809,
+ "stock": 703,
+ "seller_id": "s213",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Amber Vitamin D3 Neo Q412: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q412",
+  "weight_kg": 10.86,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "amber",
+  "neo"
+ ]
+}

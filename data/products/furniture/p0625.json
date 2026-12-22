@@ -1,0 +1,29 @@
+{
+ "id": "p0625",
+ "sku": "SS-FUR-00625",
+ "name": "Marble Sofa 3-Seater Eco A724",
+ "brand": "Marble",
+ "category": "furniture",
+ "price": 1817.01,
+ "list_price": 2251.29,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 31180,
+ "stock": 687,
+ "seller_id": "s125",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Marble Sofa 3-Seater Eco A724: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A724",
+  "weight_kg": 6.52,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "marble",
+  "eco"
+ ]
+}

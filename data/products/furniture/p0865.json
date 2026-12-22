@@ -1,0 +1,29 @@
+{
+ "id": "p0865",
+ "sku": "SS-FUR-00865",
+ "name": "Ember Oak Dining Table Eco G964",
+ "brand": "Ember",
+ "category": "furniture",
+ "price": 809.56,
+ "list_price": 1291.06,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 34291,
+ "stock": 674,
+ "seller_id": "s115",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Ember Oak Dining Table Eco G964: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G964",
+  "weight_kg": 1.29,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "ember",
+  "eco"
+ ]
+}

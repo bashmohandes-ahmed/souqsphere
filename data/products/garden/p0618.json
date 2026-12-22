@@ -1,0 +1,29 @@
+{
+ "id": "p0618",
+ "sku": "SS-GAR-00618",
+ "name": "MotionLab Garden Hose Smart T717",
+ "brand": "MotionLab",
+ "category": "garden",
+ "price": 1168.94,
+ "list_price": 1900.25,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 26030,
+ "stock": 598,
+ "seller_id": "s118",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "MotionLab Garden Hose Smart T717: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T717",
+  "weight_kg": 1.93,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "motionlab",
+  "smart"
+ ]
+}

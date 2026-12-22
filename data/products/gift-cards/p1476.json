@@ -1,0 +1,29 @@
+{
+ "id": "p1476",
+ "sku": "SS-GIF-01476",
+ "name": "GlowLab Gift Card $50 Air T675",
+ "brand": "GlowLab",
+ "category": "gift-cards",
+ "price": 210.87,
+ "list_price": 339.18,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 28689,
+ "stock": 143,
+ "seller_id": "s226",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "GlowLab Gift Card $50 Air T675: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T675",
+  "weight_kg": 8.53,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "glowlab",
+  "air"
+ ]
+}

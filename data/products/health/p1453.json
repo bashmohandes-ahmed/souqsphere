@@ -1,0 +1,29 @@
+{
+ "id": "p1453",
+ "sku": "SS-HEA-01453",
+ "name": "EchoWave Blood Pressure Monitor Neo W652",
+ "brand": "EchoWave",
+ "category": "health",
+ "price": 1011.0,
+ "list_price": 1730.68,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 21372,
+ "stock": 601,
+ "seller_id": "s203",
+ "prime": false,
+ "emoji": "💊",
+ "description": "EchoWave Blood Pressure Monitor Neo W652: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W652",
+  "weight_kg": 0.52,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "echowave",
+  "neo"
+ ]
+}

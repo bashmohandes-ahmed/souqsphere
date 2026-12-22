@@ -1,0 +1,29 @@
+{
+ "id": "p0998",
+ "sku": "SS-HAN-00998",
+ "name": "PureLeaf Leather Journal Smart J197",
+ "brand": "PureLeaf",
+ "category": "handmade",
+ "price": 1437.02,
+ "list_price": 2103.27,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 30340,
+ "stock": 333,
+ "seller_id": "s248",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "PureLeaf Leather Journal Smart J197: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J197",
+  "weight_kg": 10.04,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "pureleaf",
+  "smart"
+ ]
+}

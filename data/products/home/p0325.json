@@ -1,0 +1,29 @@
+{
+ "id": "p0325",
+ "sku": "SS-HOM-00325",
+ "name": "Vertex Ceramic Dinner Set Eco M424",
+ "brand": "Vertex",
+ "category": "home",
+ "price": 1006.05,
+ "list_price": 1090.78,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 46768,
+ "stock": 341,
+ "seller_id": "s075",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Vertex Ceramic Dinner Set Eco M424: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M424",
+  "weight_kg": 14.49,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "vertex",
+  "eco"
+ ]
+}

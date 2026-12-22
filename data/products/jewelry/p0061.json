@@ -1,0 +1,29 @@
+{
+ "id": "p0061",
+ "sku": "SS-JEW-00061",
+ "name": "Unity Silver Bracelet Pro I160",
+ "brand": "Unity",
+ "category": "jewelry",
+ "price": 1668.33,
+ "list_price": 2253.29,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 26635,
+ "stock": 635,
+ "seller_id": "s061",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Unity Silver Bracelet Pro I160: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I160",
+  "weight_kg": 13.52,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "unity",
+  "pro"
+ ]
+}

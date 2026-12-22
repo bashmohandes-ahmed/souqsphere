@@ -1,0 +1,29 @@
+{
+ "id": "p0394",
+ "sku": "SS-IND-00394",
+ "name": "Dune Welding Mask Edge D493",
+ "brand": "Dune",
+ "category": "industrial",
+ "price": 478.91,
+ "list_price": 804.69,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 31389,
+ "stock": 248,
+ "seller_id": "s144",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Dune Welding Mask Edge D493: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D493",
+  "weight_kg": 12.55,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "dune",
+  "edge"
+ ]
+}

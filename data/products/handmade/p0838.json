@@ -1,0 +1,29 @@
+{
+ "id": "p0838",
+ "sku": "SS-HAN-00838",
+ "name": "OrbitX Handwoven Rug Smart F937",
+ "brand": "OrbitX",
+ "category": "handmade",
+ "price": 1058.06,
+ "list_price": 1326.41,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 40190,
+ "stock": 826,
+ "seller_id": "s088",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "OrbitX Handwoven Rug Smart F937: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F937",
+  "weight_kg": 12.52,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "orbitx",
+  "smart"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0373",
+ "sku": "SS-HEA-00373",
+ "name": "Quantum Electric Toothbrush Neo I472",
+ "brand": "Quantum",
+ "category": "health",
+ "price": 453.87,
+ "list_price": 528.81,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 47797,
+ "stock": 661,
+ "seller_id": "s123",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Quantum Electric Toothbrush Neo I472: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I472",
+  "weight_kg": 17.35,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "quantum",
+  "neo"
+ ]
+}

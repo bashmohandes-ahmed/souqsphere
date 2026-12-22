@@ -1,0 +1,29 @@
+{
+ "id": "p0498",
+ "sku": "SS-GAR-00498",
+ "name": "Pulse Solar Lights Smart D597",
+ "brand": "Pulse",
+ "category": "garden",
+ "price": 2149.75,
+ "list_price": 2415.64,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 8074,
+ "stock": 603,
+ "seller_id": "s248",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Pulse Solar Lights Smart D597: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D597",
+  "weight_kg": 13.17,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "pulse",
+  "smart"
+ ]
+}

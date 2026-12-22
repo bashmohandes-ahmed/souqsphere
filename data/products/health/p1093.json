@@ -1,0 +1,29 @@
+{
+ "id": "p1093",
+ "sku": "SS-HEA-01093",
+ "name": "Unity Massage Gun Neo A292",
+ "brand": "Unity",
+ "category": "health",
+ "price": 1159.13,
+ "list_price": 1231.38,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 16167,
+ "stock": 253,
+ "seller_id": "s093",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Unity Massage Gun Neo A292: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A292",
+  "weight_kg": 5.96,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "unity",
+  "neo"
+ ]
+}

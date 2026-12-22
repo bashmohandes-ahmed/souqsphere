@@ -1,0 +1,29 @@
+{
+ "id": "p1358",
+ "sku": "SS-HAN-01358",
+ "name": "Pulse Knitted Blanket Smart F557",
+ "brand": "Pulse",
+ "category": "handmade",
+ "price": 1191.73,
+ "list_price": 2159.81,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 34858,
+ "stock": 184,
+ "seller_id": "s108",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Pulse Knitted Blanket Smart F557: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F557",
+  "weight_kg": 17.33,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "pulse",
+  "smart"
+ ]
+}

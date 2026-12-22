@@ -1,0 +1,29 @@
+{
+ "id": "p0074",
+ "sku": "SS-IND-00074",
+ "name": "Zinc Industrial Fan Edge V173",
+ "brand": "Zinc",
+ "category": "industrial",
+ "price": 1023.53,
+ "list_price": 1424.8,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 8344,
+ "stock": 196,
+ "seller_id": "s074",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Zinc Industrial Fan Edge V173: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V173",
+  "weight_kg": 7.63,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "zinc",
+  "edge"
+ ]
+}

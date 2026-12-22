@@ -1,0 +1,29 @@
+{
+ "id": "p0972",
+ "sku": "SS-GRO-00972",
+ "name": "UrbanNest Spice Set Turbo J171",
+ "brand": "UrbanNest",
+ "category": "grocery",
+ "price": 83.87,
+ "list_price": 117.57,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 15577,
+ "stock": 380,
+ "seller_id": "s222",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "UrbanNest Spice Set Turbo J171: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J171",
+  "weight_kg": 8.19,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "urbannest",
+  "turbo"
+ ]
+}

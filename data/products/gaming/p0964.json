@@ -1,0 +1,29 @@
+{
+ "id": "p0964",
+ "sku": "SS-GAM-00964",
+ "name": "Aroma Capture Card Classic B163",
+ "brand": "Aroma",
+ "category": "gaming",
+ "price": 1541.28,
+ "list_price": 1656.49,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 21663,
+ "stock": 853,
+ "seller_id": "s214",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Aroma Capture Card Classic B163: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B163",
+  "weight_kg": 6.15,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "aroma",
+  "classic"
+ ]
+}

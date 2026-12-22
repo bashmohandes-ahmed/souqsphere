@@ -1,0 +1,29 @@
+{
+ "id": "p0852",
+ "sku": "SS-GRO-00852",
+ "name": "Oasis Olive Oil Turbo T951",
+ "brand": "Oasis",
+ "category": "grocery",
+ "price": 1087.79,
+ "list_price": 1156.11,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 38321,
+ "stock": 122,
+ "seller_id": "s102",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Oasis Olive Oil Turbo T951: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T951",
+  "weight_kg": 7.18,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "oasis",
+  "turbo"
+ ]
+}

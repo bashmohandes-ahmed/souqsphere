@@ -1,0 +1,29 @@
+{
+ "id": "p0418",
+ "sku": "SS-GAR-00418",
+ "name": "Zinc Garden Hose Smart B517",
+ "brand": "Zinc",
+ "category": "garden",
+ "price": 2051.8,
+ "list_price": 3586.07,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 19616,
+ "stock": 166,
+ "seller_id": "s168",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Zinc Garden Hose Smart B517: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B517",
+  "weight_kg": 10.19,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "zinc",
+  "smart"
+ ]
+}

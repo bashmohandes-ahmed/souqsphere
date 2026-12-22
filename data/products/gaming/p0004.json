@@ -1,0 +1,29 @@
+{
+ "id": "p0004",
+ "sku": "SS-GAM-00004",
+ "name": "Velvet Gaming Controller Classic D103",
+ "brand": "Velvet",
+ "category": "gaming",
+ "price": 1364.08,
+ "list_price": 1687.88,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 428,
+ "stock": 777,
+ "seller_id": "s004",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Velvet Gaming Controller Classic D103: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D103",
+  "weight_kg": 14.52,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "velvet",
+  "classic"
+ ]
+}

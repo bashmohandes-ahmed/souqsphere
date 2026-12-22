@@ -1,0 +1,29 @@
+{
+ "id": "p0905",
+ "sku": "SS-FUR-00905",
+ "name": "Umbra Bookshelf Eco U104",
+ "brand": "Umbra",
+ "category": "furniture",
+ "price": 50.85,
+ "list_price": 78.59,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 2852,
+ "stock": 261,
+ "seller_id": "s155",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Umbra Bookshelf Eco U104: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U104",
+  "weight_kg": 3.15,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "umbra",
+  "eco"
+ ]
+}

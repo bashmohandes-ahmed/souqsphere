@@ -1,0 +1,29 @@
+{
+ "id": "p0644",
+ "sku": "SS-GAM-00644",
+ "name": "Frost VR Headset Classic T743",
+ "brand": "Frost",
+ "category": "gaming",
+ "price": 59.64,
+ "list_price": 88.2,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 46606,
+ "stock": 666,
+ "seller_id": "s144",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Frost VR Headset Classic T743: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T743",
+  "weight_kg": 14.28,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "frost",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0265",
+ "sku": "SS-FUR-00265",
+ "name": "Haven Oak Dining Table Eco E364",
+ "brand": "Haven",
+ "category": "furniture",
+ "price": 2485.35,
+ "list_price": 3401.64,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 6496,
+ "stock": 859,
+ "seller_id": "s015",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Haven Oak Dining Table Eco E364: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E364",
+  "weight_kg": 12.89,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "haven",
+  "eco"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0834",
+ "sku": "SS-IND-00834",
+ "name": "Nomad Safety Helmet Edge B933",
+ "brand": "Nomad",
+ "category": "industrial",
+ "price": 344.92,
+ "list_price": 446.24,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 45076,
+ "stock": 503,
+ "seller_id": "s084",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Nomad Safety Helmet Edge B933: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B933",
+  "weight_kg": 17.05,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "nomad",
+  "edge"
+ ]
+}

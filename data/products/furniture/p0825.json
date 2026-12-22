@@ -1,0 +1,29 @@
+{
+ "id": "p0825",
+ "sku": "SS-FUR-00825",
+ "name": "TerraHome Sofa 3-Seater Eco S924",
+ "brand": "TerraHome",
+ "category": "furniture",
+ "price": 261.9,
+ "list_price": 289.2,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 35945,
+ "stock": 55,
+ "seller_id": "s075",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "TerraHome Sofa 3-Seater Eco S924: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S924",
+  "weight_kg": 0.57,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "furniture",
+  "terrahome",
+  "eco"
+ ]
+}

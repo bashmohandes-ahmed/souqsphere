@@ -1,0 +1,29 @@
+{
+ "id": "p0565",
+ "sku": "SS-HOM-00565",
+ "name": "Walnut LED Lamp Eco S664",
+ "brand": "Walnut",
+ "category": "home",
+ "price": 397.81,
+ "list_price": 738.49,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 31932,
+ "stock": 664,
+ "seller_id": "s065",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Walnut LED Lamp Eco S664: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S664",
+  "weight_kg": 5.78,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "walnut",
+  "eco"
+ ]
+}

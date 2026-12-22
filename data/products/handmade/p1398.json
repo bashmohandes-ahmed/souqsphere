@@ -1,0 +1,29 @@
+{
+ "id": "p1398",
+ "sku": "SS-HAN-01398",
+ "name": "Flora Leather Journal Smart T597",
+ "brand": "Flora",
+ "category": "handmade",
+ "price": 190.65,
+ "list_price": 240.69,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 20371,
+ "stock": 64,
+ "seller_id": "s148",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Flora Leather Journal Smart T597: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T597",
+  "weight_kg": 11.31,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "flora",
+  "smart"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1471",
+ "sku": "SS-FIT-01471",
+ "name": "Amber Resistance Bands Deluxe O670",
+ "brand": "Amber",
+ "category": "fitness",
+ "price": 2271.39,
+ "list_price": 3179.01,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 7947,
+ "stock": 377,
+ "seller_id": "s221",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Amber Resistance Bands Deluxe O670: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O670",
+  "weight_kg": 1.47,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "amber",
+  "deluxe"
+ ]
+}

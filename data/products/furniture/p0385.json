@@ -1,0 +1,29 @@
+{
+ "id": "p0385",
+ "sku": "SS-FUR-00385",
+ "name": "Atlas Bed Frame Eco U484",
+ "brand": "Atlas",
+ "category": "furniture",
+ "price": 754.44,
+ "list_price": 831.25,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 11480,
+ "stock": 641,
+ "seller_id": "s135",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Atlas Bed Frame Eco U484: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U484",
+  "weight_kg": 12.25,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "atlas",
+  "eco"
+ ]
+}

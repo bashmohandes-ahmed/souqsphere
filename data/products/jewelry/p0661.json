@@ -1,0 +1,29 @@
+{
+ "id": "p0661",
+ "sku": "SS-JEW-00661",
+ "name": "Granite Silver Bracelet Pro K760",
+ "brand": "Granite",
+ "category": "jewelry",
+ "price": 2214.99,
+ "list_price": 2639.74,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 47609,
+ "stock": 60,
+ "seller_id": "s161",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Granite Silver Bracelet Pro K760: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K760",
+  "weight_kg": 17.67,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "granite",
+  "pro"
+ ]
+}

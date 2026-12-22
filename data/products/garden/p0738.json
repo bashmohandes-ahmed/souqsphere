@@ -1,0 +1,29 @@
+{
+ "id": "p0738",
+ "sku": "SS-GAR-00738",
+ "name": "Dune Planter Set Smart J837",
+ "brand": "Dune",
+ "category": "garden",
+ "price": 339.95,
+ "list_price": 568.75,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 30336,
+ "stock": 456,
+ "seller_id": "s238",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Dune Planter Set Smart J837: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J837",
+  "weight_kg": 6.52,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "dune",
+  "smart"
+ ]
+}

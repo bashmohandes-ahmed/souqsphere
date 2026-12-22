@@ -1,0 +1,29 @@
+{
+ "id": "p0658",
+ "sku": "SS-GAR-00658",
+ "name": "Drift Pruning Shears Smart H757",
+ "brand": "Drift",
+ "category": "garden",
+ "price": 1659.4,
+ "list_price": 1982.88,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 28689,
+ "stock": 636,
+ "seller_id": "s158",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Drift Pruning Shears Smart H757: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H757",
+  "weight_kg": 4.9,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "drift",
+  "smart"
+ ]
+}

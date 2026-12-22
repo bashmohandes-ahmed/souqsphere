@@ -1,0 +1,29 @@
+{
+ "id": "p0461",
+ "sku": "SS-JEW-00461",
+ "name": "Mirage Silver Bracelet Pro S560",
+ "brand": "Mirage",
+ "category": "jewelry",
+ "price": 2001.73,
+ "list_price": 3664.93,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 44050,
+ "stock": 137,
+ "seller_id": "s211",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Mirage Silver Bracelet Pro S560: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S560",
+  "weight_kg": 5.71,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "mirage",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1038",
+ "sku": "SS-HAN-01038",
+ "name": "IronWorks Handwoven Rug Smart X237",
+ "brand": "IronWorks",
+ "category": "handmade",
+ "price": 846.49,
+ "list_price": 1385.48,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 35891,
+ "stock": 10,
+ "seller_id": "s038",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "IronWorks Handwoven Rug Smart X237: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X237",
+  "weight_kg": 12.14,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "ironworks",
+  "smart"
+ ]
+}

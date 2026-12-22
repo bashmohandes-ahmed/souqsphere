@@ -1,0 +1,29 @@
+{
+ "id": "p0301",
+ "sku": "SS-JEW-00301",
+ "name": "BluePeak Diamond Ring Pro O400",
+ "brand": "BluePeak",
+ "category": "jewelry",
+ "price": 1797.86,
+ "list_price": 2691.11,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 37679,
+ "stock": 75,
+ "seller_id": "s051",
+ "prime": false,
+ "emoji": "💎",
+ "description": "BluePeak Diamond Ring Pro O400: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O400",
+  "weight_kg": 2.34,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "bluepeak",
+  "pro"
+ ]
+}

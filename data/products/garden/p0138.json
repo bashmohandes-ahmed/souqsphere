@@ -1,0 +1,29 @@
+{
+ "id": "p0138",
+ "sku": "SS-GAR-00138",
+ "name": "PureLeaf Planter Set Smart H237",
+ "brand": "PureLeaf",
+ "category": "garden",
+ "price": 1496.5,
+ "list_price": 2702.69,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 39567,
+ "stock": 256,
+ "seller_id": "s138",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "PureLeaf Planter Set Smart H237: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H237",
+  "weight_kg": 0.56,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "pureleaf",
+  "smart"
+ ]
+}

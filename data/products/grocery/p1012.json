@@ -1,0 +1,29 @@
+{
+ "id": "p1012",
+ "sku": "SS-GRO-01012",
+ "name": "Harbor Organic Coffee Turbo X211",
+ "brand": "Harbor",
+ "category": "grocery",
+ "price": 2015.02,
+ "list_price": 3589.01,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 45576,
+ "stock": 618,
+ "seller_id": "s012",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Harbor Organic Coffee Turbo X211: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X211",
+  "weight_kg": 16.75,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "harbor",
+  "turbo"
+ ]
+}

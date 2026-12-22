@@ -1,0 +1,29 @@
+{
+ "id": "p0845",
+ "sku": "SS-HOM-00845",
+ "name": "Everest Espresso Maker Eco M944",
+ "brand": "Everest",
+ "category": "home",
+ "price": 205.07,
+ "list_price": 346.15,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 17468,
+ "stock": 794,
+ "seller_id": "s095",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Everest Espresso Maker Eco M944: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M944",
+  "weight_kg": 7.12,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "everest",
+  "eco"
+ ]
+}

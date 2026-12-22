@@ -1,0 +1,29 @@
+{
+ "id": "p1314",
+ "sku": "SS-IND-01314",
+ "name": "Topaz Workbench Edge N513",
+ "brand": "Topaz",
+ "category": "industrial",
+ "price": 2367.77,
+ "list_price": 4143.76,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6911,
+ "stock": 171,
+ "seller_id": "s064",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Topaz Workbench Edge N513: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N513",
+  "weight_kg": 11.38,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "topaz",
+  "edge"
+ ]
+}

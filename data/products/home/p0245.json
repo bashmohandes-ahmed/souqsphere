@@ -1,0 +1,29 @@
+{
+ "id": "p0245",
+ "sku": "SS-HOM-00245",
+ "name": "Sable Espresso Maker Eco K344",
+ "brand": "Sable",
+ "category": "home",
+ "price": 400.9,
+ "list_price": 548.0,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 26792,
+ "stock": 793,
+ "seller_id": "s245",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Sable Espresso Maker Eco K344: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K344",
+  "weight_kg": 6.16,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "sable",
+  "eco"
+ ]
+}

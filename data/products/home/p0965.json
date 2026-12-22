@@ -1,0 +1,29 @@
+{
+ "id": "p0965",
+ "sku": "SS-HOM-00965",
+ "name": "Echo LED Lamp Eco C164",
+ "brand": "Echo",
+ "category": "home",
+ "price": 1682.14,
+ "list_price": 3076.19,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 42316,
+ "stock": 139,
+ "seller_id": "s215",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Echo LED Lamp Eco C164: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C164",
+  "weight_kg": 8.72,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "echo",
+  "eco"
+ ]
+}

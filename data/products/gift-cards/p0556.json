@@ -1,0 +1,29 @@
+{
+ "id": "p0556",
+ "sku": "SS-GIF-00556",
+ "name": "Lumina Gaming Credit Air J655",
+ "brand": "Lumina",
+ "category": "gift-cards",
+ "price": 552.2,
+ "list_price": 977.13,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 23255,
+ "stock": 859,
+ "seller_id": "s056",
+ "prime": false,
+ "emoji": "🎁",
+ "description": "Lumina Gaming Credit Air J655: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J655",
+  "weight_kg": 17.85,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gift-cards",
+  "lumina",
+  "air"
+ ]
+}

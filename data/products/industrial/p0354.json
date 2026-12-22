@@ -1,0 +1,29 @@
+{
+ "id": "p0354",
+ "sku": "SS-IND-00354",
+ "name": "Horizon Air Compressor Edge P453",
+ "brand": "Horizon",
+ "category": "industrial",
+ "price": 2222.81,
+ "list_price": 2587.51,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 17883,
+ "stock": 197,
+ "seller_id": "s104",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Horizon Air Compressor Edge P453: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P453",
+  "weight_kg": 14.58,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "horizon",
+  "edge"
+ ]
+}

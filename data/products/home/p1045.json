@@ -1,0 +1,29 @@
+{
+ "id": "p1045",
+ "sku": "SS-HOM-01045",
+ "name": "Cedar Espresso Maker Eco E244",
+ "brand": "Cedar",
+ "category": "home",
+ "price": 1731.4,
+ "list_price": 2800.44,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 16867,
+ "stock": 165,
+ "seller_id": "s045",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Cedar Espresso Maker Eco E244: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E244",
+  "weight_kg": 14.08,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "cedar",
+  "eco"
+ ]
+}

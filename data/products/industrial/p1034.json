@@ -1,0 +1,29 @@
+{
+ "id": "p1034",
+ "sku": "SS-IND-01034",
+ "name": "VoltEdge Safety Helmet Edge T233",
+ "brand": "VoltEdge",
+ "category": "industrial",
+ "price": 1124.35,
+ "list_price": 1829.0,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 44755,
+ "stock": 42,
+ "seller_id": "s034",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "VoltEdge Safety Helmet Edge T233: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T233",
+  "weight_kg": 1.84,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "voltedge",
+  "edge"
+ ]
+}

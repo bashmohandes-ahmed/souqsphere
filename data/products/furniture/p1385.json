@@ -1,0 +1,29 @@
+{
+ "id": "p1385",
+ "sku": "SS-FUR-01385",
+ "name": "Amber Bed Frame Eco G584",
+ "brand": "Amber",
+ "category": "furniture",
+ "price": 1113.77,
+ "list_price": 1379.17,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 18427,
+ "stock": 696,
+ "seller_id": "s135",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Amber Bed Frame Eco G584: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G584",
+  "weight_kg": 16.59,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "amber",
+  "eco"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0141",
+ "sku": "SS-JEW-00141",
+ "name": "SilkRoad Pearl Earrings Pro K240",
+ "brand": "SilkRoad",
+ "category": "jewelry",
+ "price": 1107.91,
+ "list_price": 1425.25,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 28569,
+ "stock": 650,
+ "seller_id": "s141",
+ "prime": true,
+ "emoji": "💎",
+ "description": "SilkRoad Pearl Earrings Pro K240: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K240",
+  "weight_kg": 14.67,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "silkroad",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0805",
+ "sku": "SS-HOM-00805",
+ "name": "Mirage Air Fryer Eco Y904",
+ "brand": "Mirage",
+ "category": "home",
+ "price": 986.92,
+ "list_price": 1612.02,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 7891,
+ "stock": 715,
+ "seller_id": "s055",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Mirage Air Fryer Eco Y904: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y904",
+  "weight_kg": 9.38,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "mirage",
+  "eco"
+ ]
+}

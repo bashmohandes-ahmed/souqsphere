@@ -1,0 +1,29 @@
+{
+ "id": "p0485",
+ "sku": "SS-HOM-00485",
+ "name": "SilkRoad Robot Vacuum Eco Q584",
+ "brand": "SilkRoad",
+ "category": "home",
+ "price": 1238.81,
+ "list_price": 1640.72,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 35871,
+ "stock": 591,
+ "seller_id": "s235",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "SilkRoad Robot Vacuum Eco Q584: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q584",
+  "weight_kg": 2.44,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "silkroad",
+  "eco"
+ ]
+}

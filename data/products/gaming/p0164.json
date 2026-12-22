@@ -1,0 +1,29 @@
+{
+ "id": "p0164",
+ "sku": "SS-GAM-00164",
+ "name": "Oasis Capture Card Classic H263",
+ "brand": "Oasis",
+ "category": "gaming",
+ "price": 1544.94,
+ "list_price": 1930.49,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 18836,
+ "stock": 232,
+ "seller_id": "s164",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Oasis Capture Card Classic H263: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H263",
+  "weight_kg": 13.47,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "oasis",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1198",
+ "sku": "SS-HAN-01198",
+ "name": "GoldenGate Leather Journal Smart B397",
+ "brand": "GoldenGate",
+ "category": "handmade",
+ "price": 1058.64,
+ "list_price": 1574.78,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 1340,
+ "stock": 712,
+ "seller_id": "s198",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "GoldenGate Leather Journal Smart B397: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B397",
+  "weight_kg": 8.51,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "goldengate",
+  "smart"
+ ]
+}

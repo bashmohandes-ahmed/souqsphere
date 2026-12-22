@@ -1,0 +1,29 @@
+{
+ "id": "p0892",
+ "sku": "SS-GRO-00892",
+ "name": "Prism Honey Jar Turbo H991",
+ "brand": "Prism",
+ "category": "grocery",
+ "price": 2426.77,
+ "list_price": 4101.03,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 5906,
+ "stock": 227,
+ "seller_id": "s142",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Prism Honey Jar Turbo H991: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H991",
+  "weight_kg": 7.83,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "prism",
+  "turbo"
+ ]
+}

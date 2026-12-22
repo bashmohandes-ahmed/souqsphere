@@ -1,0 +1,29 @@
+{
+ "id": "p1484",
+ "sku": "SS-GAM-01484",
+ "name": "Flora Gaming Chair Classic B683",
+ "brand": "Flora",
+ "category": "gaming",
+ "price": 1700.82,
+ "list_price": 1877.19,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 6333,
+ "stock": 816,
+ "seller_id": "s234",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Flora Gaming Chair Classic B683: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B683",
+  "weight_kg": 15.05,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "flora",
+  "classic"
+ ]
+}

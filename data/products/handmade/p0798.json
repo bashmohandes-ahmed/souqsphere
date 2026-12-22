@@ -1,0 +1,29 @@
+{
+ "id": "p0798",
+ "sku": "SS-HAN-00798",
+ "name": "Topaz Leather Journal Smart R897",
+ "brand": "Topaz",
+ "category": "handmade",
+ "price": 2235.42,
+ "list_price": 2858.46,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 44771,
+ "stock": 194,
+ "seller_id": "s048",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Topaz Leather Journal Smart R897: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R897",
+  "weight_kg": 9.03,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "topaz",
+  "smart"
+ ]
+}

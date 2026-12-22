@@ -1,0 +1,29 @@
+{
+ "id": "p1191",
+ "sku": "SS-FIT-01191",
+ "name": "Sable Pull-Up Bar Deluxe U390",
+ "brand": "Sable",
+ "category": "fitness",
+ "price": 1714.32,
+ "list_price": 2633.84,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 10246,
+ "stock": 518,
+ "seller_id": "s191",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Sable Pull-Up Bar Deluxe U390: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U390",
+  "weight_kg": 1.1,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "sable",
+  "deluxe"
+ ]
+}

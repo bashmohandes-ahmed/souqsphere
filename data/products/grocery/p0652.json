@@ -1,0 +1,29 @@
+{
+ "id": "p0652",
+ "sku": "SS-GRO-00652",
+ "name": "Dune Olive Oil Turbo B751",
+ "brand": "Dune",
+ "category": "grocery",
+ "price": 103.27,
+ "list_price": 152.0,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 31503,
+ "stock": 338,
+ "seller_id": "s152",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Dune Olive Oil Turbo B751: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B751",
+  "weight_kg": 4.3,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "dune",
+  "turbo"
+ ]
+}

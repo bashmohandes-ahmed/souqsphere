@@ -1,0 +1,29 @@
+{
+ "id": "p0893",
+ "sku": "SS-HEA-00893",
+ "name": "Wave Massage Gun Neo I992",
+ "brand": "Wave",
+ "category": "health",
+ "price": 1966.2,
+ "list_price": 2311.88,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 31188,
+ "stock": 585,
+ "seller_id": "s143",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Wave Massage Gun Neo I992: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I992",
+  "weight_kg": 13.44,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "wave",
+  "neo"
+ ]
+}

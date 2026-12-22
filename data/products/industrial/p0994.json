@@ -1,0 +1,29 @@
+{
+ "id": "p0994",
+ "sku": "SS-IND-00994",
+ "name": "Pioneer Welding Mask Edge F193",
+ "brand": "Pioneer",
+ "category": "industrial",
+ "price": 1392.03,
+ "list_price": 1545.55,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 30213,
+ "stock": 410,
+ "seller_id": "s244",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Pioneer Welding Mask Edge F193: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F193",
+  "weight_kg": 10.67,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "pioneer",
+  "edge"
+ ]
+}

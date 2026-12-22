@@ -1,0 +1,29 @@
+{
+ "id": "p0116",
+ "sku": "SS-GIF-00116",
+ "name": "Nebula Gift Card $100 Air L215",
+ "brand": "Nebula",
+ "category": "gift-cards",
+ "price": 1223.51,
+ "list_price": 2073.16,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 42332,
+ "stock": 728,
+ "seller_id": "s116",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Nebula Gift Card $100 Air L215: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L215",
+  "weight_kg": 8.89,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "nebula",
+  "air"
+ ]
+}

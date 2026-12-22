@@ -1,0 +1,29 @@
+{
+ "id": "p1021",
+ "sku": "SS-JEW-01021",
+ "name": "PixelPro Gold Necklace Pro G220",
+ "brand": "PixelPro",
+ "category": "jewelry",
+ "price": 1436.47,
+ "list_price": 1913.07,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 19311,
+ "stock": 296,
+ "seller_id": "s021",
+ "prime": false,
+ "emoji": "💎",
+ "description": "PixelPro Gold Necklace Pro G220: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G220",
+  "weight_kg": 3.1,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "pixelpro",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0756",
+ "sku": "SS-GIF-00756",
+ "name": "Pulse Gaming Credit Air B855",
+ "brand": "Pulse",
+ "category": "gift-cards",
+ "price": 397.44,
+ "list_price": 620.69,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 43329,
+ "stock": 235,
+ "seller_id": "s006",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Pulse Gaming Credit Air B855: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B855",
+  "weight_kg": 7.52,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "pulse",
+  "air"
+ ]
+}

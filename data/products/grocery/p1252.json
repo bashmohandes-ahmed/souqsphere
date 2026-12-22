@@ -1,0 +1,29 @@
+{
+ "id": "p1252",
+ "sku": "SS-GRO-01252",
+ "name": "Pioneer Olive Oil Turbo D451",
+ "brand": "Pioneer",
+ "category": "grocery",
+ "price": 2347.67,
+ "list_price": 4395.14,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2985,
+ "stock": 5,
+ "seller_id": "s002",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Pioneer Olive Oil Turbo D451: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D451",
+  "weight_kg": 4.64,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "pioneer",
+  "turbo"
+ ]
+}

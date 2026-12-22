@@ -1,0 +1,29 @@
+{
+ "id": "p1221",
+ "sku": "SS-JEW-01221",
+ "name": "Summit Gold Necklace Pro Y420",
+ "brand": "Summit",
+ "category": "jewelry",
+ "price": 633.0,
+ "list_price": 1140.59,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 8016,
+ "stock": 791,
+ "seller_id": "s221",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Summit Gold Necklace Pro Y420: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y420",
+  "weight_kg": 14.54,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "summit",
+  "pro"
+ ]
+}

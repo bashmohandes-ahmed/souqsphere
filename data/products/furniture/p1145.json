@@ -1,0 +1,29 @@
+{
+ "id": "p1145",
+ "sku": "SS-FUR-01145",
+ "name": "Zenith Office Desk Eco A344",
+ "brand": "Zenith",
+ "category": "furniture",
+ "price": 696.37,
+ "list_price": 1319.75,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 23711,
+ "stock": 595,
+ "seller_id": "s145",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Zenith Office Desk Eco A344: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A344",
+  "weight_kg": 8.7,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "zenith",
+  "eco"
+ ]
+}

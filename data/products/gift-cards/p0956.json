@@ -1,0 +1,29 @@
+{
+ "id": "p0956",
+ "sku": "SS-GIF-00956",
+ "name": "Horizon Gaming Credit Air T155",
+ "brand": "Horizon",
+ "category": "gift-cards",
+ "price": 223.64,
+ "list_price": 372.46,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 46324,
+ "stock": 294,
+ "seller_id": "s206",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Horizon Gaming Credit Air T155: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T155",
+  "weight_kg": 7.74,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "horizon",
+  "air"
+ ]
+}

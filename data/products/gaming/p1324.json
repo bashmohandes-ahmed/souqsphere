@@ -1,0 +1,29 @@
+{
+ "id": "p1324",
+ "sku": "SS-GAM-01324",
+ "name": "Delta RGB Mouse Classic X523",
+ "brand": "Delta",
+ "category": "gaming",
+ "price": 1651.48,
+ "list_price": 2634.52,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 3791,
+ "stock": 646,
+ "seller_id": "s074",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Delta RGB Mouse Classic X523: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X523",
+  "weight_kg": 17.64,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "delta",
+  "classic"
+ ]
+}

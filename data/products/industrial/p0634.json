@@ -1,0 +1,29 @@
+{
+ "id": "p0634",
+ "sku": "SS-IND-00634",
+ "name": "Prism Safety Helmet Edge J733",
+ "brand": "Prism",
+ "category": "industrial",
+ "price": 1789.87,
+ "list_price": 3064.44,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 41358,
+ "stock": 181,
+ "seller_id": "s134",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Prism Safety Helmet Edge J733: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J733",
+  "weight_kg": 5.71,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "prism",
+  "edge"
+ ]
+}

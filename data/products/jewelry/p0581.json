@@ -1,0 +1,29 @@
+{
+ "id": "p0581",
+ "sku": "SS-JEW-00581",
+ "name": "Heritage Charm Pendant Pro I680",
+ "brand": "Heritage",
+ "category": "jewelry",
+ "price": 1825.55,
+ "list_price": 2328.44,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 15570,
+ "stock": 98,
+ "seller_id": "s081",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Heritage Charm Pendant Pro I680: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I680",
+  "weight_kg": 0.99,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "heritage",
+  "pro"
+ ]
+}

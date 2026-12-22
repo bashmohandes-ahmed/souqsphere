@@ -1,0 +1,29 @@
+{
+ "id": "p1452",
+ "sku": "SS-GRO-01452",
+ "name": "NordicStyle Olive Oil Turbo V651",
+ "brand": "NordicStyle",
+ "category": "grocery",
+ "price": 2026.14,
+ "list_price": 3564.29,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 27472,
+ "stock": 435,
+ "seller_id": "s202",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "NordicStyle Olive Oil Turbo V651: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V651",
+  "weight_kg": 12.38,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "nordicstyle",
+  "turbo"
+ ]
+}

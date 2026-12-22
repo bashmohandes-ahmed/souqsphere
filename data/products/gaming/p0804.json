@@ -1,0 +1,29 @@
+{
+ "id": "p0804",
+ "sku": "SS-GAM-00804",
+ "name": "Nebula Gaming Controller Classic X903",
+ "brand": "Nebula",
+ "category": "gaming",
+ "price": 324.84,
+ "list_price": 486.24,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 35442,
+ "stock": 33,
+ "seller_id": "s054",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Nebula Gaming Controller Classic X903: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X903",
+  "weight_kg": 9.09,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "nebula",
+  "classic"
+ ]
+}

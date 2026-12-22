@@ -1,0 +1,29 @@
+{
+ "id": "p1031",
+ "sku": "SS-FIT-01031",
+ "name": "Quest Treadmill Deluxe Q230",
+ "brand": "Quest",
+ "category": "fitness",
+ "price": 1889.17,
+ "list_price": 2169.89,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 26135,
+ "stock": 487,
+ "seller_id": "s031",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Quest Treadmill Deluxe Q230: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q230",
+  "weight_kg": 5.49,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "quest",
+  "deluxe"
+ ]
+}

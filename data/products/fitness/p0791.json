@@ -1,0 +1,29 @@
+{
+ "id": "p0791",
+ "sku": "SS-FIT-00791",
+ "name": "Summit Pull-Up Bar Deluxe K890",
+ "brand": "Summit",
+ "category": "fitness",
+ "price": 738.86,
+ "list_price": 1370.56,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 16891,
+ "stock": 897,
+ "seller_id": "s041",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Summit Pull-Up Bar Deluxe K890: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K890",
+  "weight_kg": 9.73,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "summit",
+  "deluxe"
+ ]
+}

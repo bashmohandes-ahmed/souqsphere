@@ -1,0 +1,29 @@
+{
+ "id": "p0631",
+ "sku": "SS-FIT-00631",
+ "name": "Quantum Treadmill Deluxe G730",
+ "brand": "Quantum",
+ "category": "fitness",
+ "price": 1552.91,
+ "list_price": 2253.87,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 7855,
+ "stock": 888,
+ "seller_id": "s131",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Quantum Treadmill Deluxe G730: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G730",
+  "weight_kg": 12.28,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "quantum",
+  "deluxe"
+ ]
+}

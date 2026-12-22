@@ -1,0 +1,29 @@
+{
+ "id": "p1311",
+ "sku": "SS-FIT-01311",
+ "name": "Yield Kettlebell Deluxe K510",
+ "brand": "Yield",
+ "category": "fitness",
+ "price": 1923.82,
+ "list_price": 3279.31,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 9910,
+ "stock": 873,
+ "seller_id": "s061",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Yield Kettlebell Deluxe K510: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K510",
+  "weight_kg": 12.45,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "yield",
+  "deluxe"
+ ]
+}

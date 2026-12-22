@@ -1,0 +1,29 @@
+{
+ "id": "p0541",
+ "sku": "SS-JEW-00541",
+ "name": "Alpine Pearl Earrings Pro U640",
+ "brand": "Alpine",
+ "category": "jewelry",
+ "price": 1391.54,
+ "list_price": 2111.8,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6681,
+ "stock": 823,
+ "seller_id": "s041",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Alpine Pearl Earrings Pro U640: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U640",
+  "weight_kg": 14.31,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "alpine",
+  "pro"
+ ]
+}

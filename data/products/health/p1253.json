@@ -1,0 +1,29 @@
+{
+ "id": "p1253",
+ "sku": "SS-HEA-01253",
+ "name": "Walnut Blood Pressure Monitor Neo E452",
+ "brand": "Walnut",
+ "category": "health",
+ "price": 1550.42,
+ "list_price": 2026.6,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 24310,
+ "stock": 135,
+ "seller_id": "s003",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Walnut Blood Pressure Monitor Neo E452: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E452",
+  "weight_kg": 17.43,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "walnut",
+  "neo"
+ ]
+}

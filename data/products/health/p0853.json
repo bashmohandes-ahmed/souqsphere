@@ -1,0 +1,29 @@
+{
+ "id": "p0853",
+ "sku": "SS-HEA-00853",
+ "name": "Solaris Blood Pressure Monitor Neo U952",
+ "brand": "Solaris",
+ "category": "health",
+ "price": 611.26,
+ "list_price": 1145.2,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 45272,
+ "stock": 486,
+ "seller_id": "s103",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Solaris Blood Pressure Monitor Neo U952: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U952",
+  "weight_kg": 12.42,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "solaris",
+  "neo"
+ ]
+}

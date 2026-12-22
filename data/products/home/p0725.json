@@ -1,0 +1,29 @@
+{
+ "id": "p0725",
+ "sku": "SS-HOM-00725",
+ "name": "Yonder Ceramic Dinner Set Eco W824",
+ "brand": "Yonder",
+ "category": "home",
+ "price": 1652.84,
+ "list_price": 2401.39,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 8940,
+ "stock": 764,
+ "seller_id": "s225",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Yonder Ceramic Dinner Set Eco W824: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W824",
+  "weight_kg": 7.1,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "yonder",
+  "eco"
+ ]
+}

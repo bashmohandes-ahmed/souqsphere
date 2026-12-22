@@ -1,0 +1,29 @@
+{
+ "id": "p0645",
+ "sku": "SS-HOM-00645",
+ "name": "BluePeak Espresso Maker Eco U744",
+ "brand": "BluePeak",
+ "category": "home",
+ "price": 940.72,
+ "list_price": 1499.76,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 40840,
+ "stock": 49,
+ "seller_id": "s145",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "BluePeak Espresso Maker Eco U744: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U744",
+  "weight_kg": 10.73,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "home",
+  "bluepeak",
+  "eco"
+ ]
+}

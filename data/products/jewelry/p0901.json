@@ -1,0 +1,29 @@
+{
+ "id": "p0901",
+ "sku": "SS-JEW-00901",
+ "name": "Atlas Diamond Ring Pro Q100",
+ "brand": "Atlas",
+ "category": "jewelry",
+ "price": 2131.79,
+ "list_price": 2442.0,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 40701,
+ "stock": 151,
+ "seller_id": "s151",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Atlas Diamond Ring Pro Q100: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q100",
+  "weight_kg": 15.65,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "atlas",
+  "pro"
+ ]
+}

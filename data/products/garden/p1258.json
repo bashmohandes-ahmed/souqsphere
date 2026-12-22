@@ -1,0 +1,29 @@
+{
+ "id": "p1258",
+ "sku": "SS-GAR-01258",
+ "name": "Willow Pruning Shears Smart J457",
+ "brand": "Willow",
+ "category": "garden",
+ "price": 2231.32,
+ "list_price": 2941.35,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 9916,
+ "stock": 569,
+ "seller_id": "s008",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Willow Pruning Shears Smart J457: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J457",
+  "weight_kg": 15.37,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "willow",
+  "smart"
+ ]
+}

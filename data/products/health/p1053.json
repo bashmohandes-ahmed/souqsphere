@@ -1,0 +1,29 @@
+{
+ "id": "p1053",
+ "sku": "SS-HEA-01053",
+ "name": "Yield Blood Pressure Monitor Neo M252",
+ "brand": "Yield",
+ "category": "health",
+ "price": 2110.06,
+ "list_price": 3616.21,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 35400,
+ "stock": 231,
+ "seller_id": "s053",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Yield Blood Pressure Monitor Neo M252: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M252",
+  "weight_kg": 0.16,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "health",
+  "yield",
+  "neo"
+ ]
+}

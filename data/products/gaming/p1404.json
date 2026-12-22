@@ -1,0 +1,29 @@
+{
+ "id": "p1404",
+ "sku": "SS-GAM-01404",
+ "name": "Skyline Gaming Controller Classic Z603",
+ "brand": "Skyline",
+ "category": "gaming",
+ "price": 159.62,
+ "list_price": 276.47,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 40028,
+ "stock": 641,
+ "seller_id": "s154",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Skyline Gaming Controller Classic Z603: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z603",
+  "weight_kg": 7.83,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "skyline",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0831",
+ "sku": "SS-FIT-00831",
+ "name": "Sierra Treadmill Deluxe Y930",
+ "brand": "Sierra",
+ "category": "fitness",
+ "price": 1872.78,
+ "list_price": 3362.95,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 41932,
+ "stock": 654,
+ "seller_id": "s081",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Sierra Treadmill Deluxe Y930: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y930",
+  "weight_kg": 9.65,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "sierra",
+  "deluxe"
+ ]
+}

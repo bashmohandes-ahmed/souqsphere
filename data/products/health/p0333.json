@@ -1,0 +1,29 @@
+{
+ "id": "p0333",
+ "sku": "SS-HEA-00333",
+ "name": "PixelPro First Aid Kit Neo U432",
+ "brand": "PixelPro",
+ "category": "health",
+ "price": 609.03,
+ "list_price": 935.89,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 12506,
+ "stock": 19,
+ "seller_id": "s083",
+ "prime": true,
+ "emoji": "💊",
+ "description": "PixelPro First Aid Kit Neo U432: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U432",
+  "weight_kg": 7.99,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "health",
+  "pixelpro",
+  "neo"
+ ]
+}

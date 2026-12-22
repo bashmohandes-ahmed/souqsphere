@@ -1,0 +1,29 @@
+{
+ "id": "p1098",
+ "sku": "SS-GAR-01098",
+ "name": "Harbor Solar Lights Smart F297",
+ "brand": "Harbor",
+ "category": "garden",
+ "price": 742.69,
+ "list_price": 1188.67,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 31446,
+ "stock": 685,
+ "seller_id": "s098",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Harbor Solar Lights Smart F297: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F297",
+  "weight_kg": 5.56,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "garden",
+  "harbor",
+  "smart"
+ ]
+}

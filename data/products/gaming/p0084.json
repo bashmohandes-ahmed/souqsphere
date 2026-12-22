@@ -1,0 +1,29 @@
+{
+ "id": "p0084",
+ "sku": "SS-GAM-00084",
+ "name": "Jade Gaming Chair Classic F183",
+ "brand": "Jade",
+ "category": "gaming",
+ "price": 1395.17,
+ "list_price": 2552.95,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 8741,
+ "stock": 820,
+ "seller_id": "s084",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Jade Gaming Chair Classic F183: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F183",
+  "weight_kg": 8.42,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "jade",
+  "classic"
+ ]
+}

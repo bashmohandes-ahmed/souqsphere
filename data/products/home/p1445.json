@@ -1,0 +1,29 @@
+{
+ "id": "p1445",
+ "sku": "SS-HOM-01445",
+ "name": "Quartz Espresso Maker Eco O644",
+ "brand": "Quartz",
+ "category": "home",
+ "price": 2494.0,
+ "list_price": 4735.22,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 35597,
+ "stock": 267,
+ "seller_id": "s195",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Quartz Espresso Maker Eco O644: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O644",
+  "weight_kg": 0.25,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "quartz",
+  "eco"
+ ]
+}

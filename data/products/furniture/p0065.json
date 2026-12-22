@@ -1,0 +1,29 @@
+{
+ "id": "p0065",
+ "sku": "SS-FUR-00065",
+ "name": "Heritage Oak Dining Table Eco M164",
+ "brand": "Heritage",
+ "category": "furniture",
+ "price": 1178.9,
+ "list_price": 1437.83,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 22918,
+ "stock": 312,
+ "seller_id": "s065",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Heritage Oak Dining Table Eco M164: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M164",
+  "weight_kg": 14.79,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "heritage",
+  "eco"
+ ]
+}

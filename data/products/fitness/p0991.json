@@ -1,0 +1,29 @@
+{
+ "id": "p0991",
+ "sku": "SS-FIT-00991",
+ "name": "Umbra Pull-Up Bar Deluxe C190",
+ "brand": "Umbra",
+ "category": "fitness",
+ "price": 982.83,
+ "list_price": 1616.43,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 21286,
+ "stock": 464,
+ "seller_id": "s241",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Umbra Pull-Up Bar Deluxe C190: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C190",
+  "weight_kg": 8.83,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "umbra",
+  "deluxe"
+ ]
+}

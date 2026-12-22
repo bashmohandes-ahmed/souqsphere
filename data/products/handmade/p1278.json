@@ -1,0 +1,29 @@
+{
+ "id": "p1278",
+ "sku": "SS-HAN-01278",
+ "name": "Zinc Ceramic Mug Smart D477",
+ "brand": "Zinc",
+ "category": "handmade",
+ "price": 2432.34,
+ "list_price": 3952.49,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 46771,
+ "stock": 158,
+ "seller_id": "s028",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Zinc Ceramic Mug Smart D477: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D477",
+  "weight_kg": 16.76,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "zinc",
+  "smart"
+ ]
+}

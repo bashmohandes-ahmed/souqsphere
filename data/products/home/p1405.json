@@ -1,0 +1,29 @@
+{
+ "id": "p1405",
+ "sku": "SS-HOM-01405",
+ "name": "Quantum Air Fryer Eco A604",
+ "brand": "Quantum",
+ "category": "home",
+ "price": 258.95,
+ "list_price": 284.18,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 25002,
+ "stock": 411,
+ "seller_id": "s155",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Quantum Air Fryer Eco A604: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A604",
+  "weight_kg": 1.82,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "quantum",
+  "eco"
+ ]
+}

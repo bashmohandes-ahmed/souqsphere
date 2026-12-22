@@ -1,0 +1,29 @@
+{
+ "id": "p0598",
+ "sku": "SS-HAN-00598",
+ "name": "Vista Leather Journal Smart Z697",
+ "brand": "Vista",
+ "category": "handmade",
+ "price": 1458.19,
+ "list_price": 2726.97,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6925,
+ "stock": 576,
+ "seller_id": "s098",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Vista Leather Journal Smart Z697: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z697",
+  "weight_kg": 14.05,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "vista",
+  "smart"
+ ]
+}

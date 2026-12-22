@@ -1,0 +1,29 @@
+{
+ "id": "p1274",
+ "sku": "SS-IND-01274",
+ "name": "Xenon Industrial Fan Edge Z473",
+ "brand": "Xenon",
+ "category": "industrial",
+ "price": 389.4,
+ "list_price": 507.69,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 20325,
+ "stock": 701,
+ "seller_id": "s024",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Xenon Industrial Fan Edge Z473: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z473",
+  "weight_kg": 10.9,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "xenon",
+  "edge"
+ ]
+}

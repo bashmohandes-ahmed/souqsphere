@@ -1,0 +1,29 @@
+{
+ "id": "p1194",
+ "sku": "SS-IND-01194",
+ "name": "NordicStyle Welding Mask Edge X393",
+ "brand": "NordicStyle",
+ "category": "industrial",
+ "price": 2024.02,
+ "list_price": 3129.89,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 40973,
+ "stock": 349,
+ "seller_id": "s194",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "NordicStyle Welding Mask Edge X393: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X393",
+  "weight_kg": 6.91,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "industrial",
+  "nordicstyle",
+  "edge"
+ ]
+}

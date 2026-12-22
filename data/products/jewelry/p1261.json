@@ -1,0 +1,29 @@
+{
+ "id": "p1261",
+ "sku": "SS-JEW-01261",
+ "name": "Sierra Silver Bracelet Pro M460",
+ "brand": "Sierra",
+ "category": "jewelry",
+ "price": 2317.45,
+ "list_price": 2513.68,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 46469,
+ "stock": 574,
+ "seller_id": "s011",
+ "prime": false,
+ "emoji": "💎",
+ "description": "Sierra Silver Bracelet Pro M460: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M460",
+  "weight_kg": 8.79,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "sierra",
+  "pro"
+ ]
+}

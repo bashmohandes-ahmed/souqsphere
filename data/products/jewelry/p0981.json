@@ -1,0 +1,29 @@
+{
+ "id": "p0981",
+ "sku": "SS-JEW-00981",
+ "name": "Kite Charm Pendant Pro S180",
+ "brand": "Kite",
+ "category": "jewelry",
+ "price": 800.95,
+ "list_price": 1141.31,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 9788,
+ "stock": 161,
+ "seller_id": "s231",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Kite Charm Pendant Pro S180: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S180",
+  "weight_kg": 5.0,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "jewelry",
+  "kite",
+  "pro"
+ ]
+}

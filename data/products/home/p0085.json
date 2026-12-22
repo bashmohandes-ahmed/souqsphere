@@ -1,0 +1,29 @@
+{
+ "id": "p0085",
+ "sku": "SS-HOM-00085",
+ "name": "Quest Robot Vacuum Eco G184",
+ "brand": "Quest",
+ "category": "home",
+ "price": 1329.64,
+ "list_price": 2027.82,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 29007,
+ "stock": 627,
+ "seller_id": "s085",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Quest Robot Vacuum Eco G184: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G184",
+  "weight_kg": 14.69,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "quest",
+  "eco"
+ ]
+}

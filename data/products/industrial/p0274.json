@@ -1,0 +1,29 @@
+{
+ "id": "p0274",
+ "sku": "SS-IND-00274",
+ "name": "MotionLab Industrial Fan Edge N373",
+ "brand": "MotionLab",
+ "category": "industrial",
+ "price": 2183.09,
+ "list_price": 2373.03,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 24467,
+ "stock": 259,
+ "seller_id": "s024",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "MotionLab Industrial Fan Edge N373: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N373",
+  "weight_kg": 13.48,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "motionlab",
+  "edge"
+ ]
+}

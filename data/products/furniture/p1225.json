@@ -1,0 +1,29 @@
+{
+ "id": "p1225",
+ "sku": "SS-FUR-01225",
+ "name": "Yield Sofa 3-Seater Eco C424",
+ "brand": "Yield",
+ "category": "furniture",
+ "price": 1189.28,
+ "list_price": 1497.77,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 9499,
+ "stock": 371,
+ "seller_id": "s225",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Yield Sofa 3-Seater Eco C424: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C424",
+  "weight_kg": 8.61,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "yield",
+  "eco"
+ ]
+}

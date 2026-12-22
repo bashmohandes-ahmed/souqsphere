@@ -1,0 +1,29 @@
+{
+ "id": "p1238",
+ "sku": "SS-HAN-01238",
+ "name": "Delta Handwoven Rug Smart P437",
+ "brand": "Delta",
+ "category": "handmade",
+ "price": 1486.47,
+ "list_price": 2079.23,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 29591,
+ "stock": 489,
+ "seller_id": "s238",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Delta Handwoven Rug Smart P437: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P437",
+  "weight_kg": 15.74,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "handmade",
+  "delta",
+  "smart"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1085",
+ "sku": "SS-HOM-01085",
+ "name": "Crystal Robot Vacuum Eco S284",
+ "brand": "Crystal",
+ "category": "home",
+ "price": 1693.07,
+ "list_price": 2246.42,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 21376,
+ "stock": 233,
+ "seller_id": "s085",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Crystal Robot Vacuum Eco S284: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S284",
+  "weight_kg": 1.86,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "crystal",
+  "eco"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0684",
+ "sku": "SS-GAM-00684",
+ "name": "Vista Gaming Chair Classic H783",
+ "brand": "Vista",
+ "category": "gaming",
+ "price": 2389.74,
+ "list_price": 2782.71,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 34760,
+ "stock": 753,
+ "seller_id": "s184",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Vista Gaming Chair Classic H783: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H783",
+  "weight_kg": 0.97,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "vista",
+  "classic"
+ ]
+}

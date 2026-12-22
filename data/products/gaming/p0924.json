@@ -1,0 +1,29 @@
+{
+ "id": "p0924",
+ "sku": "SS-GAM-00924",
+ "name": "OrbitX RGB Mouse Classic N123",
+ "brand": "OrbitX",
+ "category": "gaming",
+ "price": 1532.23,
+ "list_price": 2385.54,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 1712,
+ "stock": 367,
+ "seller_id": "s174",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "OrbitX RGB Mouse Classic N123: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N123",
+  "weight_kg": 1.52,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "orbitx",
+  "classic"
+ ]
+}

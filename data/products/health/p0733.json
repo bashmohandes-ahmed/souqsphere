@@ -1,0 +1,29 @@
+{
+ "id": "p0733",
+ "sku": "SS-HEA-00733",
+ "name": "Umbra First Aid Kit Neo E832",
+ "brand": "Umbra",
+ "category": "health",
+ "price": 1680.18,
+ "list_price": 2122.21,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 38052,
+ "stock": 498,
+ "seller_id": "s233",
+ "prime": false,
+ "emoji": "💊",
+ "description": "Umbra First Aid Kit Neo E832: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E832",
+  "weight_kg": 17.13,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "health",
+  "umbra",
+  "neo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0532",
+ "sku": "SS-GRO-00532",
+ "name": "MotionLab Protein Bars Turbo L631",
+ "brand": "MotionLab",
+ "category": "grocery",
+ "price": 216.74,
+ "list_price": 245.19,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 25847,
+ "stock": 76,
+ "seller_id": "s032",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "MotionLab Protein Bars Turbo L631: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L631",
+  "weight_kg": 10.69,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "motionlab",
+  "turbo"
+ ]
+}

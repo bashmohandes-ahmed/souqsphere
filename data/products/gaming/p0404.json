@@ -1,0 +1,29 @@
+{
+ "id": "p0404",
+ "sku": "SS-GAM-00404",
+ "name": "Nomad Gaming Controller Classic N503",
+ "brand": "Nomad",
+ "category": "gaming",
+ "price": 2362.3,
+ "list_price": 3822.16,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27029,
+ "stock": 140,
+ "seller_id": "s154",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "Nomad Gaming Controller Classic N503: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N503",
+  "weight_kg": 15.18,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gaming",
+  "nomad",
+  "classic"
+ ]
+}

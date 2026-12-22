@@ -1,0 +1,29 @@
+{
+ "id": "p1301",
+ "sku": "SS-JEW-01301",
+ "name": "Opal Diamond Ring Pro A500",
+ "brand": "Opal",
+ "category": "jewelry",
+ "price": 1045.33,
+ "list_price": 1518.17,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 42351,
+ "stock": 355,
+ "seller_id": "s051",
+ "prime": true,
+ "emoji": "💎",
+ "description": "Opal Diamond Ring Pro A500: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A500",
+  "weight_kg": 8.13,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "jewelry",
+  "opal",
+  "pro"
+ ]
+}

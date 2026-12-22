@@ -1,0 +1,29 @@
+{
+ "id": "p1284",
+ "sku": "SS-GAM-01284",
+ "name": "GoldenGate Gaming Chair Classic J483",
+ "brand": "GoldenGate",
+ "category": "gaming",
+ "price": 1159.41,
+ "list_price": 1992.16,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 2969,
+ "stock": 85,
+ "seller_id": "s034",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "GoldenGate Gaming Chair Classic J483: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J483",
+  "weight_kg": 7.55,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "goldengate",
+  "classic"
+ ]
+}

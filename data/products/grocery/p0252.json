@@ -1,0 +1,29 @@
+{
+ "id": "p0252",
+ "sku": "SS-GRO-00252",
+ "name": "GoldenGate Olive Oil Turbo R351",
+ "brand": "GoldenGate",
+ "category": "grocery",
+ "price": 50.46,
+ "list_price": 66.23,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 22398,
+ "stock": 784,
+ "seller_id": "s002",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "GoldenGate Olive Oil Turbo R351: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R351",
+  "weight_kg": 8.8,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "grocery",
+  "goldengate",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0292",
+ "sku": "SS-GRO-00292",
+ "name": "Delta Honey Jar Turbo F391",
+ "brand": "Delta",
+ "category": "grocery",
+ "price": 997.69,
+ "list_price": 1598.43,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 7437,
+ "stock": 26,
+ "seller_id": "s042",
+ "prime": false,
+ "emoji": "🛒",
+ "description": "Delta Honey Jar Turbo F391: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F391",
+  "weight_kg": 13.27,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "grocery",
+  "delta",
+  "turbo"
+ ]
+}

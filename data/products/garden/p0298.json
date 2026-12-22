@@ -1,0 +1,29 @@
+{
+ "id": "p0298",
+ "sku": "SS-GAR-00298",
+ "name": "Lumina Solar Lights Smart L397",
+ "brand": "Lumina",
+ "category": "garden",
+ "price": 1984.48,
+ "list_price": 2941.88,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 13174,
+ "stock": 811,
+ "seller_id": "s048",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Lumina Solar Lights Smart L397: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L397",
+  "weight_kg": 2.59,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "lumina",
+  "smart"
+ ]
+}

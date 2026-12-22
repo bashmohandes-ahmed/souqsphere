@@ -1,0 +1,29 @@
+{
+ "id": "p1234",
+ "sku": "SS-IND-01234",
+ "name": "Nebula Safety Helmet Edge L433",
+ "brand": "Nebula",
+ "category": "industrial",
+ "price": 170.51,
+ "list_price": 240.03,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 35898,
+ "stock": 755,
+ "seller_id": "s234",
+ "prime": false,
+ "emoji": "🏭",
+ "description": "Nebula Safety Helmet Edge L433: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L433",
+  "weight_kg": 5.95,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "industrial",
+  "nebula",
+  "edge"
+ ]
+}

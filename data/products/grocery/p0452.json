@@ -1,0 +1,29 @@
+{
+ "id": "p0452",
+ "sku": "SS-GRO-00452",
+ "name": "Flora Olive Oil Turbo J551",
+ "brand": "Flora",
+ "category": "grocery",
+ "price": 1805.65,
+ "list_price": 2590.35,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 2931,
+ "stock": 829,
+ "seller_id": "s202",
+ "prime": true,
+ "emoji": "🛒",
+ "description": "Flora Olive Oil Turbo J551: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J551",
+  "weight_kg": 12.82,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "grocery",
+  "flora",
+  "turbo"
+ ]
+}

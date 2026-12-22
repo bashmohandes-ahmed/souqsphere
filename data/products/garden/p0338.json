@@ -1,0 +1,29 @@
+{
+ "id": "p0338",
+ "sku": "SS-GAR-00338",
+ "name": "GoldenGate Planter Set Smart Z437",
+ "brand": "GoldenGate",
+ "category": "garden",
+ "price": 1702.78,
+ "list_price": 2951.1,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 31734,
+ "stock": 196,
+ "seller_id": "s088",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "GoldenGate Planter Set Smart Z437: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z437",
+  "weight_kg": 17.24,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "goldengate",
+  "smart"
+ ]
+}

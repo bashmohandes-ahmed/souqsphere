@@ -1,0 +1,29 @@
+{
+ "id": "p1078",
+ "sku": "SS-HAN-01078",
+ "name": "Birch Ceramic Mug Smart L277",
+ "brand": "Birch",
+ "category": "handmade",
+ "price": 1395.93,
+ "list_price": 1693.43,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 6273,
+ "stock": 633,
+ "seller_id": "s078",
+ "prime": false,
+ "emoji": "🧶",
+ "description": "Birch Ceramic Mug Smart L277: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L277",
+  "weight_kg": 6.58,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "handmade",
+  "birch",
+  "smart"
+ ]
+}

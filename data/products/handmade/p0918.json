@@ -1,0 +1,29 @@
+{
+ "id": "p0918",
+ "sku": "SS-HAN-00918",
+ "name": "Zephyr Wooden Clock Smart H117",
+ "brand": "Zephyr",
+ "category": "handmade",
+ "price": 349.44,
+ "list_price": 571.42,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 8866,
+ "stock": 440,
+ "seller_id": "s168",
+ "prime": true,
+ "emoji": "🧶",
+ "description": "Zephyr Wooden Clock Smart H117: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H117",
+  "weight_kg": 17.92,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "handmade",
+  "zephyr",
+  "smart"
+ ]
+}

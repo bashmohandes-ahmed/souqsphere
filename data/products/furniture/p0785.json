@@ -1,0 +1,29 @@
+{
+ "id": "p0785",
+ "sku": "SS-FUR-00785",
+ "name": "Opal Bed Frame Eco E884",
+ "brand": "Opal",
+ "category": "furniture",
+ "price": 1960.19,
+ "list_price": 2908.85,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 40320,
+ "stock": 173,
+ "seller_id": "s035",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Opal Bed Frame Eco E884: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E884",
+  "weight_kg": 12.17,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "opal",
+  "eco"
+ ]
+}

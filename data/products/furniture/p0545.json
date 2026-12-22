@@ -1,0 +1,29 @@
+{
+ "id": "p0545",
+ "sku": "SS-FUR-00545",
+ "name": "Quantum Office Desk Eco Y644",
+ "brand": "Quantum",
+ "category": "furniture",
+ "price": 326.2,
+ "list_price": 593.46,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 21731,
+ "stock": 125,
+ "seller_id": "s045",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Quantum Office Desk Eco Y644: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y644",
+  "weight_kg": 0.86,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "quantum",
+  "eco"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0458",
+ "sku": "SS-GAR-00458",
+ "name": "Skyline Pruning Shears Smart P557",
+ "brand": "Skyline",
+ "category": "garden",
+ "price": 1344.0,
+ "list_price": 1829.08,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 7471,
+ "stock": 268,
+ "seller_id": "s208",
+ "prime": true,
+ "emoji": "🌱",
+ "description": "Skyline Pruning Shears Smart P557: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P557",
+  "weight_kg": 12.11,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "garden",
+  "skyline",
+  "smart"
+ ]
+}

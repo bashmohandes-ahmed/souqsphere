@@ -1,0 +1,29 @@
+{
+ "id": "p0025",
+ "sku": "SS-FUR-00025",
+ "name": "Alpine Sofa 3-Seater Eco Y124",
+ "brand": "Alpine",
+ "category": "furniture",
+ "price": 1223.58,
+ "list_price": 1401.11,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 20156,
+ "stock": 245,
+ "seller_id": "s025",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Alpine Sofa 3-Seater Eco Y124: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y124",
+  "weight_kg": 1.14,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "alpine",
+  "eco"
+ ]
+}

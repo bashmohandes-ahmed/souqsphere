@@ -1,0 +1,29 @@
+{
+ "id": "p1236",
+ "sku": "SS-GIF-01236",
+ "name": "Prism Gift Card $25 Air N435",
+ "brand": "Prism",
+ "category": "gift-cards",
+ "price": 1603.9,
+ "list_price": 1688.29,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 20027,
+ "stock": 321,
+ "seller_id": "s236",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Prism Gift Card $25 Air N435: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N435",
+  "weight_kg": 10.41,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "prism",
+  "air"
+ ]
+}

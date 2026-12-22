@@ -1,0 +1,29 @@
+{
+ "id": "p1245",
+ "sku": "SS-HOM-01245",
+ "name": "Atlas Espresso Maker Eco W444",
+ "brand": "Atlas",
+ "category": "home",
+ "price": 300.56,
+ "list_price": 497.89,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 17448,
+ "stock": 294,
+ "seller_id": "s245",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Atlas Espresso Maker Eco W444: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W444",
+  "weight_kg": 13.46,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "home",
+  "atlas",
+  "eco"
+ ]
+}

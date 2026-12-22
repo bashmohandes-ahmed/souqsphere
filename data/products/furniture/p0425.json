@@ -1,0 +1,29 @@
+{
+ "id": "p0425",
+ "sku": "SS-FUR-00425",
+ "name": "Onyx Sofa 3-Seater Eco I524",
+ "brand": "Onyx",
+ "category": "furniture",
+ "price": 1783.49,
+ "list_price": 1997.03,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 46643,
+ "stock": 802,
+ "seller_id": "s175",
+ "prime": true,
+ "emoji": "🛋️",
+ "description": "Onyx Sofa 3-Seater Eco I524: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I524",
+  "weight_kg": 11.45,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "furniture",
+  "onyx",
+  "eco"
+ ]
+}

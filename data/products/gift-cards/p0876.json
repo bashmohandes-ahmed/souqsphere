@@ -1,0 +1,29 @@
+{
+ "id": "p0876",
+ "sku": "SS-GIF-00876",
+ "name": "MotionLab Gift Card $50 Air R975",
+ "brand": "MotionLab",
+ "category": "gift-cards",
+ "price": 1376.61,
+ "list_price": 2035.99,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 34992,
+ "stock": 614,
+ "seller_id": "s126",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "MotionLab Gift Card $50 Air R975: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R975",
+  "weight_kg": 8.03,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gift-cards",
+  "motionlab",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1498",
+ "sku": "SS-GAR-01498",
+ "name": "Raven Solar Lights Smart P697",
+ "brand": "Raven",
+ "category": "garden",
+ "price": 598.72,
+ "list_price": 997.77,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 29083,
+ "stock": 756,
+ "seller_id": "s248",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Raven Solar Lights Smart P697: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P697",
+  "weight_kg": 15.8,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "raven",
+  "smart"
+ ]
+}

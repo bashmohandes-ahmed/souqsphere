@@ -1,0 +1,29 @@
+{
+ "id": "p0484",
+ "sku": "SS-GAM-00484",
+ "name": "Willow Gaming Chair Classic P583",
+ "brand": "Willow",
+ "category": "gaming",
+ "price": 898.4,
+ "list_price": 991.68,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 14278,
+ "stock": 439,
+ "seller_id": "s234",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Willow Gaming Chair Classic P583: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P583",
+  "weight_kg": 14.86,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "willow",
+  "classic"
+ ]
+}

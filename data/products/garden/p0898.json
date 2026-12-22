@@ -1,0 +1,29 @@
+{
+ "id": "p0898",
+ "sku": "SS-GAR-00898",
+ "name": "AeroSound Solar Lights Smart N997",
+ "brand": "AeroSound",
+ "category": "garden",
+ "price": 915.97,
+ "list_price": 1110.08,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 42955,
+ "stock": 24,
+ "seller_id": "s148",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "AeroSound Solar Lights Smart N997: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N997",
+  "weight_kg": 13.88,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "aerosound",
+  "smart"
+ ]
+}

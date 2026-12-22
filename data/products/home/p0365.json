@@ -1,0 +1,29 @@
+{
+ "id": "p0365",
+ "sku": "SS-HOM-00365",
+ "name": "Yield LED Lamp Eco A464",
+ "brand": "Yield",
+ "category": "home",
+ "price": 622.17,
+ "list_price": 1052.42,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 5368,
+ "stock": 538,
+ "seller_id": "s115",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "Yield LED Lamp Eco A464: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A464",
+  "weight_kg": 8.1,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "yield",
+  "eco"
+ ]
+}

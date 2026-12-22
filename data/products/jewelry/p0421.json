@@ -1,0 +1,29 @@
+{
+ "id": "p0421",
+ "sku": "SS-JEW-00421",
+ "name": "EchoWave Gold Necklace Pro E520",
+ "brand": "EchoWave",
+ "category": "jewelry",
+ "price": 867.57,
+ "list_price": 982.99,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 4984,
+ "stock": 348,
+ "seller_id": "s171",
+ "prime": false,
+ "emoji": "💎",
+ "description": "EchoWave Gold Necklace Pro E520: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E520",
+  "weight_kg": 10.93,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "jewelry",
+  "echowave",
+  "pro"
+ ]
+}

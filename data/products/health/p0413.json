@@ -1,0 +1,29 @@
+{
+ "id": "p0413",
+ "sku": "SS-HEA-00413",
+ "name": "Quartz Vitamin D3 Neo W512",
+ "brand": "Quartz",
+ "category": "health",
+ "price": 945.65,
+ "list_price": 1375.55,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 46064,
+ "stock": 175,
+ "seller_id": "s163",
+ "prime": true,
+ "emoji": "💊",
+ "description": "Quartz Vitamin D3 Neo W512: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W512",
+  "weight_kg": 1.58,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "health",
+  "quartz",
+  "neo"
+ ]
+}

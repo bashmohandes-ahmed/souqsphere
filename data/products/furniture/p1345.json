@@ -1,0 +1,29 @@
+{
+ "id": "p1345",
+ "sku": "SS-FUR-01345",
+ "name": "SilkRoad Office Desk Eco S544",
+ "brand": "SilkRoad",
+ "category": "furniture",
+ "price": 1140.84,
+ "list_price": 1229.5,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 36639,
+ "stock": 378,
+ "seller_id": "s095",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "SilkRoad Office Desk Eco S544: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S544",
+  "weight_kg": 16.6,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "silkroad",
+  "eco"
+ ]
+}

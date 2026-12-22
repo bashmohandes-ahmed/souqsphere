@@ -1,0 +1,29 @@
+{
+ "id": "p0083",
+ "sku": "SS-LAP-00083",
+ "name": "Cobalt Laptop Stand Plus E182",
+ "brand": "Cobalt",
+ "category": "laptops",
+ "price": 2213.35,
+ "list_price": 3788.5,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 45610,
+ "stock": 530,
+ "seller_id": "s083",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Cobalt Laptop Stand Plus E182: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E182",
+  "weight_kg": 8.42,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "cobalt",
+  "plus"
+ ]
+}

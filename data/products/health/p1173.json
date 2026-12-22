@@ -1,0 +1,29 @@
+{
+ "id": "p1173",
+ "sku": "SS-HEA-01173",
+ "name": "SilkRoad Electric Toothbrush Neo C372",
+ "brand": "SilkRoad",
+ "category": "health",
+ "price": 823.31,
+ "list_price": 945.46,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 39350,
+ "stock": 753,
+ "seller_id": "s173",
+ "prime": true,
+ "emoji": "💊",
+ "description": "SilkRoad Electric Toothbrush Neo C372: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C372",
+  "weight_kg": 5.68,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "health",
+  "silkroad",
+  "neo"
+ ]
+}

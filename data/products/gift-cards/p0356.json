@@ -1,0 +1,29 @@
+{
+ "id": "p0356",
+ "sku": "SS-GIF-00356",
+ "name": "Vapor Gaming Credit Air R455",
+ "brand": "Vapor",
+ "category": "gift-cards",
+ "price": 845.75,
+ "list_price": 1100.13,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 12662,
+ "stock": 179,
+ "seller_id": "s106",
+ "prime": true,
+ "emoji": "🎁",
+ "description": "Vapor Gaming Credit Air R455: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R455",
+  "weight_kg": 11.04,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "gift-cards",
+  "vapor",
+  "air"
+ ]
+}

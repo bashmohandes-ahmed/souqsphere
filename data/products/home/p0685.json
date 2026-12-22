@@ -1,0 +1,29 @@
+{
+ "id": "p0685",
+ "sku": "SS-HOM-00685",
+ "name": "Cobalt Robot Vacuum Eco I784",
+ "brand": "Cobalt",
+ "category": "home",
+ "price": 2337.66,
+ "list_price": 4121.28,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 33317,
+ "stock": 799,
+ "seller_id": "s185",
+ "prime": false,
+ "emoji": "🏠",
+ "description": "Cobalt Robot Vacuum Eco I784: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I784",
+  "weight_kg": 16.59,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "home",
+  "cobalt",
+  "eco"
+ ]
+}

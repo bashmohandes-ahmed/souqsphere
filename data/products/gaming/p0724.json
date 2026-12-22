@@ -1,0 +1,29 @@
+{
+ "id": "p0724",
+ "sku": "SS-GAM-00724",
+ "name": "Raven RGB Mouse Classic V823",
+ "brand": "Raven",
+ "category": "gaming",
+ "price": 1967.51,
+ "list_price": 2569.86,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 28686,
+ "stock": 390,
+ "seller_id": "s224",
+ "prime": false,
+ "emoji": "🎮",
+ "description": "Raven RGB Mouse Classic V823: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V823",
+  "weight_kg": 7.17,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "gaming",
+  "raven",
+  "classic"
+ ]
+}

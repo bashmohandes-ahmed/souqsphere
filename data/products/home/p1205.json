@@ -1,0 +1,29 @@
+{
+ "id": "p1205",
+ "sku": "SS-HOM-01205",
+ "name": "NovaTech Air Fryer Eco I404",
+ "brand": "NovaTech",
+ "category": "home",
+ "price": 2003.16,
+ "list_price": 2912.55,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 5027,
+ "stock": 667,
+ "seller_id": "s205",
+ "prime": true,
+ "emoji": "🏠",
+ "description": "NovaTech Air Fryer Eco I404: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I404",
+  "weight_kg": 14.84,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "home",
+  "novatech",
+  "eco"
+ ]
+}

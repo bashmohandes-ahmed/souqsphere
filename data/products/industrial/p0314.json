@@ -1,0 +1,29 @@
+{
+ "id": "p0314",
+ "sku": "SS-IND-00314",
+ "name": "Drift Workbench Edge B413",
+ "brand": "Drift",
+ "category": "industrial",
+ "price": 929.12,
+ "list_price": 1419.14,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 30573,
+ "stock": 125,
+ "seller_id": "s064",
+ "prime": true,
+ "emoji": "🏭",
+ "description": "Drift Workbench Edge B413: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B413",
+  "weight_kg": 4.89,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "industrial",
+  "drift",
+  "edge"
+ ]
+}

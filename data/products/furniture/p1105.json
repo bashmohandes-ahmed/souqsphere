@@ -1,0 +1,29 @@
+{
+ "id": "p1105",
+ "sku": "SS-FUR-01105",
+ "name": "Sable Bookshelf Eco M304",
+ "brand": "Sable",
+ "category": "furniture",
+ "price": 1165.58,
+ "list_price": 1264.35,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 42481,
+ "stock": 572,
+ "seller_id": "s105",
+ "prime": false,
+ "emoji": "🛋️",
+ "description": "Sable Bookshelf Eco M304: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M304",
+  "weight_kg": 12.72,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "furniture",
+  "sable",
+  "eco"
+ ]
+}

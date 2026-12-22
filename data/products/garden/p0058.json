@@ -1,0 +1,29 @@
+{
+ "id": "p0058",
+ "sku": "SS-GAR-00058",
+ "name": "Zephyr Pruning Shears Smart F157",
+ "brand": "Zephyr",
+ "category": "garden",
+ "price": 1403.9,
+ "list_price": 1607.6,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 45289,
+ "stock": 152,
+ "seller_id": "s058",
+ "prime": false,
+ "emoji": "🌱",
+ "description": "Zephyr Pruning Shears Smart F157: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F157",
+  "weight_kg": 9.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "garden",
+  "zephyr",
+  "smart"
+ ]
+}

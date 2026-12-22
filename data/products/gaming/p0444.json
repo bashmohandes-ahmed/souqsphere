@@ -1,0 +1,29 @@
+{
+ "id": "p0444",
+ "sku": "SS-GAM-00444",
+ "name": "GlowLab VR Headset Classic B543",
+ "brand": "GlowLab",
+ "category": "gaming",
+ "price": 1977.06,
+ "list_price": 2680.1,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 35189,
+ "stock": 608,
+ "seller_id": "s194",
+ "prime": true,
+ "emoji": "🎮",
+ "description": "GlowLab VR Headset Classic B543: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B543",
+  "weight_kg": 11.52,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "gaming",
+  "glowlab",
+  "classic"
+ ]
+}
