@@ -1,0 +1,1 @@
+export class CatalogClient{constructor(http){this.http=http}list(q){return this.http.get("/api/catalog",q)}create(b){return this.http.post("/api/catalog",b)}get(id){return this.http.get(`/api/catalog/${id}`)}}

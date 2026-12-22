@@ -1,0 +1,1 @@
+export class InvoicesClient{constructor(http){this.http=http}list(q){return this.http.get("/api/invoices",q)}create(b){return this.http.post("/api/invoices",b)}get(id){return this.http.get(`/api/invoices/${id}`)}}

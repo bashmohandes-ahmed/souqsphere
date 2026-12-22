@@ -1,0 +1,1 @@
+export class NotificationsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/notifications",q)}create(b){return this.http.post("/api/notifications",b)}get(id){return this.http.get(`/api/notifications/${id}`)}}

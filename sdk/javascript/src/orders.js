@@ -1,0 +1,1 @@
+export class OrdersClient{constructor(http){this.http=http}list(q){return this.http.get("/api/orders",q)}create(b){return this.http.post("/api/orders",b)}get(id){return this.http.get(`/api/orders/${id}`)}}

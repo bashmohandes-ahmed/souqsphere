@@ -1,0 +1,1 @@
+export class FraudClient{constructor(http){this.http=http}list(q){return this.http.get("/api/fraud",q)}create(b){return this.http.post("/api/fraud",b)}get(id){return this.http.get(`/api/fraud/${id}`)}}

@@ -1,0 +1,1 @@
+SouqSphere: loyalty-points update for {{name}} — {{url}}

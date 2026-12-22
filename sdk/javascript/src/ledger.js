@@ -1,0 +1,1 @@
+export class LedgerClient{constructor(http){this.http=http}list(q){return this.http.get("/api/ledger",q)}create(b){return this.http.post("/api/ledger",b)}get(id){return this.http.get(`/api/ledger/${id}`)}}

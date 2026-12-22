@@ -1,0 +1,1 @@
+export class GiftcardsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/giftcards",q)}create(b){return this.http.post("/api/giftcards",b)}get(id){return this.http.get(`/api/giftcards/${id}`)}}

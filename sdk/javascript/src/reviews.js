@@ -1,0 +1,1 @@
+export class ReviewsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/reviews",q)}create(b){return this.http.post("/api/reviews",b)}get(id){return this.http.get(`/api/reviews/${id}`)}}

@@ -1,0 +1,1 @@
+export class MediaClient{constructor(http){this.http=http}list(q){return this.http.get("/api/media",q)}create(b){return this.http.post("/api/media",b)}get(id){return this.http.get(`/api/media/${id}`)}}

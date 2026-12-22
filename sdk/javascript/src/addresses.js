@@ -1,0 +1,1 @@
+export class AddressesClient{constructor(http){this.http=http}list(q){return this.http.get("/api/addresses",q)}create(b){return this.http.post("/api/addresses",b)}get(id){return this.http.get(`/api/addresses/${id}`)}}

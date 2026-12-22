@@ -1,0 +1,1 @@
+export class AnalyticsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/analytics",q)}create(b){return this.http.post("/api/analytics",b)}get(id){return this.http.get(`/api/analytics/${id}`)}}

@@ -1,0 +1,10 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: souq-compliance}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: souq-compliance}}
+  template:
+    metadata: {labels: {app: souq-compliance}}
+    spec:
+      containers: [{name: api, image: souqsphere/api:latest, ports: [{containerPort: 8080}]}]

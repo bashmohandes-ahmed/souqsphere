@@ -1,0 +1,1 @@
+export class CouponsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/coupons",q)}create(b){return this.http.post("/api/coupons",b)}get(id){return this.http.get(`/api/coupons/${id}`)}}

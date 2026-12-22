@@ -1,0 +1,10 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: souq-shipping}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: souq-shipping}}
+  template:
+    metadata: {labels: {app: souq-shipping}}
+    spec:
+      containers: [{name: api, image: souqsphere/api:latest, ports: [{containerPort: 8080}]}]

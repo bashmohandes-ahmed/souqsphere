@@ -1,0 +1,1 @@
+export class SupportClient{constructor(http){this.http=http}list(q){return this.http.get("/api/support",q)}create(b){return this.http.post("/api/support",b)}get(id){return this.http.get(`/api/support/${id}`)}}

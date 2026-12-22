@@ -1,0 +1,1 @@
+export class WishlistClient{constructor(http){this.http=http}list(q){return this.http.get("/api/wishlist",q)}create(b){return this.http.post("/api/wishlist",b)}get(id){return this.http.get(`/api/wishlist/${id}`)}}

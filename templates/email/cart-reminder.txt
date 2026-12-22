@@ -1,0 +1,1 @@
+SouqSphere: cart-reminder update for {{name}} — {{url}}

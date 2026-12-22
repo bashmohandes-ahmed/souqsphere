@@ -1,0 +1,1 @@
+SouqSphere: back-in-stock update for {{name}} — {{url}}

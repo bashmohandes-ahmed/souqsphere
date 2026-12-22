@@ -1,0 +1,1 @@
+export class AdminClient{constructor(http){this.http=http}list(q){return this.http.get("/api/admin",q)}create(b){return this.http.post("/api/admin",b)}get(id){return this.http.get(`/api/admin/${id}`)}}

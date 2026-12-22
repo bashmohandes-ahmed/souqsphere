@@ -1,0 +1,1 @@
+SouqSphere: weekly-deals update for {{name}} — {{url}}

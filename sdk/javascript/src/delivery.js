@@ -1,0 +1,1 @@
+export class DeliveryClient{constructor(http){this.http=http}list(q){return this.http.get("/api/delivery",q)}create(b){return this.http.post("/api/delivery",b)}get(id){return this.http.get(`/api/delivery/${id}`)}}

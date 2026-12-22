@@ -1,0 +1,1 @@
+export class RecommendationsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/recommendations",q)}create(b){return this.http.post("/api/recommendations",b)}get(id){return this.http.get(`/api/recommendations/${id}`)}}

@@ -1,0 +1,1 @@
+export class PricingClient{constructor(http){this.http=http}list(q){return this.http.get("/api/pricing",q)}create(b){return this.http.post("/api/pricing",b)}get(id){return this.http.get(`/api/pricing/${id}`)}}

@@ -1,0 +1,1 @@
+export class CheckoutClient{constructor(http){this.http=http}list(q){return this.http.get("/api/checkout",q)}create(b){return this.http.post("/api/checkout",b)}get(id){return this.http.get(`/api/checkout/${id}`)}}

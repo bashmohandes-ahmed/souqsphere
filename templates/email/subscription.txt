@@ -1,0 +1,1 @@
+SouqSphere: subscription update for {{name}} — {{url}}

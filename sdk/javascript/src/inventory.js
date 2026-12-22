@@ -1,0 +1,1 @@
+export class InventoryClient{constructor(http){this.http=http}list(q){return this.http.get("/api/inventory",q)}create(b){return this.http.post("/api/inventory",b)}get(id){return this.http.get(`/api/inventory/${id}`)}}

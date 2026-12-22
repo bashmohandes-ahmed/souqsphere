@@ -1,0 +1,1 @@
+export class RefundsClient{constructor(http){this.http=http}list(q){return this.http.get("/api/refunds",q)}create(b){return this.http.post("/api/refunds",b)}get(id){return this.http.get(`/api/refunds/${id}`)}}

@@ -1,0 +1,1 @@
+export class ComplianceClient{constructor(http){this.http=http}list(q){return this.http.get("/api/compliance",q)}create(b){return this.http.post("/api/compliance",b)}get(id){return this.http.get(`/api/compliance/${id}`)}}

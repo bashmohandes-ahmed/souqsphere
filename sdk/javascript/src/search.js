@@ -1,0 +1,1 @@
+export class SearchClient{constructor(http){this.http=http}list(q){return this.http.get("/api/search",q)}create(b){return this.http.post("/api/search",b)}get(id){return this.http.get(`/api/search/${id}`)}}

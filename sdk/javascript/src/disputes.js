@@ -1,0 +1,1 @@
+export class DisputesClient{constructor(http){this.http=http}list(q){return this.http.get("/api/disputes",q)}create(b){return this.http.post("/api/disputes",b)}get(id){return this.http.get(`/api/disputes/${id}`)}}

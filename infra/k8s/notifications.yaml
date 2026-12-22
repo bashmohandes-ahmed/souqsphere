@@ -1,0 +1,10 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: souq-notifications}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: souq-notifications}}
+  template:
+    metadata: {labels: {app: souq-notifications}}
+    spec:
+      containers: [{name: api, image: souqsphere/api:latest, ports: [{containerPort: 8080}]}]

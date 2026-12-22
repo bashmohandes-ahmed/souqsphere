@@ -1,0 +1,1 @@
+export class LoyaltyClient{constructor(http){this.http=http}list(q){return this.http.get("/api/loyalty",q)}create(b){return this.http.post("/api/loyalty",b)}get(id){return this.http.get(`/api/loyalty/${id}`)}}
