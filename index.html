@@ -42,13 +42,13 @@ footer{background:linear-gradient(90deg,#17112b,#2b1659);color:#d9d2ff;padding:4
 </style></head><body>
 <header class="top"><div class="logo" onclick="go('#/')" title="Home">souq<span>sphere</span><small>.STORE</small></div>
 <div class="item" onclick="go('#/delivery')">Deliver to<b>📍 Cairo, Egypt</b></div>
-<div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search SouqSphere — 1,500 products, 40 categories…"><button onclick="goSearch()" title="Search">🔍</button></div>
+<div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search phones, clothing, groceries, appliances…"><button onclick="goSearch()" title="Search">🔍</button></div>
 <div class="item" id="accountBox" onclick="accountClick()" style="cursor:pointer">Hello, sign in<b>Account & Lists</b></div><div class="item" onclick="go('#/orders')">Returns<b>& Orders</b></div>
 <div class="item keep" onclick="go('#/cart')" style="font-size:22px">🛒<b id="cartCount" style="display:inline;color:#ffb020">0</b><b style="font-size:11px">Cart</b></div></header>
 <nav class="nav"><a href="#/categories">☰ All categories</a><a href="#/deals">⚡ Today's Deals</a><a href="#/best">🏆 Best Sellers</a><a href="#/category/electronics">📱 Electronics</a><a href="#/category/fashion">👗 Fashion</a><a href="#/category/gaming">🎮 Gaming</a><a href="#/category/home">🏠 Home</a><a href="#/merchant">🏪 Sell on SouqSphere</a><a href="#/admin">📊 Admin</a><a href="#/prime">💎 Prime</a></nav>
-<section class="hero"><h1>Everything you love.<br>Delivered tomorrow.</h1><p>Shop 1,500 products from 250 verified sellers — secure checkout, double-entry payments ledger, live order tracking and free returns.</p>
+<section class="hero"><h1>Everything you love.<br>Delivered tomorrow.</h1><p>Shop real products from verified merchants — phones, clothing, groceries, appliances and more — secure checkout, double-entry payments ledger, live order tracking and free returns.</p>
 <button class="cta" onclick="go('#/deals')">Shop today's deals</button><button class="ghost" onclick="go('#/admin')">View platform</button>
-<div class="stats"><div><b>1,500</b><span>products</span></div><div><b>250</b><span>sellers</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
+<div class="stats"><div><b>240</b><span>real products</span></div><div><b>40</b><span>merchant stores</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
 <main class="wrap" id="homeView"><div class="cards">
 <div class="card"><h3>Shop by category</h3><div class="catgrid" id="cats"></div></div>
 <div class="card deal" id="deals" onclick="go('#/deals')"><h3>⚡ Deal of the day</h3><div style="font-size:64px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="event.stopPropagation();go('#/deals')">Grab the deal</button></div>
@@ -70,7 +70,7 @@ let cart=JSON.parse(localStorage.getItem('ss_cart')||'{}'),orders=JSON.parse(loc
 const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
 const cats=[...new Set(PRODUCTS.map(p=>p.category))];
 $('catSel').innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${c}</option>`).join('');
-$('cats').innerHTML=cats.slice(0,4).map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="go('#/category/${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
+$('cats').innerHTML=cats.map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="go('#/category/${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
 function filterCat(c){cat=c;$('catSel').value=c;render();$('grid').scrollIntoView({behavior:'smooth'})}
 $('catSel').onchange=e=>{cat=e.target.value;render()};$('q').oninput=render;
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
