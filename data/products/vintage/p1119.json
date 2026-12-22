@@ -1,0 +1,29 @@
+{
+ "id": "p1119",
+ "sku": "SS-VIN-01119",
+ "name": "NovaTech Vinyl Record Mini A318",
+ "brand": "NovaTech",
+ "category": "vintage",
+ "price": 570.59,
+ "list_price": 779.49,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 3104,
+ "stock": 151,
+ "seller_id": "s119",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "NovaTech Vinyl Record Mini A318: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A318",
+  "weight_kg": 6.42,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "novatech",
+  "mini"
+ ]
+}

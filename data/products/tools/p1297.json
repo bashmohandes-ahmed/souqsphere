@@ -1,0 +1,29 @@
+{
+ "id": "p1297",
+ "sku": "SS-TOO-01297",
+ "name": "Haven Laser Measure Sport W496",
+ "brand": "Haven",
+ "category": "tools",
+ "price": 2118.99,
+ "list_price": 3002.65,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 32489,
+ "stock": 754,
+ "seller_id": "s047",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Haven Laser Measure Sport W496: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W496",
+  "weight_kg": 10.46,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "haven",
+  "sport"
+ ]
+}

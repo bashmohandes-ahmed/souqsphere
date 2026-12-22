@@ -1,0 +1,29 @@
+{
+ "id": "p1079",
+ "sku": "SS-VIN-01079",
+ "name": "Indigo Film Camera Mini M278",
+ "brand": "Indigo",
+ "category": "vintage",
+ "price": 1903.25,
+ "list_price": 2871.56,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 41058,
+ "stock": 675,
+ "seller_id": "s079",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Indigo Film Camera Mini M278: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M278",
+  "weight_kg": 3.83,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "indigo",
+  "mini"
+ ]
+}

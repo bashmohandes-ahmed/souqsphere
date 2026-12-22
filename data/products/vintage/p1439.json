@@ -1,0 +1,29 @@
+{
+ "id": "p1439",
+ "sku": "SS-VIN-01439",
+ "name": "FlexFit Retro Radio Mini I638",
+ "brand": "FlexFit",
+ "category": "vintage",
+ "price": 881.82,
+ "list_price": 1363.62,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 40709,
+ "stock": 344,
+ "seller_id": "s189",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "FlexFit Retro Radio Mini I638: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I638",
+  "weight_kg": 7.73,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "flexfit",
+  "mini"
+ ]
+}

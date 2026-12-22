@@ -1,0 +1,29 @@
+{
+ "id": "p1368",
+ "sku": "SS-SPO-01368",
+ "name": "Oasis Cycling Helmet Ultra P567",
+ "brand": "Oasis",
+ "category": "sports",
+ "price": 1585.05,
+ "list_price": 2895.37,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 36314,
+ "stock": 600,
+ "seller_id": "s118",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Oasis Cycling Helmet Ultra P567: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P567",
+  "weight_kg": 12.18,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "oasis",
+  "ultra"
+ ]
+}

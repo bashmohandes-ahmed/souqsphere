@@ -1,0 +1,29 @@
+{
+ "id": "p0688",
+ "sku": "SS-SPO-00688",
+ "name": "Xylem Running Shorts Ultra L787",
+ "brand": "Xylem",
+ "category": "sports",
+ "price": 2289.28,
+ "list_price": 3887.24,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 22472,
+ "stock": 301,
+ "seller_id": "s188",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Xylem Running Shorts Ultra L787: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L787",
+  "weight_kg": 8.21,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "xylem",
+  "ultra"
+ ]
+}

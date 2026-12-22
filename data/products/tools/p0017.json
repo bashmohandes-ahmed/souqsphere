@@ -1,0 +1,29 @@
+{
+ "id": "p0017",
+ "sku": "SS-TOO-00017",
+ "name": "Summit Cordless Drill Sport Q116",
+ "brand": "Summit",
+ "category": "tools",
+ "price": 1001.1,
+ "list_price": 1237.78,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 33395,
+ "stock": 505,
+ "seller_id": "s017",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Summit Cordless Drill Sport Q116: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q116",
+  "weight_kg": 1.73,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "summit",
+  "sport"
+ ]
+}

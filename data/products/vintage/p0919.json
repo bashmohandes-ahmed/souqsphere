@@ -1,0 +1,29 @@
+{
+ "id": "p0919",
+ "sku": "SS-VIN-00919",
+ "name": "Granite Vinyl Record Mini I118",
+ "brand": "Granite",
+ "category": "vintage",
+ "price": 2438.59,
+ "list_price": 2861.39,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 10360,
+ "stock": 325,
+ "seller_id": "s169",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Granite Vinyl Record Mini I118: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I118",
+  "weight_kg": 1.31,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "granite",
+  "mini"
+ ]
+}

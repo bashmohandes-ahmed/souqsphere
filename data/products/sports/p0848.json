@@ -1,0 +1,29 @@
+{
+ "id": "p0848",
+ "sku": "SS-SPO-00848",
+ "name": "Zinc Dumbbell Set Ultra P947",
+ "brand": "Zinc",
+ "category": "sports",
+ "price": 621.41,
+ "list_price": 1177.79,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 6160,
+ "stock": 533,
+ "seller_id": "s098",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Zinc Dumbbell Set Ultra P947: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P947",
+  "weight_kg": 12.02,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "zinc",
+  "ultra"
+ ]
+}

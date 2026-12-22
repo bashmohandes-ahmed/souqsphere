@@ -1,0 +1,29 @@
+{
+ "id": "p1168",
+ "sku": "SS-SPO-01168",
+ "name": "Dune Cycling Helmet Ultra X367",
+ "brand": "Dune",
+ "category": "sports",
+ "price": 433.39,
+ "list_price": 732.83,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 47539,
+ "stock": 101,
+ "seller_id": "s168",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Dune Cycling Helmet Ultra X367: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X367",
+  "weight_kg": 16.64,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "dune",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1115",
+ "sku": "SS-SOF-01115",
+ "name": "Cobalt Video Editor Max W314",
+ "brand": "Cobalt",
+ "category": "software",
+ "price": 1111.98,
+ "list_price": 1776.92,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 4128,
+ "stock": 22,
+ "seller_id": "s115",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Cobalt Video Editor Max W314: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W314",
+  "weight_kg": 15.71,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "cobalt",
+  "max"
+ ]
+}

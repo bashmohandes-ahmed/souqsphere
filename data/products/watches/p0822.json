@@ -1,0 +1,29 @@
+{
+ "id": "p0822",
+ "sku": "SS-WAT-00822",
+ "name": "Pioneer Chronograph Watch Elite P921",
+ "brand": "Pioneer",
+ "category": "watches",
+ "price": 681.49,
+ "list_price": 973.28,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 23803,
+ "stock": 765,
+ "seller_id": "s072",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Pioneer Chronograph Watch Elite P921: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P921",
+  "weight_kg": 10.61,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "pioneer",
+  "elite"
+ ]
+}

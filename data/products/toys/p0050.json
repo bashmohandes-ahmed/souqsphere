@@ -1,0 +1,29 @@
+{
+ "id": "p0050",
+ "sku": "SS-TOY-00050",
+ "name": "Dune RC Car Studio X149",
+ "brand": "Dune",
+ "category": "toys",
+ "price": 2489.26,
+ "list_price": 2768.73,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 17383,
+ "stock": 135,
+ "seller_id": "s050",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Dune RC Car Studio X149: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X149",
+  "weight_kg": 16.81,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "dune",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0890",
+ "sku": "SS-TOY-00890",
+ "name": "Nebula Board Game Studio F989",
+ "brand": "Nebula",
+ "category": "toys",
+ "price": 1581.69,
+ "list_price": 1733.55,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 20929,
+ "stock": 552,
+ "seller_id": "s140",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Nebula Board Game Studio F989: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F989",
+  "weight_kg": 10.21,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "nebula",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0290",
+ "sku": "SS-TOY-00290",
+ "name": "Prism Board Game Studio D389",
+ "brand": "Prism",
+ "category": "toys",
+ "price": 918.62,
+ "list_price": 1263.49,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 39658,
+ "stock": 157,
+ "seller_id": "s040",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Prism Board Game Studio D389: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D389",
+  "weight_kg": 12.26,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "prism",
+  "studio"
+ ]
+}

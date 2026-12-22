@@ -1,0 +1,29 @@
+{
+ "id": "p1199",
+ "sku": "SS-VIN-01199",
+ "name": "Onyx Typewriter Mini C398",
+ "brand": "Onyx",
+ "category": "vintage",
+ "price": 60.45,
+ "list_price": 79.74,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 21133,
+ "stock": 586,
+ "seller_id": "s199",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Onyx Typewriter Mini C398: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C398",
+  "weight_kg": 1.85,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "onyx",
+  "mini"
+ ]
+}

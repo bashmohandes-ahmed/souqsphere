@@ -1,0 +1,29 @@
+{
+ "id": "p1290",
+ "sku": "SS-TOY-01290",
+ "name": "Xylem Board Game Studio P489",
+ "brand": "Xylem",
+ "category": "toys",
+ "price": 2433.96,
+ "list_price": 3301.96,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 45242,
+ "stock": 691,
+ "seller_id": "s040",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Xylem Board Game Studio P489: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P489",
+  "weight_kg": 7.17,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "xylem",
+  "studio"
+ ]
+}

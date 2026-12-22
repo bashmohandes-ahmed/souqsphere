@@ -1,0 +1,29 @@
+{
+ "id": "p0850",
+ "sku": "SS-TOY-00850",
+ "name": "NordicStyle RC Car Studio R949",
+ "brand": "NordicStyle",
+ "category": "toys",
+ "price": 110.2,
+ "list_price": 203.52,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 16604,
+ "stock": 492,
+ "seller_id": "s100",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "NordicStyle RC Car Studio R949: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R949",
+  "weight_kg": 11.53,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "nordicstyle",
+  "studio"
+ ]
+}

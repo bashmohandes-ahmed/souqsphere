@@ -1,0 +1,29 @@
+{
+ "id": "p0377",
+ "sku": "SS-TOO-00377",
+ "name": "Wave Work Gloves Sport M476",
+ "brand": "Wave",
+ "category": "tools",
+ "price": 61.69,
+ "list_price": 80.42,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35683,
+ "stock": 434,
+ "seller_id": "s127",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Wave Work Gloves Sport M476: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M476",
+  "weight_kg": 9.62,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "wave",
+  "sport"
+ ]
+}

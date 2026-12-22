@@ -1,0 +1,29 @@
+{
+ "id": "p1217",
+ "sku": "SS-TOO-01217",
+ "name": "Cedar Cordless Drill Sport U416",
+ "brand": "Cedar",
+ "category": "tools",
+ "price": 1611.87,
+ "list_price": 1750.33,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 1307,
+ "stock": 56,
+ "seller_id": "s217",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Cedar Cordless Drill Sport U416: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U416",
+  "weight_kg": 15.49,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "cedar",
+  "sport"
+ ]
+}

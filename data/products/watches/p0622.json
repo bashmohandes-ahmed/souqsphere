@@ -1,0 +1,29 @@
+{
+ "id": "p0622",
+ "sku": "SS-WAT-00622",
+ "name": "Ridge Chronograph Watch Elite X721",
+ "brand": "Ridge",
+ "category": "watches",
+ "price": 378.92,
+ "list_price": 644.41,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 39326,
+ "stock": 413,
+ "seller_id": "s122",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Ridge Chronograph Watch Elite X721: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X721",
+  "weight_kg": 11.92,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "ridge",
+  "elite"
+ ]
+}

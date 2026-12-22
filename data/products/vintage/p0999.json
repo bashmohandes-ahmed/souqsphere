@@ -1,0 +1,29 @@
+{
+ "id": "p0999",
+ "sku": "SS-VIN-00999",
+ "name": "Crystal Typewriter Mini K198",
+ "brand": "Crystal",
+ "category": "vintage",
+ "price": 2055.12,
+ "list_price": 2465.63,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 4564,
+ "stock": 612,
+ "seller_id": "s249",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Crystal Typewriter Mini K198: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K198",
+  "weight_kg": 2.05,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "crystal",
+  "mini"
+ ]
+}

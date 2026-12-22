@@ -1,0 +1,29 @@
+{
+ "id": "p0930",
+ "sku": "SS-TOY-00930",
+ "name": "Xenon Plush Bear Studio T129",
+ "brand": "Xenon",
+ "category": "toys",
+ "price": 1521.17,
+ "list_price": 2663.08,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 25834,
+ "stock": 626,
+ "seller_id": "s180",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Xenon Plush Bear Studio T129: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T129",
+  "weight_kg": 16.91,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "xenon",
+  "studio"
+ ]
+}

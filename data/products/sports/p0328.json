@@ -1,0 +1,29 @@
+{
+ "id": "p0328",
+ "sku": "SS-SPO-00328",
+ "name": "Xenon Tennis Racket Ultra P427",
+ "brand": "Xenon",
+ "category": "sports",
+ "price": 2070.75,
+ "list_price": 3111.28,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 19650,
+ "stock": 486,
+ "seller_id": "s078",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Xenon Tennis Racket Ultra P427: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P427",
+  "weight_kg": 14.7,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "xenon",
+  "ultra"
+ ]
+}

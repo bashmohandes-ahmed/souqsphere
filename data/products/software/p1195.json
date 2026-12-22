@@ -1,0 +1,29 @@
+{
+ "id": "p1195",
+ "sku": "SS-SOF-01195",
+ "name": "EchoWave Design Tool Max Y394",
+ "brand": "EchoWave",
+ "category": "software",
+ "price": 1072.8,
+ "list_price": 2030.98,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 3702,
+ "stock": 677,
+ "seller_id": "s195",
+ "prime": false,
+ "emoji": "💿",
+ "description": "EchoWave Design Tool Max Y394: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y394",
+  "weight_kg": 4.47,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "echowave",
+  "max"
+ ]
+}

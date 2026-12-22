@@ -1,0 +1,29 @@
+{
+ "id": "p0542",
+ "sku": "SS-WAT-00542",
+ "name": "UrbanNest Dive Watch Elite V641",
+ "brand": "UrbanNest",
+ "category": "watches",
+ "price": 307.9,
+ "list_price": 339.43,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 14570,
+ "stock": 133,
+ "seller_id": "s042",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "UrbanNest Dive Watch Elite V641: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V641",
+  "weight_kg": 3.65,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "urbannest",
+  "elite"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0239",
+ "sku": "SS-VIN-00239",
+ "name": "Vertex Retro Radio Mini E338",
+ "brand": "Vertex",
+ "category": "vintage",
+ "price": 1480.0,
+ "list_price": 1996.74,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 30263,
+ "stock": 462,
+ "seller_id": "s239",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Vertex Retro Radio Mini E338: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E338",
+  "weight_kg": 0.77,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "vertex",
+  "mini"
+ ]
+}

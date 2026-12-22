@@ -1,0 +1,29 @@
+{
+ "id": "p0662",
+ "sku": "SS-WAT-00662",
+ "name": "Nomad Smart Watch Elite L761",
+ "brand": "Nomad",
+ "category": "watches",
+ "price": 2110.81,
+ "list_price": 2402.43,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 31635,
+ "stock": 821,
+ "seller_id": "s162",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Nomad Smart Watch Elite L761: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L761",
+  "weight_kg": 10.28,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "nomad",
+  "elite"
+ ]
+}

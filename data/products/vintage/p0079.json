@@ -1,0 +1,29 @@
+{
+ "id": "p0079",
+ "sku": "SS-VIN-00079",
+ "name": "Solaris Film Camera Mini A178",
+ "brand": "Solaris",
+ "category": "vintage",
+ "price": 1583.55,
+ "list_price": 2113.9,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 15395,
+ "stock": 688,
+ "seller_id": "s079",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Solaris Film Camera Mini A178: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A178",
+  "weight_kg": 5.66,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "solaris",
+  "mini"
+ ]
+}

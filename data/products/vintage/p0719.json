@@ -1,0 +1,29 @@
+{
+ "id": "p0719",
+ "sku": "SS-VIN-00719",
+ "name": "Mirage Vinyl Record Mini Q818",
+ "brand": "Mirage",
+ "category": "vintage",
+ "price": 184.86,
+ "list_price": 301.9,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 46983,
+ "stock": 339,
+ "seller_id": "s219",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Mirage Vinyl Record Mini Q818: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q818",
+  "weight_kg": 0.78,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "mirage",
+  "mini"
+ ]
+}

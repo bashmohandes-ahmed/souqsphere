@@ -1,0 +1,29 @@
+{
+ "id": "p0450",
+ "sku": "SS-TOY-00450",
+ "name": "Ridge RC Car Studio H549",
+ "brand": "Ridge",
+ "category": "toys",
+ "price": 1042.44,
+ "list_price": 1946.72,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 47854,
+ "stock": 145,
+ "seller_id": "s200",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Ridge RC Car Studio H549: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H549",
+  "weight_kg": 6.34,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "ridge",
+  "studio"
+ ]
+}

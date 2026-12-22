@@ -1,0 +1,29 @@
+{
+ "id": "p0422",
+ "sku": "SS-WAT-00422",
+ "name": "Oasis Chronograph Watch Elite F521",
+ "brand": "Oasis",
+ "category": "watches",
+ "price": 1535.98,
+ "list_price": 2390.4,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 21392,
+ "stock": 30,
+ "seller_id": "s172",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Oasis Chronograph Watch Elite F521: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F521",
+  "weight_kg": 11.45,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "oasis",
+  "elite"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1435",
+ "sku": "SS-SOF-01435",
+ "name": "Granite Antivirus License Max E634",
+ "brand": "Granite",
+ "category": "software",
+ "price": 1789.83,
+ "list_price": 2632.08,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 26279,
+ "stock": 653,
+ "seller_id": "s185",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Granite Antivirus License Max E634: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E634",
+  "weight_kg": 16.59,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "granite",
+  "max"
+ ]
+}

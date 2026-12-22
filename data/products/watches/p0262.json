@@ -1,0 +1,29 @@
+{
+ "id": "p0262",
+ "sku": "SS-WAT-00262",
+ "name": "Velvet Smart Watch Elite B361",
+ "brand": "Velvet",
+ "category": "watches",
+ "price": 2127.81,
+ "list_price": 2749.78,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 17880,
+ "stock": 460,
+ "seller_id": "s012",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Velvet Smart Watch Elite B361: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B361",
+  "weight_kg": 16.3,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "velvet",
+  "elite"
+ ]
+}

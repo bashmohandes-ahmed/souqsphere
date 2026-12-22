@@ -1,0 +1,29 @@
+{
+ "id": "p1170",
+ "sku": "SS-TOY-01170",
+ "name": "PureLeaf Puzzle 1000pc Studio Z369",
+ "brand": "PureLeaf",
+ "category": "toys",
+ "price": 1684.77,
+ "list_price": 1922.7,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 24881,
+ "stock": 434,
+ "seller_id": "s170",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "PureLeaf Puzzle 1000pc Studio Z369: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z369",
+  "weight_kg": 3.94,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "pureleaf",
+  "studio"
+ ]
+}

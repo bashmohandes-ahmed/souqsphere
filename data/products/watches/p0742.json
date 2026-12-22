@@ -1,0 +1,29 @@
+{
+ "id": "p0742",
+ "sku": "SS-WAT-00742",
+ "name": "Willow Dive Watch Elite N841",
+ "brand": "Willow",
+ "category": "watches",
+ "price": 1456.23,
+ "list_price": 2030.52,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2405,
+ "stock": 564,
+ "seller_id": "s242",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Willow Dive Watch Elite N841: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N841",
+  "weight_kg": 4.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "willow",
+  "elite"
+ ]
+}

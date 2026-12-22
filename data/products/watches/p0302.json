@@ -1,0 +1,29 @@
+{
+ "id": "p0302",
+ "sku": "SS-WAT-00302",
+ "name": "Lotus Leather Strap Watch Elite P401",
+ "brand": "Lotus",
+ "category": "watches",
+ "price": 795.66,
+ "list_price": 885.6,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 33908,
+ "stock": 352,
+ "seller_id": "s052",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Lotus Leather Strap Watch Elite P401: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P401",
+  "weight_kg": 2.4,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "lotus",
+  "elite"
+ ]
+}

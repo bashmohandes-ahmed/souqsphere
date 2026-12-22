@@ -1,0 +1,29 @@
+{
+ "id": "p0182",
+ "sku": "SS-WAT-00182",
+ "name": "Horizon Minimal Watch Elite Z281",
+ "brand": "Horizon",
+ "category": "watches",
+ "price": 2010.75,
+ "list_price": 2911.73,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 14788,
+ "stock": 880,
+ "seller_id": "s182",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Horizon Minimal Watch Elite Z281: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z281",
+  "weight_kg": 12.21,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "horizon",
+  "elite"
+ ]
+}

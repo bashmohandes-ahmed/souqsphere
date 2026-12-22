@@ -1,0 +1,29 @@
+{
+ "id": "p1229",
+ "sku": "SS-WEA-01229",
+ "name": "Alpine Fitness Tracker Prime G428",
+ "brand": "Alpine",
+ "category": "wearables",
+ "price": 594.53,
+ "list_price": 847.82,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 25757,
+ "stock": 261,
+ "seller_id": "s229",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Alpine Fitness Tracker Prime G428: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G428",
+  "weight_kg": 5.49,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "alpine",
+  "prime"
+ ]
+}

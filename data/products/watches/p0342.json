@@ -1,0 +1,29 @@
+{
+ "id": "p0342",
+ "sku": "SS-WAT-00342",
+ "name": "Jade Dive Watch Elite D441",
+ "brand": "Jade",
+ "category": "watches",
+ "price": 2449.52,
+ "list_price": 4275.93,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 9602,
+ "stock": 297,
+ "seller_id": "s092",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Jade Dive Watch Elite D441: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D441",
+  "weight_kg": 0.85,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "jade",
+  "elite"
+ ]
+}

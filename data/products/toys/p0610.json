@@ -1,0 +1,29 @@
+{
+ "id": "p0610",
+ "sku": "SS-TOY-00610",
+ "name": "Tundra Building Blocks Studio L709",
+ "brand": "Tundra",
+ "category": "toys",
+ "price": 1162.76,
+ "list_price": 1613.21,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 44644,
+ "stock": 31,
+ "seller_id": "s110",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Tundra Building Blocks Studio L709: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L709",
+  "weight_kg": 4.43,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "tundra",
+  "studio"
+ ]
+}

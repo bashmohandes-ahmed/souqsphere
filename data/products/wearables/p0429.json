@@ -1,0 +1,29 @@
+{
+ "id": "p0429",
+ "sku": "SS-WEA-00429",
+ "name": "Quest Fitness Tracker Prime M528",
+ "brand": "Quest",
+ "category": "wearables",
+ "price": 1961.39,
+ "list_price": 3499.43,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 27122,
+ "stock": 397,
+ "seller_id": "s179",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Quest Fitness Tracker Prime M528: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M528",
+  "weight_kg": 14.05,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "wearables",
+  "quest",
+  "prime"
+ ]
+}

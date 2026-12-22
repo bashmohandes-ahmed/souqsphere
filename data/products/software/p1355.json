@@ -1,0 +1,29 @@
+{
+ "id": "p1355",
+ "sku": "SS-SOF-01355",
+ "name": "Heritage VPN Subscription Max C554",
+ "brand": "Heritage",
+ "category": "software",
+ "price": 1615.91,
+ "list_price": 2886.11,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 37489,
+ "stock": 645,
+ "seller_id": "s105",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Heritage VPN Subscription Max C554: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C554",
+  "weight_kg": 14.35,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "heritage",
+  "max"
+ ]
+}

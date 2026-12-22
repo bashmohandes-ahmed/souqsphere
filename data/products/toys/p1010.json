@@ -1,0 +1,29 @@
+{
+ "id": "p1010",
+ "sku": "SS-TOY-01010",
+ "name": "OrbitX Building Blocks Studio V209",
+ "brand": "OrbitX",
+ "category": "toys",
+ "price": 2181.6,
+ "list_price": 2523.49,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 42495,
+ "stock": 16,
+ "seller_id": "s010",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "OrbitX Building Blocks Studio V209: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V209",
+  "weight_kg": 2.68,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "orbitx",
+  "studio"
+ ]
+}

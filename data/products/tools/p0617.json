@@ -1,0 +1,29 @@
+{
+ "id": "p0617",
+ "sku": "SS-TOO-00617",
+ "name": "CraftHouse Cordless Drill Sport S716",
+ "brand": "CraftHouse",
+ "category": "tools",
+ "price": 1607.99,
+ "list_price": 2267.65,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 22856,
+ "stock": 470,
+ "seller_id": "s117",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "CraftHouse Cordless Drill Sport S716: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S716",
+  "weight_kg": 4.61,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "crafthouse",
+  "sport"
+ ]
+}

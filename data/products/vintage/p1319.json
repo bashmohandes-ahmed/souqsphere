@@ -1,0 +1,29 @@
+{
+ "id": "p1319",
+ "sku": "SS-VIN-01319",
+ "name": "Quantum Vinyl Record Mini S518",
+ "brand": "Quantum",
+ "category": "vintage",
+ "price": 933.85,
+ "list_price": 1579.72,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 43584,
+ "stock": 251,
+ "seller_id": "s069",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Quantum Vinyl Record Mini S518: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S518",
+  "weight_kg": 2.81,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "quantum",
+  "mini"
+ ]
+}

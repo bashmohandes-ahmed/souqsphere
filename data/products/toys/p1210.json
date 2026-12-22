@@ -1,0 +1,29 @@
+{
+ "id": "p1210",
+ "sku": "SS-TOY-01210",
+ "name": "IronWorks Building Blocks Studio N409",
+ "brand": "IronWorks",
+ "category": "toys",
+ "price": 2131.82,
+ "list_price": 3881.64,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 47622,
+ "stock": 641,
+ "seller_id": "s210",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "IronWorks Building Blocks Studio N409: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N409",
+  "weight_kg": 1.17,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "ironworks",
+  "studio"
+ ]
+}

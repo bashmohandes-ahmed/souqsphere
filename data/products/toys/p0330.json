@@ -1,0 +1,29 @@
+{
+ "id": "p0330",
+ "sku": "SS-TOY-00330",
+ "name": "Lagoon Plush Bear Studio R429",
+ "brand": "Lagoon",
+ "category": "toys",
+ "price": 1813.96,
+ "list_price": 2965.53,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 31105,
+ "stock": 271,
+ "seller_id": "s080",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Lagoon Plush Bear Studio R429: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R429",
+  "weight_kg": 17.41,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "lagoon",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1239",
+ "sku": "SS-VIN-01239",
+ "name": "Kite Retro Radio Mini Q438",
+ "brand": "Kite",
+ "category": "vintage",
+ "price": 337.96,
+ "list_price": 404.69,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 21471,
+ "stock": 818,
+ "seller_id": "s239",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Kite Retro Radio Mini Q438: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q438",
+  "weight_kg": 5.14,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "kite",
+  "mini"
+ ]
+}

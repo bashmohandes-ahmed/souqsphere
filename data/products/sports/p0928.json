@@ -1,0 +1,29 @@
+{
+ "id": "p0928",
+ "sku": "SS-SPO-00928",
+ "name": "Pulse Tennis Racket Ultra R127",
+ "brand": "Pulse",
+ "category": "sports",
+ "price": 2469.68,
+ "list_price": 4183.91,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 28791,
+ "stock": 887,
+ "seller_id": "s178",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Pulse Tennis Racket Ultra R127: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R127",
+  "weight_kg": 11.15,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "pulse",
+  "ultra"
+ ]
+}

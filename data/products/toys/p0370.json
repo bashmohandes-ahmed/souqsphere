@@ -1,0 +1,29 @@
+{
+ "id": "p0370",
+ "sku": "SS-TOY-00370",
+ "name": "UrbanNest Puzzle 1000pc Studio F469",
+ "brand": "UrbanNest",
+ "category": "toys",
+ "price": 1682.88,
+ "list_price": 2207.84,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 16679,
+ "stock": 836,
+ "seller_id": "s120",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "UrbanNest Puzzle 1000pc Studio F469: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F469",
+  "weight_kg": 0.15,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "urbannest",
+  "studio"
+ ]
+}

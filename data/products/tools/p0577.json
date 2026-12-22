@@ -1,0 +1,29 @@
+{
+ "id": "p0577",
+ "sku": "SS-TOO-00577",
+ "name": "Unity Work Gloves Sport E676",
+ "brand": "Unity",
+ "category": "tools",
+ "price": 2378.44,
+ "list_price": 2647.37,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 24609,
+ "stock": 164,
+ "seller_id": "s077",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Unity Work Gloves Sport E676: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E676",
+  "weight_kg": 13.2,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "unity",
+  "sport"
+ ]
+}

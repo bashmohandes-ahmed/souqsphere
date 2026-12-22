@@ -1,0 +1,29 @@
+{
+ "id": "p1142",
+ "sku": "SS-WAT-01142",
+ "name": "Topaz Dive Watch Elite X341",
+ "brand": "Topaz",
+ "category": "watches",
+ "price": 1237.28,
+ "list_price": 2077.24,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 163,
+ "stock": 157,
+ "seller_id": "s142",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Topaz Dive Watch Elite X341: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X341",
+  "weight_kg": 4.8,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "topaz",
+  "elite"
+ ]
+}

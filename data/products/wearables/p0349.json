@@ -1,0 +1,29 @@
+{
+ "id": "p0349",
+ "sku": "SS-WEA-00349",
+ "name": "Ember Sleep Tracker Prime K448",
+ "brand": "Ember",
+ "category": "wearables",
+ "price": 152.54,
+ "list_price": 259.84,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 15221,
+ "stock": 547,
+ "seller_id": "s099",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Ember Sleep Tracker Prime K448: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K448",
+  "weight_kg": 13.32,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "ember",
+  "prime"
+ ]
+}

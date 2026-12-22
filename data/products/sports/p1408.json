@@ -1,0 +1,29 @@
+{
+ "id": "p1408",
+ "sku": "SS-SPO-01408",
+ "name": "Prism Yoga Mat Ultra D607",
+ "brand": "Prism",
+ "category": "sports",
+ "price": 2343.34,
+ "list_price": 4019.98,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 21511,
+ "stock": 601,
+ "seller_id": "s158",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Prism Yoga Mat Ultra D607: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D607",
+  "weight_kg": 3.55,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "prism",
+  "ultra"
+ ]
+}

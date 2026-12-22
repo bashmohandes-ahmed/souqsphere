@@ -1,0 +1,29 @@
+{
+ "id": "p0168",
+ "sku": "SS-SPO-00168",
+ "name": "Vista Cycling Helmet Ultra L267",
+ "brand": "Vista",
+ "category": "sports",
+ "price": 441.61,
+ "list_price": 692.47,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 44772,
+ "stock": 246,
+ "seller_id": "s168",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Vista Cycling Helmet Ultra L267: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L267",
+  "weight_kg": 9.01,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "vista",
+  "ultra"
+ ]
+}

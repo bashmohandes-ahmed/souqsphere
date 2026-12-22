@@ -1,0 +1,29 @@
+{
+ "id": "p0808",
+ "sku": "SS-SPO-00808",
+ "name": "Delta Yoga Mat Ultra B907",
+ "brand": "Delta",
+ "category": "sports",
+ "price": 2395.57,
+ "list_price": 3213.97,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 27786,
+ "stock": 215,
+ "seller_id": "s058",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Delta Yoga Mat Ultra B907: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B907",
+  "weight_kg": 7.6,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "delta",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0568",
+ "sku": "SS-SPO-00568",
+ "name": "PureLeaf Cycling Helmet Ultra V667",
+ "brand": "PureLeaf",
+ "category": "sports",
+ "price": 1822.7,
+ "list_price": 3383.79,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 25666,
+ "stock": 871,
+ "seller_id": "s068",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "PureLeaf Cycling Helmet Ultra V667: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V667",
+  "weight_kg": 17.9,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "pureleaf",
+  "ultra"
+ ]
+}

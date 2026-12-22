@@ -1,0 +1,29 @@
+{
+ "id": "p0810",
+ "sku": "SS-TOY-00810",
+ "name": "Raven Building Blocks Studio D909",
+ "brand": "Raven",
+ "category": "toys",
+ "price": 2447.31,
+ "list_price": 3996.73,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 47242,
+ "stock": 276,
+ "seller_id": "s060",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Raven Building Blocks Studio D909: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D909",
+  "weight_kg": 14.49,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "raven",
+  "studio"
+ ]
+}

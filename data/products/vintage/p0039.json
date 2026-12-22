@@ -1,0 +1,29 @@
+{
+ "id": "p0039",
+ "sku": "SS-VIN-00039",
+ "name": "AquaPure Retro Radio Mini M138",
+ "brand": "AquaPure",
+ "category": "vintage",
+ "price": 1353.22,
+ "list_price": 1437.86,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 15494,
+ "stock": 170,
+ "seller_id": "s039",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "AquaPure Retro Radio Mini M138: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M138",
+  "weight_kg": 7.37,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "aquapure",
+  "mini"
+ ]
+}

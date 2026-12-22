@@ -1,0 +1,29 @@
+{
+ "id": "p0679",
+ "sku": "SS-VIN-00679",
+ "name": "EchoWave Film Camera Mini C778",
+ "brand": "EchoWave",
+ "category": "vintage",
+ "price": 2074.73,
+ "list_price": 3879.27,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 34211,
+ "stock": 382,
+ "seller_id": "s179",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "EchoWave Film Camera Mini C778: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C778",
+  "weight_kg": 12.67,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "echowave",
+  "mini"
+ ]
+}

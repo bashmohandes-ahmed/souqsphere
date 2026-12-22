@@ -1,0 +1,29 @@
+{
+ "id": "p0959",
+ "sku": "SS-VIN-00959",
+ "name": "Cedar Antique Lamp Mini W158",
+ "brand": "Cedar",
+ "category": "vintage",
+ "price": 2208.86,
+ "list_price": 2756.25,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 12687,
+ "stock": 1,
+ "seller_id": "s209",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Cedar Antique Lamp Mini W158: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W158",
+  "weight_kg": 2.22,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "cedar",
+  "mini"
+ ]
+}

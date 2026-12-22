@@ -1,0 +1,29 @@
+{
+ "id": "p1088",
+ "sku": "SS-SPO-01088",
+ "name": "Drift Running Shorts Ultra V287",
+ "brand": "Drift",
+ "category": "sports",
+ "price": 936.47,
+ "list_price": 1347.65,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 23503,
+ "stock": 276,
+ "seller_id": "s088",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Drift Running Shorts Ultra V287: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V287",
+  "weight_kg": 3.72,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "drift",
+  "ultra"
+ ]
+}

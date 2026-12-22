@@ -1,0 +1,29 @@
+{
+ "id": "p1490",
+ "sku": "SS-TOY-01490",
+ "name": "Skyline Board Game Studio H689",
+ "brand": "Skyline",
+ "category": "toys",
+ "price": 1498.58,
+ "list_price": 2825.78,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 35142,
+ "stock": 810,
+ "seller_id": "s240",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Skyline Board Game Studio H689: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H689",
+  "weight_kg": 17.83,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "skyline",
+  "studio"
+ ]
+}

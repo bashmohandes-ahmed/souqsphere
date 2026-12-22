@@ -1,0 +1,29 @@
+{
+ "id": "p1257",
+ "sku": "SS-TOO-01257",
+ "name": "Crystal Tool Kit 128pc Sport I456",
+ "brand": "Crystal",
+ "category": "tools",
+ "price": 1077.63,
+ "list_price": 1958.46,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 17288,
+ "stock": 529,
+ "seller_id": "s007",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Crystal Tool Kit 128pc Sport I456: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I456",
+  "weight_kg": 5.7,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "tools",
+  "crystal",
+  "sport"
+ ]
+}

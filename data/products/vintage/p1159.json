@@ -1,0 +1,29 @@
+{
+ "id": "p1159",
+ "sku": "SS-VIN-01159",
+ "name": "Atlas Antique Lamp Mini O358",
+ "brand": "Atlas",
+ "category": "vintage",
+ "price": 76.72,
+ "list_price": 133.68,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 45500,
+ "stock": 145,
+ "seller_id": "s159",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Atlas Antique Lamp Mini O358: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O358",
+  "weight_kg": 12.42,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "atlas",
+  "mini"
+ ]
+}

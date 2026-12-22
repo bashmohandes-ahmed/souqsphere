@@ -1,0 +1,29 @@
+{
+ "id": "p0829",
+ "sku": "SS-WEA-00829",
+ "name": "SilkRoad Fitness Tracker Prime W928",
+ "brand": "SilkRoad",
+ "category": "wearables",
+ "price": 2150.76,
+ "list_price": 2852.81,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 35430,
+ "stock": 278,
+ "seller_id": "s079",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "SilkRoad Fitness Tracker Prime W928: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W928",
+  "weight_kg": 9.92,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "silkroad",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1429",
+ "sku": "SS-WEA-01429",
+ "name": "Crystal Fitness Tracker Prime Y628",
+ "brand": "Crystal",
+ "category": "wearables",
+ "price": 1736.72,
+ "list_price": 2292.92,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 41693,
+ "stock": 250,
+ "seller_id": "s179",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Crystal Fitness Tracker Prime Y628: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y628",
+  "weight_kg": 16.59,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "crystal",
+  "prime"
+ ]
+}

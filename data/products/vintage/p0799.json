@@ -1,0 +1,29 @@
+{
+ "id": "p0799",
+ "sku": "SS-VIN-00799",
+ "name": "Alpine Typewriter Mini S898",
+ "brand": "Alpine",
+ "category": "vintage",
+ "price": 502.96,
+ "list_price": 842.52,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 13554,
+ "stock": 234,
+ "seller_id": "s049",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Alpine Typewriter Mini S898: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S898",
+  "weight_kg": 3.73,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "alpine",
+  "mini"
+ ]
+}

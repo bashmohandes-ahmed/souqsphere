@@ -1,0 +1,29 @@
+{
+ "id": "p0599",
+ "sku": "SS-VIN-00599",
+ "name": "Cobalt Typewriter Mini A698",
+ "brand": "Cobalt",
+ "category": "vintage",
+ "price": 1964.65,
+ "list_price": 3511.52,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 26931,
+ "stock": 270,
+ "seller_id": "s099",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Cobalt Typewriter Mini A698: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A698",
+  "weight_kg": 6.96,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "cobalt",
+  "mini"
+ ]
+}

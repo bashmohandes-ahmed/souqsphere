@@ -1,0 +1,29 @@
+{
+ "id": "p0109",
+ "sku": "SS-WEA-00109",
+ "name": "Marble AR Glasses Prime E208",
+ "brand": "Marble",
+ "category": "wearables",
+ "price": 1086.2,
+ "list_price": 1474.91,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 30132,
+ "stock": 724,
+ "seller_id": "s109",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Marble AR Glasses Prime E208: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E208",
+  "weight_kg": 2.84,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "marble",
+  "prime"
+ ]
+}

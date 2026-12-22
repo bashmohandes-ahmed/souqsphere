@@ -1,0 +1,29 @@
+{
+ "id": "p0097",
+ "sku": "SS-TOO-00097",
+ "name": "Opal Laser Measure Sport S196",
+ "brand": "Opal",
+ "category": "tools",
+ "price": 1073.95,
+ "list_price": 1918.96,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 17052,
+ "stock": 388,
+ "seller_id": "s097",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Opal Laser Measure Sport S196: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S196",
+  "weight_kg": 5.96,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "opal",
+  "sport"
+ ]
+}

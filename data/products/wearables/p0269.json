@@ -1,0 +1,29 @@
+{
+ "id": "p0269",
+ "sku": "SS-WEA-00269",
+ "name": "Opal Smart Ring Prime I368",
+ "brand": "Opal",
+ "category": "wearables",
+ "price": 723.52,
+ "list_price": 944.9,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 27516,
+ "stock": 654,
+ "seller_id": "s019",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Opal Smart Ring Prime I368: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I368",
+  "weight_kg": 14.31,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "opal",
+  "prime"
+ ]
+}

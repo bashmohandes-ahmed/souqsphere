@@ -1,0 +1,29 @@
+{
+ "id": "p0488",
+ "sku": "SS-SPO-00488",
+ "name": "Zephyr Running Shorts Ultra T587",
+ "brand": "Zephyr",
+ "category": "sports",
+ "price": 2478.64,
+ "list_price": 3503.88,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 8648,
+ "stock": 665,
+ "seller_id": "s238",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Zephyr Running Shorts Ultra T587: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T587",
+  "weight_kg": 5.5,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "zephyr",
+  "ultra"
+ ]
+}

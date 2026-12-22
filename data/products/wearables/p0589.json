@@ -1,0 +1,29 @@
+{
+ "id": "p0589",
+ "sku": "SS-WEA-00589",
+ "name": "Sable GPS Watch Prime Q688",
+ "brand": "Sable",
+ "category": "wearables",
+ "price": 1385.68,
+ "list_price": 2445.28,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27438,
+ "stock": 548,
+ "seller_id": "s089",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Sable GPS Watch Prime Q688: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q688",
+  "weight_kg": 12.4,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "sable",
+  "prime"
+ ]
+}

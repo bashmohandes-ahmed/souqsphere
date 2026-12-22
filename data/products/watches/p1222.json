@@ -1,0 +1,29 @@
+{
+ "id": "p1222",
+ "sku": "SS-WAT-01222",
+ "name": "Aroma Chronograph Watch Elite Z421",
+ "brand": "Aroma",
+ "category": "watches",
+ "price": 826.23,
+ "list_price": 1277.91,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 15465,
+ "stock": 433,
+ "seller_id": "s222",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Aroma Chronograph Watch Elite Z421: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z421",
+  "weight_kg": 4.0,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "aroma",
+  "elite"
+ ]
+}

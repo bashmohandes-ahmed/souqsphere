@@ -1,0 +1,29 @@
+{
+ "id": "p1410",
+ "sku": "SS-TOY-01410",
+ "name": "Delta Building Blocks Studio F609",
+ "brand": "Delta",
+ "category": "toys",
+ "price": 1274.19,
+ "list_price": 1722.81,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 40691,
+ "stock": 455,
+ "seller_id": "s160",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Delta Building Blocks Studio F609: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F609",
+  "weight_kg": 3.43,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "delta",
+  "studio"
+ ]
+}

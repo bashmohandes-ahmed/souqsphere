@@ -1,0 +1,29 @@
+{
+ "id": "p0279",
+ "sku": "SS-VIN-00279",
+ "name": "Yield Film Camera Mini S378",
+ "brand": "Yield",
+ "category": "vintage",
+ "price": 114.24,
+ "list_price": 139.32,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 20324,
+ "stock": 527,
+ "seller_id": "s029",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Yield Film Camera Mini S378: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S378",
+  "weight_kg": 7.23,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "yield",
+  "mini"
+ ]
+}

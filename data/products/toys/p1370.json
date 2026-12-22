@@ -1,0 +1,29 @@
+{
+ "id": "p1370",
+ "sku": "SS-TOY-01370",
+ "name": "GoldenGate Puzzle 1000pc Studio R569",
+ "brand": "GoldenGate",
+ "category": "toys",
+ "price": 214.26,
+ "list_price": 340.77,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 9333,
+ "stock": 382,
+ "seller_id": "s120",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "GoldenGate Puzzle 1000pc Studio R569: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R569",
+  "weight_kg": 9.77,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "goldengate",
+  "studio"
+ ]
+}

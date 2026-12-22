@@ -1,0 +1,29 @@
+{
+ "id": "p0759",
+ "sku": "SS-VIN-00759",
+ "name": "Everest Antique Lamp Mini E858",
+ "brand": "Everest",
+ "category": "vintage",
+ "price": 340.99,
+ "list_price": 506.62,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 9627,
+ "stock": 57,
+ "seller_id": "s009",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Everest Antique Lamp Mini E858: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E858",
+  "weight_kg": 3.08,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "everest",
+  "mini"
+ ]
+}

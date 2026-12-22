@@ -1,0 +1,29 @@
+{
+ "id": "p0502",
+ "sku": "SS-WAT-00502",
+ "name": "Lagoon Leather Strap Watch Elite H601",
+ "brand": "Lagoon",
+ "category": "watches",
+ "price": 475.48,
+ "list_price": 657.58,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 15688,
+ "stock": 506,
+ "seller_id": "s002",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Lagoon Leather Strap Watch Elite H601: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H601",
+  "weight_kg": 7.01,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "lagoon",
+  "elite"
+ ]
+}

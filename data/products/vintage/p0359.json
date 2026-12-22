@@ -1,0 +1,29 @@
+{
+ "id": "p0359",
+ "sku": "SS-VIN-00359",
+ "name": "CraftHouse Antique Lamp Mini U458",
+ "brand": "CraftHouse",
+ "category": "vintage",
+ "price": 592.38,
+ "list_price": 1001.53,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 19791,
+ "stock": 596,
+ "seller_id": "s109",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "CraftHouse Antique Lamp Mini U458: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U458",
+  "weight_kg": 13.04,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "crafthouse",
+  "mini"
+ ]
+}

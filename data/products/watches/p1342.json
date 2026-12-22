@@ -1,0 +1,29 @@
+{
+ "id": "p1342",
+ "sku": "SS-WAT-01342",
+ "name": "PureLeaf Dive Watch Elite P541",
+ "brand": "PureLeaf",
+ "category": "watches",
+ "price": 662.64,
+ "list_price": 976.73,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 28844,
+ "stock": 705,
+ "seller_id": "s092",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "PureLeaf Dive Watch Elite P541: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P541",
+  "weight_kg": 16.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "pureleaf",
+  "elite"
+ ]
+}

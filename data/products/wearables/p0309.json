@@ -1,0 +1,29 @@
+{
+ "id": "p0309",
+ "sku": "SS-WEA-00309",
+ "name": "TerraHome AR Glasses Prime W408",
+ "brand": "TerraHome",
+ "category": "wearables",
+ "price": 75.75,
+ "list_price": 82.46,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 37802,
+ "stock": 271,
+ "seller_id": "s059",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "TerraHome AR Glasses Prime W408: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W408",
+  "weight_kg": 11.76,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "wearables",
+  "terrahome",
+  "prime"
+ ]
+}

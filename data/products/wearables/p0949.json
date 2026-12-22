@@ -1,0 +1,29 @@
+{
+ "id": "p0949",
+ "sku": "SS-WEA-00949",
+ "name": "TitanGear Sleep Tracker Prime M148",
+ "brand": "TitanGear",
+ "category": "wearables",
+ "price": 96.57,
+ "list_price": 171.48,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 39539,
+ "stock": 305,
+ "seller_id": "s199",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "TitanGear Sleep Tracker Prime M148: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M148",
+  "weight_kg": 6.03,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "titangear",
+  "prime"
+ ]
+}

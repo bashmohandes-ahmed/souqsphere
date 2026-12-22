@@ -1,0 +1,29 @@
+{
+ "id": "p0142",
+ "sku": "SS-WAT-00142",
+ "name": "Drift Dive Watch Elite L241",
+ "brand": "Drift",
+ "category": "watches",
+ "price": 2421.82,
+ "list_price": 3510.45,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 21043,
+ "stock": 686,
+ "seller_id": "s142",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Drift Dive Watch Elite L241: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L241",
+  "weight_kg": 1.97,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "drift",
+  "elite"
+ ]
+}

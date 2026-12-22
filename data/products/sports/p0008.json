@@ -1,0 +1,29 @@
+{
+ "id": "p0008",
+ "sku": "SS-SPO-00008",
+ "name": "Tundra Yoga Mat Ultra H107",
+ "brand": "Tundra",
+ "category": "sports",
+ "price": 2213.32,
+ "list_price": 3004.34,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 4561,
+ "stock": 46,
+ "seller_id": "s008",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Tundra Yoga Mat Ultra H107: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H107",
+  "weight_kg": 11.94,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "tundra",
+  "ultra"
+ ]
+}

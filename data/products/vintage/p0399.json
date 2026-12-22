@@ -1,0 +1,29 @@
+{
+ "id": "p0399",
+ "sku": "SS-VIN-00399",
+ "name": "SilkRoad Typewriter Mini I498",
+ "brand": "SilkRoad",
+ "category": "vintage",
+ "price": 2336.29,
+ "list_price": 3603.19,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 9991,
+ "stock": 200,
+ "seller_id": "s149",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "SilkRoad Typewriter Mini I498: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I498",
+  "weight_kg": 6.0,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "silkroad",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0528",
+ "sku": "SS-SPO-00528",
+ "name": "Vapor Tennis Racket Ultra H627",
+ "brand": "Vapor",
+ "category": "sports",
+ "price": 1734.49,
+ "list_price": 1835.36,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 43080,
+ "stock": 385,
+ "seller_id": "s028",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Vapor Tennis Racket Ultra H627: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H627",
+  "weight_kg": 15.3,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "vapor",
+  "ultra"
+ ]
+}

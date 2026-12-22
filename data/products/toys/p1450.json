@@ -1,0 +1,29 @@
+{
+ "id": "p1450",
+ "sku": "SS-TOY-01450",
+ "name": "Zinc RC Car Studio T649",
+ "brand": "Zinc",
+ "category": "toys",
+ "price": 1074.4,
+ "list_price": 1988.33,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 28752,
+ "stock": 460,
+ "seller_id": "s200",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Zinc RC Car Studio T649: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T649",
+  "weight_kg": 15.37,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "zinc",
+  "studio"
+ ]
+}

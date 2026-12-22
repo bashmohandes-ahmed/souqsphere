@@ -1,0 +1,29 @@
+{
+ "id": "p1048",
+ "sku": "SS-SPO-01048",
+ "name": "MotionLab Dumbbell Set Ultra H247",
+ "brand": "MotionLab",
+ "category": "sports",
+ "price": 1614.83,
+ "list_price": 1844.4,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 28265,
+ "stock": 223,
+ "seller_id": "s048",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "MotionLab Dumbbell Set Ultra H247: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H247",
+  "weight_kg": 11.09,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "motionlab",
+  "ultra"
+ ]
+}

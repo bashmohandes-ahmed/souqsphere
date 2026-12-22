@@ -1,0 +1,29 @@
+{
+ "id": "p0222",
+ "sku": "SS-WAT-00222",
+ "name": "Dune Chronograph Watch Elite N321",
+ "brand": "Dune",
+ "category": "watches",
+ "price": 129.1,
+ "list_price": 144.51,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 27791,
+ "stock": 497,
+ "seller_id": "s222",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Dune Chronograph Watch Elite N321: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N321",
+  "weight_kg": 10.97,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "dune",
+  "elite"
+ ]
+}

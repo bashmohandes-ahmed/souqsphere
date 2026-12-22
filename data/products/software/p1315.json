@@ -1,0 +1,29 @@
+{
+ "id": "p1315",
+ "sku": "SS-SOF-01315",
+ "name": "Alpine Video Editor Max O514",
+ "brand": "Alpine",
+ "category": "software",
+ "price": 2176.95,
+ "list_price": 3971.49,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 19147,
+ "stock": 725,
+ "seller_id": "s065",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Alpine Video Editor Max O514: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O514",
+  "weight_kg": 8.0,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "alpine",
+  "max"
+ ]
+}

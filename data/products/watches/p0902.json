@@ -1,0 +1,29 @@
+{
+ "id": "p0902",
+ "sku": "SS-WAT-00902",
+ "name": "Frost Leather Strap Watch Elite R101",
+ "brand": "Frost",
+ "category": "watches",
+ "price": 2050.41,
+ "list_price": 2176.87,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 7295,
+ "stock": 312,
+ "seller_id": "s152",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Frost Leather Strap Watch Elite R101: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R101",
+  "weight_kg": 8.16,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "frost",
+  "elite"
+ ]
+}

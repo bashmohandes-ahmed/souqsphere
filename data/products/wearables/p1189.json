@@ -1,0 +1,29 @@
+{
+ "id": "p1189",
+ "sku": "SS-WEA-01189",
+ "name": "Everest GPS Watch Prime S388",
+ "brand": "Everest",
+ "category": "wearables",
+ "price": 2150.74,
+ "list_price": 2812.28,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 32212,
+ "stock": 441,
+ "seller_id": "s189",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Everest GPS Watch Prime S388: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S388",
+  "weight_kg": 2.51,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "everest",
+  "prime"
+ ]
+}

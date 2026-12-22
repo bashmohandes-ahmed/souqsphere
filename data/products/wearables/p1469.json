@@ -1,0 +1,29 @@
+{
+ "id": "p1469",
+ "sku": "SS-WEA-01469",
+ "name": "Haven Smart Ring Prime M668",
+ "brand": "Haven",
+ "category": "wearables",
+ "price": 243.25,
+ "list_price": 399.87,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 10353,
+ "stock": 280,
+ "seller_id": "s219",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Haven Smart Ring Prime M668: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M668",
+  "weight_kg": 15.9,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "haven",
+  "prime"
+ ]
+}

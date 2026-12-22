@@ -1,0 +1,29 @@
+{
+ "id": "p0862",
+ "sku": "SS-WAT-00862",
+ "name": "VoltEdge Smart Watch Elite D961",
+ "brand": "VoltEdge",
+ "category": "watches",
+ "price": 6.79,
+ "list_price": 10.81,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 12162,
+ "stock": 19,
+ "seller_id": "s112",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "VoltEdge Smart Watch Elite D961: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D961",
+  "weight_kg": 11.19,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "voltedge",
+  "elite"
+ ]
+}

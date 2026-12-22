@@ -1,0 +1,29 @@
+{
+ "id": "p0102",
+ "sku": "SS-WAT-00102",
+ "name": "MotionLab Leather Strap Watch Elite X201",
+ "brand": "MotionLab",
+ "category": "watches",
+ "price": 1674.63,
+ "list_price": 2561.14,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 45843,
+ "stock": 262,
+ "seller_id": "s102",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "MotionLab Leather Strap Watch Elite X201: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X201",
+  "weight_kg": 13.83,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "motionlab",
+  "elite"
+ ]
+}

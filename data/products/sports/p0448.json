@@ -1,0 +1,29 @@
+{
+ "id": "p0448",
+ "sku": "SS-SPO-00448",
+ "name": "Aroma Dumbbell Set Ultra F547",
+ "brand": "Aroma",
+ "category": "sports",
+ "price": 1396.63,
+ "list_price": 2282.81,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 24521,
+ "stock": 400,
+ "seller_id": "s198",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Aroma Dumbbell Set Ultra F547: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F547",
+  "weight_kg": 8.39,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "aroma",
+  "ultra"
+ ]
+}

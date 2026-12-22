@@ -1,0 +1,29 @@
+{
+ "id": "p0977",
+ "sku": "SS-TOO-00977",
+ "name": "Mirage Work Gloves Sport O176",
+ "brand": "Mirage",
+ "category": "tools",
+ "price": 516.73,
+ "list_price": 558.62,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 34235,
+ "stock": 118,
+ "seller_id": "s227",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Mirage Work Gloves Sport O176: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O176",
+  "weight_kg": 0.17,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "mirage",
+  "sport"
+ ]
+}

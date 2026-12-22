@@ -1,0 +1,29 @@
+{
+ "id": "p0777",
+ "sku": "SS-TOO-00777",
+ "name": "TitanGear Work Gloves Sport W876",
+ "brand": "TitanGear",
+ "category": "tools",
+ "price": 1445.66,
+ "list_price": 2469.28,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 9051,
+ "stock": 875,
+ "seller_id": "s027",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "TitanGear Work Gloves Sport W876: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W876",
+  "weight_kg": 15.56,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "tools",
+  "titangear",
+  "sport"
+ ]
+}

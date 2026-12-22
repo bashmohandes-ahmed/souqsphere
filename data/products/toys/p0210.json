@@ -1,0 +1,29 @@
+{
+ "id": "p0210",
+ "sku": "SS-TOY-00210",
+ "name": "AeroSound Building Blocks Studio B309",
+ "brand": "AeroSound",
+ "category": "toys",
+ "price": 1187.82,
+ "list_price": 1339.32,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 28306,
+ "stock": 98,
+ "seller_id": "s210",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "AeroSound Building Blocks Studio B309: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B309",
+  "weight_kg": 13.43,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "aerosound",
+  "studio"
+ ]
+}

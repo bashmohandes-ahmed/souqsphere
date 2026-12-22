@@ -1,0 +1,29 @@
+{
+ "id": "p0062",
+ "sku": "SS-WAT-00062",
+ "name": "Breeze Smart Watch Elite J161",
+ "brand": "Breeze",
+ "category": "watches",
+ "price": 2313.85,
+ "list_price": 2895.15,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 11606,
+ "stock": 422,
+ "seller_id": "s062",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Breeze Smart Watch Elite J161: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J161",
+  "weight_kg": 0.54,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "breeze",
+  "elite"
+ ]
+}

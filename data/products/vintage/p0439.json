@@ -1,0 +1,29 @@
+{
+ "id": "p0439",
+ "sku": "SS-VIN-00439",
+ "name": "Amber Retro Radio Mini W538",
+ "brand": "Amber",
+ "category": "vintage",
+ "price": 503.29,
+ "list_price": 955.08,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 36054,
+ "stock": 27,
+ "seller_id": "s189",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Amber Retro Radio Mini W538: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W538",
+  "weight_kg": 17.16,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "amber",
+  "mini"
+ ]
+}

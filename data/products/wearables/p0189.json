@@ -1,0 +1,29 @@
+{
+ "id": "p0189",
+ "sku": "SS-WEA-00189",
+ "name": "Summit GPS Watch Prime G288",
+ "brand": "Summit",
+ "category": "wearables",
+ "price": 2217.82,
+ "list_price": 2584.46,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 43943,
+ "stock": 760,
+ "seller_id": "s189",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Summit GPS Watch Prime G288: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G288",
+  "weight_kg": 12.57,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "wearables",
+  "summit",
+  "prime"
+ ]
+}

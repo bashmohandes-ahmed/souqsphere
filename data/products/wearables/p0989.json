@@ -1,0 +1,29 @@
+{
+ "id": "p0989",
+ "sku": "SS-WEA-00989",
+ "name": "BluePeak GPS Watch Prime A188",
+ "brand": "BluePeak",
+ "category": "wearables",
+ "price": 2298.7,
+ "list_price": 3328.6,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 44860,
+ "stock": 659,
+ "seller_id": "s239",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "BluePeak GPS Watch Prime A188: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A188",
+  "weight_kg": 12.81,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "bluepeak",
+  "prime"
+ ]
+}

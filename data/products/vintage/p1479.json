@@ -1,0 +1,29 @@
+{
+ "id": "p1479",
+ "sku": "SS-VIN-01479",
+ "name": "Summit Film Camera Mini W678",
+ "brand": "Summit",
+ "category": "vintage",
+ "price": 686.48,
+ "list_price": 977.93,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 46822,
+ "stock": 35,
+ "seller_id": "s229",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Summit Film Camera Mini W678: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W678",
+  "weight_kg": 16.08,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "summit",
+  "mini"
+ ]
+}

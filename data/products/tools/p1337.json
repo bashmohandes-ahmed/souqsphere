@@ -1,0 +1,29 @@
+{
+ "id": "p1337",
+ "sku": "SS-TOO-01337",
+ "name": "Indigo Angle Grinder Sport K536",
+ "brand": "Indigo",
+ "category": "tools",
+ "price": 1490.29,
+ "list_price": 2008.59,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 46851,
+ "stock": 586,
+ "seller_id": "s087",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Indigo Angle Grinder Sport K536: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K536",
+  "weight_kg": 12.14,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "indigo",
+  "sport"
+ ]
+}

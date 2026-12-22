@@ -1,0 +1,29 @@
+{
+ "id": "p1262",
+ "sku": "SS-WAT-01262",
+ "name": "Zephyr Smart Watch Elite N461",
+ "brand": "Zephyr",
+ "category": "watches",
+ "price": 1234.51,
+ "list_price": 2183.8,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 8106,
+ "stock": 357,
+ "seller_id": "s012",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Zephyr Smart Watch Elite N461: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N461",
+  "weight_kg": 1.78,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "zephyr",
+  "elite"
+ ]
+}

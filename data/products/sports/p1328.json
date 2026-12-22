@@ -1,0 +1,29 @@
+{
+ "id": "p1328",
+ "sku": "SS-SPO-01328",
+ "name": "AeroSound Tennis Racket Ultra B527",
+ "brand": "AeroSound",
+ "category": "sports",
+ "price": 516.6,
+ "list_price": 781.49,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 42734,
+ "stock": 452,
+ "seller_id": "s078",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "AeroSound Tennis Racket Ultra B527: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B527",
+  "weight_kg": 12.58,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "aerosound",
+  "ultra"
+ ]
+}

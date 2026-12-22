@@ -1,0 +1,29 @@
+{
+ "id": "p1057",
+ "sku": "SS-TOO-01057",
+ "name": "Alpine Tool Kit 128pc Sport Q256",
+ "brand": "Alpine",
+ "category": "tools",
+ "price": 1620.59,
+ "list_price": 1944.91,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 25179,
+ "stock": 676,
+ "seller_id": "s057",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Alpine Tool Kit 128pc Sport Q256: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q256",
+  "weight_kg": 3.52,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "alpine",
+  "sport"
+ ]
+}

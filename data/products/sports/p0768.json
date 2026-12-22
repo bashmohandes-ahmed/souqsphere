@@ -1,0 +1,29 @@
+{
+ "id": "p0768",
+ "sku": "SS-SPO-00768",
+ "name": "GoldenGate Cycling Helmet Ultra N867",
+ "brand": "GoldenGate",
+ "category": "sports",
+ "price": 1510.06,
+ "list_price": 2647.73,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 44473,
+ "stock": 664,
+ "seller_id": "s018",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "GoldenGate Cycling Helmet Ultra N867: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N867",
+  "weight_kg": 7.82,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "goldengate",
+  "ultra"
+ ]
+}

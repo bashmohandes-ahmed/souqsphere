@@ -1,0 +1,29 @@
+{
+ "id": "p1182",
+ "sku": "SS-WAT-01182",
+ "name": "OrbitX Minimal Watch Elite L381",
+ "brand": "OrbitX",
+ "category": "watches",
+ "price": 1138.85,
+ "list_price": 1314.08,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 15130,
+ "stock": 643,
+ "seller_id": "s182",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "OrbitX Minimal Watch Elite L381: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L381",
+  "weight_kg": 16.97,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "orbitx",
+  "elite"
+ ]
+}

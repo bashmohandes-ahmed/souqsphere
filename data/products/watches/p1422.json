@@ -1,0 +1,29 @@
+{
+ "id": "p1422",
+ "sku": "SS-WAT-01422",
+ "name": "Birch Chronograph Watch Elite R621",
+ "brand": "Birch",
+ "category": "watches",
+ "price": 360.14,
+ "list_price": 512.96,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 23590,
+ "stock": 44,
+ "seller_id": "s172",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Birch Chronograph Watch Elite R621: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R621",
+  "weight_kg": 17.56,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "birch",
+  "elite"
+ ]
+}

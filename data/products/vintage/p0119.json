@@ -1,0 +1,29 @@
+{
+ "id": "p0119",
+ "sku": "SS-VIN-00119",
+ "name": "Wave Vinyl Record Mini O218",
+ "brand": "Wave",
+ "category": "vintage",
+ "price": 882.41,
+ "list_price": 1266.86,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 15111,
+ "stock": 123,
+ "seller_id": "s119",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Wave Vinyl Record Mini O218: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O218",
+  "weight_kg": 13.01,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "wave",
+  "mini"
+ ]
+}

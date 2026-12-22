@@ -1,0 +1,29 @@
+{
+ "id": "p1395",
+ "sku": "SS-SOF-01395",
+ "name": "Echo Design Tool Max Q594",
+ "brand": "Echo",
+ "category": "software",
+ "price": 1297.62,
+ "list_price": 1909.11,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 2851,
+ "stock": 738,
+ "seller_id": "s145",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Echo Design Tool Max Q594: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q594",
+  "weight_kg": 4.12,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "echo",
+  "max"
+ ]
+}

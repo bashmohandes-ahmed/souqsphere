@@ -1,0 +1,29 @@
+{
+ "id": "p1399",
+ "sku": "SS-VIN-01399",
+ "name": "Marble Typewriter Mini U598",
+ "brand": "Marble",
+ "category": "vintage",
+ "price": 246.23,
+ "list_price": 359.0,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 38835,
+ "stock": 816,
+ "seller_id": "s149",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Marble Typewriter Mini U598: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U598",
+  "weight_kg": 11.31,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "marble",
+  "mini"
+ ]
+}

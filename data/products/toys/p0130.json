@@ -1,0 +1,29 @@
+{
+ "id": "p0130",
+ "sku": "SS-TOY-00130",
+ "name": "Lotus Plush Bear Studio Z229",
+ "brand": "Lotus",
+ "category": "toys",
+ "price": 1525.42,
+ "list_price": 2561.3,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 13620,
+ "stock": 640,
+ "seller_id": "s130",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Lotus Plush Bear Studio Z229: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z229",
+  "weight_kg": 3.88,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "lotus",
+  "studio"
+ ]
+}

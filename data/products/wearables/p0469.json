@@ -1,0 +1,29 @@
+{
+ "id": "p0469",
+ "sku": "SS-WEA-00469",
+ "name": "AquaPure Smart Ring Prime A568",
+ "brand": "AquaPure",
+ "category": "wearables",
+ "price": 1952.16,
+ "list_price": 2988.37,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 32463,
+ "stock": 562,
+ "seller_id": "s219",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "AquaPure Smart Ring Prime A568: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A568",
+  "weight_kg": 9.24,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "aquapure",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0022",
+ "sku": "SS-WAT-00022",
+ "name": "Flora Chronograph Watch Elite V121",
+ "brand": "Flora",
+ "category": "watches",
+ "price": 2189.38,
+ "list_price": 2789.01,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 11711,
+ "stock": 519,
+ "seller_id": "s022",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Flora Chronograph Watch Elite V121: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V121",
+  "weight_kg": 16.44,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "flora",
+  "elite"
+ ]
+}

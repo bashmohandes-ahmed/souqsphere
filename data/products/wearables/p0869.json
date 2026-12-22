@@ -1,0 +1,29 @@
+{
+ "id": "p0869",
+ "sku": "SS-WEA-00869",
+ "name": "Amber Smart Ring Prime K968",
+ "brand": "Amber",
+ "category": "wearables",
+ "price": 2324.95,
+ "list_price": 2853.71,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 5243,
+ "stock": 479,
+ "seller_id": "s119",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Amber Smart Ring Prime K968: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K968",
+  "weight_kg": 14.44,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "amber",
+  "prime"
+ ]
+}

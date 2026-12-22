@@ -1,0 +1,29 @@
+{
+ "id": "p0319",
+ "sku": "SS-VIN-00319",
+ "name": "Unity Vinyl Record Mini G418",
+ "brand": "Unity",
+ "category": "vintage",
+ "price": 885.11,
+ "list_price": 967.39,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 42880,
+ "stock": 688,
+ "seller_id": "s069",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Unity Vinyl Record Mini G418: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G418",
+  "weight_kg": 8.52,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "unity",
+  "mini"
+ ]
+}

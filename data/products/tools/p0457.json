@@ -1,0 +1,29 @@
+{
+ "id": "p0457",
+ "sku": "SS-TOO-00457",
+ "name": "Zenith Tool Kit 128pc Sport O556",
+ "brand": "Zenith",
+ "category": "tools",
+ "price": 699.18,
+ "list_price": 1152.39,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 37840,
+ "stock": 104,
+ "seller_id": "s207",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Zenith Tool Kit 128pc Sport O556: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O556",
+  "weight_kg": 14.41,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "zenith",
+  "sport"
+ ]
+}

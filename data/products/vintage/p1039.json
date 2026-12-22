@@ -1,0 +1,29 @@
+{
+ "id": "p1039",
+ "sku": "SS-VIN-01039",
+ "name": "Haven Retro Radio Mini Y238",
+ "brand": "Haven",
+ "category": "vintage",
+ "price": 2079.23,
+ "list_price": 2204.33,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6812,
+ "stock": 701,
+ "seller_id": "s039",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Haven Retro Radio Mini Y238: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y238",
+  "weight_kg": 8.08,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "haven",
+  "mini"
+ ]
+}

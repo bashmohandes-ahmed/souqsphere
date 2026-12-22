@@ -1,0 +1,29 @@
+{
+ "id": "p1097",
+ "sku": "SS-TOO-01097",
+ "name": "Heritage Laser Measure Sport E296",
+ "brand": "Heritage",
+ "category": "tools",
+ "price": 212.22,
+ "list_price": 358.68,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 26651,
+ "stock": 223,
+ "seller_id": "s097",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Heritage Laser Measure Sport E296: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E296",
+  "weight_kg": 2.48,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "heritage",
+  "sport"
+ ]
+}

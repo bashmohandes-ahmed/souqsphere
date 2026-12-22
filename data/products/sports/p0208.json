@@ -1,0 +1,29 @@
+{
+ "id": "p0208",
+ "sku": "SS-SPO-00208",
+ "name": "Raven Yoga Mat Ultra Z307",
+ "brand": "Raven",
+ "category": "sports",
+ "price": 1077.59,
+ "list_price": 1944.92,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 29723,
+ "stock": 408,
+ "seller_id": "s208",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Raven Yoga Mat Ultra Z307: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z307",
+  "weight_kg": 7.55,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "raven",
+  "ultra"
+ ]
+}

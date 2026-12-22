@@ -1,0 +1,29 @@
+{
+ "id": "p0217",
+ "sku": "SS-TOO-00217",
+ "name": "Umbra Cordless Drill Sport I316",
+ "brand": "Umbra",
+ "category": "tools",
+ "price": 1645.63,
+ "list_price": 2697.93,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 17912,
+ "stock": 719,
+ "seller_id": "s217",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Umbra Cordless Drill Sport I316: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I316",
+  "weight_kg": 13.75,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "umbra",
+  "sport"
+ ]
+}

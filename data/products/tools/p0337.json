@@ -1,0 +1,29 @@
+{
+ "id": "p0337",
+ "sku": "SS-TOO-00337",
+ "name": "Solaris Angle Grinder Sport Y436",
+ "brand": "Solaris",
+ "category": "tools",
+ "price": 1151.4,
+ "list_price": 1730.74,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 44296,
+ "stock": 790,
+ "seller_id": "s087",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Solaris Angle Grinder Sport Y436: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y436",
+  "weight_kg": 15.63,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "solaris",
+  "sport"
+ ]
+}

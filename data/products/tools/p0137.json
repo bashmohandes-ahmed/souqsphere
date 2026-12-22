@@ -1,0 +1,29 @@
+{
+ "id": "p0137",
+ "sku": "SS-TOO-00137",
+ "name": "TerraHome Angle Grinder Sport G236",
+ "brand": "TerraHome",
+ "category": "tools",
+ "price": 763.4,
+ "list_price": 1062.75,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 35391,
+ "stock": 505,
+ "seller_id": "s137",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "TerraHome Angle Grinder Sport G236: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G236",
+  "weight_kg": 7.94,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "terrahome",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1462",
+ "sku": "SS-WAT-01462",
+ "name": "Xylem Smart Watch Elite F661",
+ "brand": "Xylem",
+ "category": "watches",
+ "price": 2164.05,
+ "list_price": 2511.26,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 28327,
+ "stock": 837,
+ "seller_id": "s212",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Xylem Smart Watch Elite F661: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F661",
+  "weight_kg": 12.8,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "watches",
+  "xylem",
+  "elite"
+ ]
+}

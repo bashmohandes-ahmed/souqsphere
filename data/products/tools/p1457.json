@@ -1,0 +1,29 @@
+{
+ "id": "p1457",
+ "sku": "SS-TOO-01457",
+ "name": "Onyx Tool Kit 128pc Sport A656",
+ "brand": "Onyx",
+ "category": "tools",
+ "price": 1598.67,
+ "list_price": 2092.58,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44232,
+ "stock": 566,
+ "seller_id": "s207",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Onyx Tool Kit 128pc Sport A656: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A656",
+  "weight_kg": 3.28,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "onyx",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1090",
+ "sku": "SS-TOY-01090",
+ "name": "Zephyr Board Game Studio X289",
+ "brand": "Zephyr",
+ "category": "toys",
+ "price": 1148.69,
+ "list_price": 1373.28,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 19346,
+ "stock": 618,
+ "seller_id": "s090",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Zephyr Board Game Studio X289: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X289",
+  "weight_kg": 2.91,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "zephyr",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1488",
+ "sku": "SS-SPO-01488",
+ "name": "UrbanNest Running Shorts Ultra F687",
+ "brand": "UrbanNest",
+ "category": "sports",
+ "price": 793.7,
+ "list_price": 1095.95,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 4329,
+ "stock": 673,
+ "seller_id": "s238",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "UrbanNest Running Shorts Ultra F687: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F687",
+  "weight_kg": 14.69,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "urbannest",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0639",
+ "sku": "SS-VIN-00639",
+ "name": "Yonder Retro Radio Mini O738",
+ "brand": "Yonder",
+ "category": "vintage",
+ "price": 15.27,
+ "list_price": 25.56,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 22570,
+ "stock": 319,
+ "seller_id": "s139",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Yonder Retro Radio Mini O738: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O738",
+  "weight_kg": 2.41,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "yonder",
+  "mini"
+ ]
+}

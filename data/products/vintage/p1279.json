@@ -1,0 +1,29 @@
+{
+ "id": "p1279",
+ "sku": "SS-VIN-01279",
+ "name": "PixelPro Film Camera Mini E478",
+ "brand": "PixelPro",
+ "category": "vintage",
+ "price": 1320.03,
+ "list_price": 2112.23,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 30688,
+ "stock": 447,
+ "seller_id": "s029",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "PixelPro Film Camera Mini E478: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E478",
+  "weight_kg": 1.52,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "pixelpro",
+  "mini"
+ ]
+}

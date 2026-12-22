@@ -1,0 +1,29 @@
+{
+ "id": "p0879",
+ "sku": "SS-VIN-00879",
+ "name": "Echo Film Camera Mini U978",
+ "brand": "Echo",
+ "category": "vintage",
+ "price": 538.53,
+ "list_price": 915.96,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 16654,
+ "stock": 368,
+ "seller_id": "s129",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Echo Film Camera Mini U978: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U978",
+  "weight_kg": 17.31,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "echo",
+  "mini"
+ ]
+}

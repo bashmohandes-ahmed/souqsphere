@@ -1,0 +1,29 @@
+{
+ "id": "p0128",
+ "sku": "SS-SPO-00128",
+ "name": "Frost Tennis Racket Ultra X227",
+ "brand": "Frost",
+ "category": "sports",
+ "price": 1042.93,
+ "list_price": 1623.54,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 34250,
+ "stock": 389,
+ "seller_id": "s128",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Frost Tennis Racket Ultra X227: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X227",
+  "weight_kg": 8.16,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "frost",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0728",
+ "sku": "SS-SPO-00728",
+ "name": "Lumina Tennis Racket Ultra Z827",
+ "brand": "Lumina",
+ "category": "sports",
+ "price": 1389.34,
+ "list_price": 1604.34,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 39105,
+ "stock": 403,
+ "seller_id": "s228",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Lumina Tennis Racket Ultra Z827: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z827",
+  "weight_kg": 9.72,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "lumina",
+  "ultra"
+ ]
+}

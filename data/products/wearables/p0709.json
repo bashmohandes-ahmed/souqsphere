@@ -1,0 +1,29 @@
+{
+ "id": "p0709",
+ "sku": "SS-WEA-00709",
+ "name": "Yield AR Glasses Prime G808",
+ "brand": "Yield",
+ "category": "wearables",
+ "price": 1965.93,
+ "list_price": 2330.54,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 26441,
+ "stock": 94,
+ "seller_id": "s209",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Yield AR Glasses Prime G808: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G808",
+  "weight_kg": 6.35,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "yield",
+  "prime"
+ ]
+}

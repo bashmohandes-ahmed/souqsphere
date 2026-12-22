@@ -1,0 +1,29 @@
+{
+ "id": "p0582",
+ "sku": "SS-WAT-00582",
+ "name": "Harbor Minimal Watch Elite J681",
+ "brand": "Harbor",
+ "category": "watches",
+ "price": 1430.99,
+ "list_price": 2524.09,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 23650,
+ "stock": 3,
+ "seller_id": "s082",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Harbor Minimal Watch Elite J681: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J681",
+  "weight_kg": 7.75,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "harbor",
+  "elite"
+ ]
+}

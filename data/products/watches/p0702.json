@@ -1,0 +1,29 @@
+{
+ "id": "p0702",
+ "sku": "SS-WAT-00702",
+ "name": "GlowLab Leather Strap Watch Elite Z801",
+ "brand": "GlowLab",
+ "category": "watches",
+ "price": 1585.66,
+ "list_price": 2621.28,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 38563,
+ "stock": 559,
+ "seller_id": "s202",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "GlowLab Leather Strap Watch Elite Z801: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z801",
+  "weight_kg": 13.32,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "glowlab",
+  "elite"
+ ]
+}

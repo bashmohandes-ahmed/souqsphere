@@ -1,0 +1,29 @@
+{
+ "id": "p0519",
+ "sku": "SS-VIN-00519",
+ "name": "TitanGear Vinyl Record Mini Y618",
+ "brand": "TitanGear",
+ "category": "vintage",
+ "price": 2157.14,
+ "list_price": 2713.4,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 25101,
+ "stock": 153,
+ "seller_id": "s019",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "TitanGear Vinyl Record Mini Y618: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y618",
+  "weight_kg": 3.3,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "titangear",
+  "mini"
+ ]
+}

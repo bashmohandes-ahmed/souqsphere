@@ -1,0 +1,29 @@
+{
+ "id": "p0897",
+ "sku": "SS-TOO-00897",
+ "name": "Yonder Laser Measure Sport M996",
+ "brand": "Yonder",
+ "category": "tools",
+ "price": 1077.58,
+ "list_price": 1758.64,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 7377,
+ "stock": 687,
+ "seller_id": "s147",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Yonder Laser Measure Sport M996: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M996",
+  "weight_kg": 7.5,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "tools",
+  "yonder",
+  "sport"
+ ]
+}

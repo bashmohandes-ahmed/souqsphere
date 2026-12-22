@@ -1,0 +1,29 @@
+{
+ "id": "p0149",
+ "sku": "SS-WEA-00149",
+ "name": "FlexFit Sleep Tracker Prime S248",
+ "brand": "FlexFit",
+ "category": "wearables",
+ "price": 1378.79,
+ "list_price": 2094.95,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 7438,
+ "stock": 472,
+ "seller_id": "s149",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "FlexFit Sleep Tracker Prime S248: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S248",
+  "weight_kg": 17.05,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "flexfit",
+  "prime"
+ ]
+}

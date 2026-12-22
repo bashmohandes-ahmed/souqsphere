@@ -1,0 +1,29 @@
+{
+ "id": "p1448",
+ "sku": "SS-SPO-01448",
+ "name": "Lagoon Dumbbell Set Ultra R647",
+ "brand": "Lagoon",
+ "category": "sports",
+ "price": 570.95,
+ "list_price": 963.06,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 33808,
+ "stock": 601,
+ "seller_id": "s198",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Lagoon Dumbbell Set Ultra R647: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R647",
+  "weight_kg": 14.17,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "lagoon",
+  "ultra"
+ ]
+}

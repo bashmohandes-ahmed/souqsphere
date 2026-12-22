@@ -1,0 +1,29 @@
+{
+ "id": "p0942",
+ "sku": "SS-WAT-00942",
+ "name": "Vista Dive Watch Elite F141",
+ "brand": "Vista",
+ "category": "watches",
+ "price": 840.97,
+ "list_price": 1505.85,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 10627,
+ "stock": 889,
+ "seller_id": "s192",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Vista Dive Watch Elite F141: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F141",
+  "weight_kg": 2.69,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "vista",
+  "elite"
+ ]
+}

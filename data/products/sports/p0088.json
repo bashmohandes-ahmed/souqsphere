@@ -1,0 +1,29 @@
+{
+ "id": "p0088",
+ "sku": "SS-SPO-00088",
+ "name": "VoltEdge Running Shorts Ultra J187",
+ "brand": "VoltEdge",
+ "category": "sports",
+ "price": 1305.12,
+ "list_price": 2065.66,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 5080,
+ "stock": 730,
+ "seller_id": "s088",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "VoltEdge Running Shorts Ultra J187: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J187",
+  "weight_kg": 5.21,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "voltedge",
+  "ultra"
+ ]
+}

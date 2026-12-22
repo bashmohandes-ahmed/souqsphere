@@ -1,0 +1,29 @@
+{
+ "id": "p1235",
+ "sku": "SS-SOF-01235",
+ "name": "Mirage Antivirus License Max M434",
+ "brand": "Mirage",
+ "category": "software",
+ "price": 1738.85,
+ "list_price": 2952.01,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 12044,
+ "stock": 645,
+ "seller_id": "s235",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Mirage Antivirus License Max M434: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M434",
+  "weight_kg": 8.04,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "mirage",
+  "max"
+ ]
+}

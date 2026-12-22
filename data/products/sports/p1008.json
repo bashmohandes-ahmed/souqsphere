@@ -1,0 +1,29 @@
+{
+ "id": "p1008",
+ "sku": "SS-SPO-01008",
+ "name": "Breeze Yoga Mat Ultra T207",
+ "brand": "Breeze",
+ "category": "sports",
+ "price": 959.67,
+ "list_price": 1318.9,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43419,
+ "stock": 177,
+ "seller_id": "s008",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Breeze Yoga Mat Ultra T207: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T207",
+  "weight_kg": 8.6,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "breeze",
+  "ultra"
+ ]
+}

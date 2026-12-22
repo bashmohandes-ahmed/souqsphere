@@ -1,0 +1,29 @@
+{
+ "id": "p0248",
+ "sku": "SS-SPO-00248",
+ "name": "NordicStyle Dumbbell Set Ultra N347",
+ "brand": "NordicStyle",
+ "category": "sports",
+ "price": 836.4,
+ "list_price": 1292.51,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 22928,
+ "stock": 317,
+ "seller_id": "s248",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "NordicStyle Dumbbell Set Ultra N347: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N347",
+  "weight_kg": 17.42,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "nordicstyle",
+  "ultra"
+ ]
+}

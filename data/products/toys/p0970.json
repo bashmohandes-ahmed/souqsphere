@@ -1,0 +1,29 @@
+{
+ "id": "p0970",
+ "sku": "SS-TOY-00970",
+ "name": "Topaz Puzzle 1000pc Studio H169",
+ "brand": "Topaz",
+ "category": "toys",
+ "price": 2458.15,
+ "list_price": 3890.11,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 37422,
+ "stock": 620,
+ "seller_id": "s220",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Topaz Puzzle 1000pc Studio H169: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H169",
+  "weight_kg": 7.07,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "topaz",
+  "studio"
+ ]
+}

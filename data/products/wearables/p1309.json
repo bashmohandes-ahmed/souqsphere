@@ -1,0 +1,29 @@
+{
+ "id": "p1309",
+ "sku": "SS-WEA-01309",
+ "name": "Echo AR Glasses Prime I508",
+ "brand": "Echo",
+ "category": "wearables",
+ "price": 440.73,
+ "list_price": 784.74,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 4175,
+ "stock": 345,
+ "seller_id": "s059",
+ "prime": false,
+ "emoji": "⌚",
+ "description": "Echo AR Glasses Prime I508: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I508",
+  "weight_kg": 7.81,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "wearables",
+  "echo",
+  "prime"
+ ]
+}

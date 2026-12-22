@@ -1,0 +1,29 @@
+{
+ "id": "p0497",
+ "sku": "SS-TOO-00497",
+ "name": "Vertex Laser Measure Sport C596",
+ "brand": "Vertex",
+ "category": "tools",
+ "price": 1806.74,
+ "list_price": 2861.64,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 26984,
+ "stock": 630,
+ "seller_id": "s247",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Vertex Laser Measure Sport C596: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C596",
+  "weight_kg": 12.39,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "vertex",
+  "sport"
+ ]
+}

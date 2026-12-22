@@ -1,0 +1,29 @@
+{
+ "id": "p1275",
+ "sku": "SS-SOF-01275",
+ "name": "Everest Office Suite Max A474",
+ "brand": "Everest",
+ "category": "software",
+ "price": 900.45,
+ "list_price": 1019.03,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 13101,
+ "stock": 501,
+ "seller_id": "s025",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Everest Office Suite Max A474: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A474",
+  "weight_kg": 8.07,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "everest",
+  "max"
+ ]
+}

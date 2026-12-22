@@ -1,0 +1,29 @@
+{
+ "id": "p0817",
+ "sku": "SS-TOO-00817",
+ "name": "BluePeak Cordless Drill Sport K916",
+ "brand": "BluePeak",
+ "category": "tools",
+ "price": 1441.28,
+ "list_price": 2308.59,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 18655,
+ "stock": 363,
+ "seller_id": "s067",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "BluePeak Cordless Drill Sport K916: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K916",
+  "weight_kg": 5.92,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "bluepeak",
+  "sport"
+ ]
+}

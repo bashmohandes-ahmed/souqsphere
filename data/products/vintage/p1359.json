@@ -1,0 +1,29 @@
+{
+ "id": "p1359",
+ "sku": "SS-VIN-01359",
+ "name": "Quartz Antique Lamp Mini G558",
+ "brand": "Quartz",
+ "category": "vintage",
+ "price": 690.75,
+ "list_price": 846.12,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 37984,
+ "stock": 454,
+ "seller_id": "s109",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Quartz Antique Lamp Mini G558: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G558",
+  "weight_kg": 1.62,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "vintage",
+  "quartz",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0629",
+ "sku": "SS-WEA-00629",
+ "name": "Zenith Fitness Tracker Prime E728",
+ "brand": "Zenith",
+ "category": "wearables",
+ "price": 2178.35,
+ "list_price": 3065.81,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 24361,
+ "stock": 266,
+ "seller_id": "s129",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Zenith Fitness Tracker Prime E728: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E728",
+  "weight_kg": 10.58,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "zenith",
+  "prime"
+ ]
+}

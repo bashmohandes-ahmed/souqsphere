@@ -1,0 +1,29 @@
+{
+ "id": "p0909",
+ "sku": "SS-WEA-00909",
+ "name": "Walnut AR Glasses Prime Y108",
+ "brand": "Walnut",
+ "category": "wearables",
+ "price": 1774.96,
+ "list_price": 3227.39,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 39134,
+ "stock": 544,
+ "seller_id": "s159",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Walnut AR Glasses Prime Y108: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y108",
+  "weight_kg": 1.68,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "wearables",
+  "walnut",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1349",
+ "sku": "SS-WEA-01349",
+ "name": "Granite Sleep Tracker Prime W548",
+ "brand": "Granite",
+ "category": "wearables",
+ "price": 766.07,
+ "list_price": 988.97,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32036,
+ "stock": 2,
+ "seller_id": "s099",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Granite Sleep Tracker Prime W548: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W548",
+  "weight_kg": 2.29,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "granite",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1177",
+ "sku": "SS-TOO-01177",
+ "name": "Granite Work Gloves Sport G376",
+ "brand": "Granite",
+ "category": "tools",
+ "price": 217.0,
+ "list_price": 254.29,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 38705,
+ "stock": 104,
+ "seller_id": "s177",
+ "prime": false,
+ "emoji": "🔧",
+ "description": "Granite Work Gloves Sport G376: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G376",
+  "weight_kg": 13.37,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "tools",
+  "granite",
+  "sport"
+ ]
+}

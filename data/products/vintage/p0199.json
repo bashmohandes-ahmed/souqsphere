@@ -1,0 +1,29 @@
+{
+ "id": "p0199",
+ "sku": "SS-VIN-00199",
+ "name": "Zenith Typewriter Mini Q298",
+ "brand": "Zenith",
+ "category": "vintage",
+ "price": 69.29,
+ "list_price": 73.63,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 15596,
+ "stock": 602,
+ "seller_id": "s199",
+ "prime": false,
+ "emoji": "🕰️",
+ "description": "Zenith Typewriter Mini Q298: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q298",
+  "weight_kg": 5.9,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "vintage",
+  "zenith",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1330",
+ "sku": "SS-TOY-01330",
+ "name": "Lumina Plush Bear Studio D529",
+ "brand": "Lumina",
+ "category": "toys",
+ "price": 1345.35,
+ "list_price": 1858.59,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 8260,
+ "stock": 532,
+ "seller_id": "s080",
+ "prime": false,
+ "emoji": "🧸",
+ "description": "Lumina Plush Bear Studio D529: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D529",
+  "weight_kg": 17.86,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "toys",
+  "lumina",
+  "studio"
+ ]
+}

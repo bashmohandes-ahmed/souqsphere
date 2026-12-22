@@ -1,0 +1,29 @@
+{
+ "id": "p0570",
+ "sku": "SS-TOY-00570",
+ "name": "Willow Puzzle 1000pc Studio X669",
+ "brand": "Willow",
+ "category": "toys",
+ "price": 264.64,
+ "list_price": 389.49,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 5102,
+ "stock": 243,
+ "seller_id": "s070",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Willow Puzzle 1000pc Studio X669: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X669",
+  "weight_kg": 6.31,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "willow",
+  "studio"
+ ]
+}

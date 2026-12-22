@@ -1,0 +1,29 @@
+{
+ "id": "p0690",
+ "sku": "SS-TOY-00690",
+ "name": "VoltEdge Board Game Studio N789",
+ "brand": "VoltEdge",
+ "category": "toys",
+ "price": 1371.22,
+ "list_price": 1805.66,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 36282,
+ "stock": 647,
+ "seller_id": "s190",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "VoltEdge Board Game Studio N789: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N789",
+  "weight_kg": 3.99,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "voltedge",
+  "studio"
+ ]
+}

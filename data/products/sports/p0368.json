@@ -1,0 +1,29 @@
+{
+ "id": "p0368",
+ "sku": "SS-SPO-00368",
+ "name": "Topaz Cycling Helmet Ultra D467",
+ "brand": "Topaz",
+ "category": "sports",
+ "price": 294.89,
+ "list_price": 361.12,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 5962,
+ "stock": 522,
+ "seller_id": "s118",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Topaz Cycling Helmet Ultra D467: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D467",
+  "weight_kg": 8.07,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "topaz",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1062",
+ "sku": "SS-WAT-01062",
+ "name": "Nebula Smart Watch Elite V261",
+ "brand": "Nebula",
+ "category": "watches",
+ "price": 847.26,
+ "list_price": 1408.87,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 13875,
+ "stock": 826,
+ "seller_id": "s062",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Nebula Smart Watch Elite V261: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V261",
+  "weight_kg": 11.8,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "watches",
+  "nebula",
+  "elite"
+ ]
+}

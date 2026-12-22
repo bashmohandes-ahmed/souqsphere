@@ -1,0 +1,29 @@
+{
+ "id": "p1022",
+ "sku": "SS-WAT-01022",
+ "name": "NordicStyle Chronograph Watch Elite H221",
+ "brand": "NordicStyle",
+ "category": "watches",
+ "price": 1738.45,
+ "list_price": 2708.49,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 36946,
+ "stock": 266,
+ "seller_id": "s022",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "NordicStyle Chronograph Watch Elite H221: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H221",
+  "weight_kg": 1.2,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "watches",
+  "nordicstyle",
+  "elite"
+ ]
+}

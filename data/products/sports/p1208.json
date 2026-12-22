@@ -1,0 +1,29 @@
+{
+ "id": "p1208",
+ "sku": "SS-SPO-01208",
+ "name": "Velvet Yoga Mat Ultra L407",
+ "brand": "Velvet",
+ "category": "sports",
+ "price": 1570.84,
+ "list_price": 2338.65,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32718,
+ "stock": 218,
+ "seller_id": "s208",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Velvet Yoga Mat Ultra L407: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L407",
+  "weight_kg": 11.93,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "velvet",
+  "ultra"
+ ]
+}

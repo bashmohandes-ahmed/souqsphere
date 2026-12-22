@@ -1,0 +1,29 @@
+{
+ "id": "p0968",
+ "sku": "SS-SPO-00968",
+ "name": "Flora Cycling Helmet Ultra F167",
+ "brand": "Flora",
+ "category": "sports",
+ "price": 791.86,
+ "list_price": 1192.15,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 44927,
+ "stock": 339,
+ "seller_id": "s218",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Flora Cycling Helmet Ultra F167: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F167",
+  "weight_kg": 14.41,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "sports",
+  "flora",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0288",
+ "sku": "SS-SPO-00288",
+ "name": "Nebula Running Shorts Ultra B387",
+ "brand": "Nebula",
+ "category": "sports",
+ "price": 1018.08,
+ "list_price": 1512.99,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 10487,
+ "stock": 31,
+ "seller_id": "s038",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Nebula Running Shorts Ultra B387: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B387",
+  "weight_kg": 2.66,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "nebula",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1155",
+ "sku": "SS-SOF-01155",
+ "name": "Yonder VPN Subscription Max K354",
+ "brand": "Yonder",
+ "category": "software",
+ "price": 2242.26,
+ "list_price": 3523.52,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 34452,
+ "stock": 866,
+ "seller_id": "s155",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Yonder VPN Subscription Max K354: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K354",
+  "weight_kg": 9.62,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "yonder",
+  "max"
+ ]
+}

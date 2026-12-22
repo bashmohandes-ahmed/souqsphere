@@ -1,0 +1,29 @@
+{
+ "id": "p0839",
+ "sku": "SS-VIN-00839",
+ "name": "Heritage Retro Radio Mini G938",
+ "brand": "Heritage",
+ "category": "vintage",
+ "price": 683.02,
+ "list_price": 1093.64,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 17620,
+ "stock": 422,
+ "seller_id": "s089",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Heritage Retro Radio Mini G938: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G938",
+  "weight_kg": 3.47,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "heritage",
+  "mini"
+ ]
+}

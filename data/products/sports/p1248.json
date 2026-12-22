@@ -1,0 +1,29 @@
+{
+ "id": "p1248",
+ "sku": "SS-SPO-01248",
+ "name": "Lotus Dumbbell Set Ultra Z447",
+ "brand": "Lotus",
+ "category": "sports",
+ "price": 657.92,
+ "list_price": 1036.24,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 24227,
+ "stock": 596,
+ "seller_id": "s248",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Lotus Dumbbell Set Ultra Z447: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z447",
+  "weight_kg": 12.35,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "lotus",
+  "ultra"
+ ]
+}

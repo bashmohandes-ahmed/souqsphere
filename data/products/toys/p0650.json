@@ -1,0 +1,29 @@
+{
+ "id": "p0650",
+ "sku": "SS-TOY-00650",
+ "name": "Pioneer RC Car Studio Z749",
+ "brand": "Pioneer",
+ "category": "toys",
+ "price": 298.62,
+ "list_price": 342.49,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 13021,
+ "stock": 623,
+ "seller_id": "s150",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Pioneer RC Car Studio Z749: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z749",
+  "weight_kg": 3.68,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "pioneer",
+  "studio"
+ ]
+}

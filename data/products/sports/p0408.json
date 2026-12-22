@@ -1,0 +1,29 @@
+{
+ "id": "p0408",
+ "sku": "SS-SPO-00408",
+ "name": "OrbitX Yoga Mat Ultra R507",
+ "brand": "OrbitX",
+ "category": "sports",
+ "price": 2442.83,
+ "list_price": 2600.57,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 44176,
+ "stock": 440,
+ "seller_id": "s158",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "OrbitX Yoga Mat Ultra R507: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R507",
+  "weight_kg": 14.53,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "orbitx",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0530",
+ "sku": "SS-TOY-00530",
+ "name": "GlowLab Plush Bear Studio J629",
+ "brand": "GlowLab",
+ "category": "toys",
+ "price": 154.37,
+ "list_price": 292.9,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 6099,
+ "stock": 44,
+ "seller_id": "s030",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "GlowLab Plush Bear Studio J629: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J629",
+  "weight_kg": 16.59,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "glowlab",
+  "studio"
+ ]
+}

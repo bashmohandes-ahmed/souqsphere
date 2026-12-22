@@ -1,0 +1,29 @@
+{
+ "id": "p1288",
+ "sku": "SS-SPO-01288",
+ "name": "Jade Running Shorts Ultra N487",
+ "brand": "Jade",
+ "category": "sports",
+ "price": 19.57,
+ "list_price": 22.49,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31271,
+ "stock": 471,
+ "seller_id": "s038",
+ "prime": false,
+ "emoji": "⚽",
+ "description": "Jade Running Shorts Ultra N487: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N487",
+  "weight_kg": 12.48,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "sports",
+  "jade",
+  "ultra"
+ ]
+}

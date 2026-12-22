@@ -1,0 +1,29 @@
+{
+ "id": "p0170",
+ "sku": "SS-TOY-00170",
+ "name": "Jade Puzzle 1000pc Studio N269",
+ "brand": "Jade",
+ "category": "toys",
+ "price": 2246.88,
+ "list_price": 3247.79,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 35824,
+ "stock": 161,
+ "seller_id": "s170",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Jade Puzzle 1000pc Studio N269: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N269",
+  "weight_kg": 1.42,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "jade",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1050",
+ "sku": "SS-TOY-01050",
+ "name": "Aroma RC Car Studio J249",
+ "brand": "Aroma",
+ "category": "toys",
+ "price": 1819.49,
+ "list_price": 3112.51,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 32620,
+ "stock": 152,
+ "seller_id": "s050",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Aroma RC Car Studio J249: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J249",
+  "weight_kg": 11.79,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "toys",
+  "aroma",
+  "studio"
+ ]
+}

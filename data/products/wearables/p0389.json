@@ -1,0 +1,29 @@
+{
+ "id": "p0389",
+ "sku": "SS-WEA-00389",
+ "name": "Umbra GPS Watch Prime Y488",
+ "brand": "Umbra",
+ "category": "wearables",
+ "price": 2286.36,
+ "list_price": 3493.62,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 36525,
+ "stock": 542,
+ "seller_id": "s139",
+ "prime": true,
+ "emoji": "⌚",
+ "description": "Umbra GPS Watch Prime Y488: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y488",
+  "weight_kg": 2.5,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "wearables",
+  "umbra",
+  "prime"
+ ]
+}

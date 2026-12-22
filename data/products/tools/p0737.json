@@ -1,0 +1,29 @@
+{
+ "id": "p0737",
+ "sku": "SS-TOO-00737",
+ "name": "Walnut Angle Grinder Sport I836",
+ "brand": "Walnut",
+ "category": "tools",
+ "price": 618.95,
+ "list_price": 766.44,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 28584,
+ "stock": 283,
+ "seller_id": "s237",
+ "prime": true,
+ "emoji": "🔧",
+ "description": "Walnut Angle Grinder Sport I836: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I836",
+  "weight_kg": 15.14,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "tools",
+  "walnut",
+  "sport"
+ ]
+}

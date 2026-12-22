@@ -1,0 +1,29 @@
+{
+ "id": "p1250",
+ "sku": "SS-TOY-01250",
+ "name": "Birch RC Car Studio B449",
+ "brand": "Birch",
+ "category": "toys",
+ "price": 534.26,
+ "list_price": 735.13,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 39140,
+ "stock": 262,
+ "seller_id": "s250",
+ "prime": true,
+ "emoji": "🧸",
+ "description": "Birch RC Car Studio B449: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B449",
+  "weight_kg": 1.41,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "toys",
+  "birch",
+  "studio"
+ ]
+}

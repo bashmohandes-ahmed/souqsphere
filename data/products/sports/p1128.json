@@ -1,0 +1,29 @@
+{
+ "id": "p1128",
+ "sku": "SS-SPO-01128",
+ "name": "Horizon Tennis Racket Ultra J327",
+ "brand": "Horizon",
+ "category": "sports",
+ "price": 1414.68,
+ "list_price": 2575.92,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 45166,
+ "stock": 115,
+ "seller_id": "s128",
+ "prime": true,
+ "emoji": "⚽",
+ "description": "Horizon Tennis Racket Ultra J327: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J327",
+  "weight_kg": 13.2,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "sports",
+  "horizon",
+  "ultra"
+ ]
+}

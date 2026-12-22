@@ -1,0 +1,29 @@
+{
+ "id": "p0479",
+ "sku": "SS-VIN-00479",
+ "name": "Walnut Film Camera Mini K578",
+ "brand": "Walnut",
+ "category": "vintage",
+ "price": 1754.35,
+ "list_price": 2039.94,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 21111,
+ "stock": 848,
+ "seller_id": "s229",
+ "prime": true,
+ "emoji": "🕰️",
+ "description": "Walnut Film Camera Mini K578: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K578",
+  "weight_kg": 4.53,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "vintage",
+  "walnut",
+  "mini"
+ ]
+}
