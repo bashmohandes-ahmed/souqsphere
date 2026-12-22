@@ -227,3 +227,38 @@ Representative endpoints (full reference + OpenAPI per domain in [`docs/api/`](d
 | `GET` | `/api/orders` | Order history & tracking |
 
 ---
+
+## Tests
+
+```bash
+python3 -m pytest tests/ -q     # 108 backend domain tests
+node tests/click_test.js        # 28 storefront clicks/pages, incl. merchant
+                                # registration → publish → product shows store name
+```
+
+- **108/108 backend tests passing** — domain services, checkout, and ledger balance (`debit == credit`) verified by actually running them.
+- **Click test** — every icon/button navigates to its page; merchant sign-up, publishing, and store-name display covered end to end.
+- **Supabase merchant tests** — RLS isolation expectations covered in `tests/test_supabase_merchants.py`.
+
+## Deployment
+
+- **Storefront** — GitHub Pages from `main` / root: https://bashmohandes-ahmed.github.io/souqsphere/
+- **API + DB** — `docker compose up` anywhere Docker runs; Kubernetes manifests and Terraform modules per service live in [`infra/`](infra/).
+- **Docs & decisions** — 40 ADRs in [`docs/adr/`](docs/adr/), 40 runbooks in [`docs/runbooks/`](docs/runbooks/), 60 guides in [`docs/guides/`](docs/guides/).
+
+## Roadmap
+
+- [ ] Hosted API deployment with the Postgres schema (storefront already live)
+- [ ] Real payment-provider integration behind the ledger (checkout currently records balanced postings)
+- [ ] Merchant payouts and settlement reports
+- [ ] Image uploads for merchant products
+- [ ] Full-text search service extraction from the `search` domain
+
+## Author
+
+**Ahmed Farag** — Computer & Telecommunication Engineering student, Mansoura National University (2029). Go · Python · C++ · Cloud · AI.
+[Portfolio](https://bashmohandes-ahmedgithubio.vercel.app) · [GitHub](https://github.com/bashmohandes-ahmed) · [LinkedIn](https://www.linkedin.com/in/ahmed-f-208266329/) · ahmed.u.farag@gmail.com
+
+## License
+
+**All Rights Reserved © Ahmed Farag.** No use, copying, modification, distribution, or commercial use without written permission. For licensing enquiries: ahmed.u.farag@gmail.com
