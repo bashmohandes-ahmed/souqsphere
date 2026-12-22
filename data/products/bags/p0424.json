@@ -1,0 +1,29 @@
+{
+ "id": "p0424",
+ "sku": "SS-BAG-00424",
+ "name": "GoldenGate Travel Backpack Classic H523",
+ "brand": "GoldenGate",
+ "category": "bags",
+ "price": 1700.16,
+ "list_price": 2739.93,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 40544,
+ "stock": 302,
+ "seller_id": "s174",
+ "prime": false,
+ "emoji": "👜",
+ "description": "GoldenGate Travel Backpack Classic H523: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H523",
+  "weight_kg": 14.39,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "goldengate",
+  "classic"
+ ]
+}

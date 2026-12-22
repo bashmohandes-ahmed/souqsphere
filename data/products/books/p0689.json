@@ -1,0 +1,29 @@
+{
+ "id": "p0689",
+ "sku": "SS-BOO-00689",
+ "name": "NovaTech Cookbook Prime M788",
+ "brand": "NovaTech",
+ "category": "books",
+ "price": 337.62,
+ "list_price": 472.95,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 33576,
+ "stock": 306,
+ "seller_id": "s189",
+ "prime": true,
+ "emoji": "📚",
+ "description": "NovaTech Cookbook Prime M788: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M788",
+  "weight_kg": 15.19,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "novatech",
+  "prime"
+ ]
+}

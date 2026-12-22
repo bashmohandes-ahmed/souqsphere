@@ -1,0 +1,29 @@
+{
+ "id": "p0027",
+ "sku": "SS-CAM-00027",
+ "name": "Zenith Mirrorless Camera Core A126",
+ "brand": "Zenith",
+ "category": "cameras",
+ "price": 1901.94,
+ "list_price": 3235.12,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31151,
+ "stock": 562,
+ "seller_id": "s027",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Zenith Mirrorless Camera Core A126: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A126",
+  "weight_kg": 3.06,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "zenith",
+  "core"
+ ]
+}

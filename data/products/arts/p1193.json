@@ -1,0 +1,29 @@
+{
+ "id": "p1193",
+ "sku": "SS-ART-01193",
+ "name": "PixelPro Acrylic Paints Neo W392",
+ "brand": "PixelPro",
+ "category": "arts",
+ "price": 714.38,
+ "list_price": 787.4,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 8404,
+ "stock": 857,
+ "seller_id": "s193",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "PixelPro Acrylic Paints Neo W392: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W392",
+  "weight_kg": 6.66,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "pixelpro",
+  "neo"
+ ]
+}

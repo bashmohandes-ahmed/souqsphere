@@ -1,0 +1,29 @@
+{
+ "id": "p0600",
+ "sku": "SS-DEA-00600",
+ "name": "Jade Mega Pack Flex B699",
+ "brand": "Jade",
+ "category": "deals",
+ "price": 1216.04,
+ "list_price": 1906.29,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 18052,
+ "stock": 412,
+ "seller_id": "s100",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Jade Mega Pack Flex B699: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B699",
+  "weight_kg": 2.67,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "jade",
+  "flex"
+ ]
+}

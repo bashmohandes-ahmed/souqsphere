@@ -1,0 +1,29 @@
+{
+ "id": "p1224",
+ "sku": "SS-BAG-01224",
+ "name": "Ridge Travel Backpack Classic B423",
+ "brand": "Ridge",
+ "category": "bags",
+ "price": 144.47,
+ "list_price": 217.2,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 7406,
+ "stock": 324,
+ "seller_id": "s224",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Ridge Travel Backpack Classic B423: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B423",
+  "weight_kg": 9.87,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "ridge",
+  "classic"
+ ]
+}

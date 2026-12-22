@@ -1,0 +1,29 @@
+{
+ "id": "p1241",
+ "sku": "SS-ELE-01241",
+ "name": "Yonder Smart Speaker Pro S440",
+ "brand": "Yonder",
+ "category": "electronics",
+ "price": 564.86,
+ "list_price": 1048.32,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 42411,
+ "stock": 626,
+ "seller_id": "s241",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Yonder Smart Speaker Pro S440: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S440",
+  "weight_kg": 11.32,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "yonder",
+  "pro"
+ ]
+}

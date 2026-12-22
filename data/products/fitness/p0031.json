@@ -1,0 +1,29 @@
+{
+ "id": "p0031",
+ "sku": "SS-FIT-00031",
+ "name": "Mirage Treadmill Deluxe E130",
+ "brand": "Mirage",
+ "category": "fitness",
+ "price": 578.9,
+ "list_price": 716.21,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 41362,
+ "stock": 60,
+ "seller_id": "s031",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Mirage Treadmill Deluxe E130: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E130",
+  "weight_kg": 4.2,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "mirage",
+  "deluxe"
+ ]
+}

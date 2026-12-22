@@ -1,0 +1,29 @@
+{
+ "id": "p0228",
+ "sku": "SS-AUD-00228",
+ "name": "Drift Noise-Cancelling Headphones Ultra T327",
+ "brand": "Drift",
+ "category": "audio",
+ "price": 995.29,
+ "list_price": 1672.82,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 30133,
+ "stock": 79,
+ "seller_id": "s228",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Drift Noise-Cancelling Headphones Ultra T327: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T327",
+  "weight_kg": 15.53,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "drift",
+  "ultra"
+ ]
+}

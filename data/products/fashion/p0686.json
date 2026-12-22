@@ -1,0 +1,29 @@
+{
+ "id": "p0686",
+ "sku": "SS-FAS-00686",
+ "name": "Jade Cotton Hoodie Grand J785",
+ "brand": "Jade",
+ "category": "fashion",
+ "price": 446.93,
+ "list_price": 689.06,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 8416,
+ "stock": 106,
+ "seller_id": "s186",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Jade Cotton Hoodie Grand J785: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J785",
+  "weight_kg": 7.03,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "jade",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1233",
+ "sku": "SS-ART-01233",
+ "name": "Quantum Watercolor Set Neo K432",
+ "brand": "Quantum",
+ "category": "arts",
+ "price": 1058.38,
+ "list_price": 1937.64,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 10511,
+ "stock": 715,
+ "seller_id": "s233",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Quantum Watercolor Set Neo K432: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K432",
+  "weight_kg": 4.77,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "arts",
+  "quantum",
+  "neo"
+ ]
+}

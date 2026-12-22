@@ -1,0 +1,29 @@
+{
+ "id": "p1414",
+ "sku": "SS-BAB-01414",
+ "name": "AeroSound Baby Stroller Edge J613",
+ "brand": "AeroSound",
+ "category": "baby",
+ "price": 1696.68,
+ "list_price": 1864.18,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 36667,
+ "stock": 879,
+ "seller_id": "s164",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "AeroSound Baby Stroller Edge J613: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J613",
+  "weight_kg": 1.08,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "aerosound",
+  "edge"
+ ]
+}

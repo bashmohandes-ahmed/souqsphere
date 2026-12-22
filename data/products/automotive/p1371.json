@@ -1,0 +1,29 @@
+{
+ "id": "p1371",
+ "sku": "SS-AUT-01371",
+ "name": "Onyx Tire Inflator Deluxe S570",
+ "brand": "Onyx",
+ "category": "automotive",
+ "price": 424.45,
+ "list_price": 534.12,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 36385,
+ "stock": 462,
+ "seller_id": "s121",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Onyx Tire Inflator Deluxe S570: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S570",
+  "weight_kg": 0.85,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "onyx",
+  "deluxe"
+ ]
+}

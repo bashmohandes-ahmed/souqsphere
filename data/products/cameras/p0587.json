@@ -1,0 +1,29 @@
+{
+ "id": "p0587",
+ "sku": "SS-CAM-00587",
+ "name": "Everest Camera Lens 50mm Core O686",
+ "brand": "Everest",
+ "category": "cameras",
+ "price": 661.91,
+ "list_price": 1165.97,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 9907,
+ "stock": 770,
+ "seller_id": "s087",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Everest Camera Lens 50mm Core O686: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O686",
+  "weight_kg": 12.57,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "everest",
+  "core"
+ ]
+}

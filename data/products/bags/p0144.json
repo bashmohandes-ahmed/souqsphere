@@ -1,0 +1,29 @@
+{
+ "id": "p0144",
+ "sku": "SS-BAG-00144",
+ "name": "Zephyr Duffel Bag Classic N243",
+ "brand": "Zephyr",
+ "category": "bags",
+ "price": 1376.94,
+ "list_price": 1978.11,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 21189,
+ "stock": 118,
+ "seller_id": "s144",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Zephyr Duffel Bag Classic N243: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N243",
+  "weight_kg": 17.47,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "zephyr",
+  "classic"
+ ]
+}

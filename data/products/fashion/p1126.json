@@ -1,0 +1,29 @@
+{
+ "id": "p1126",
+ "sku": "SS-FAS-01126",
+ "name": "Tundra Leather Belt Grand H325",
+ "brand": "Tundra",
+ "category": "fashion",
+ "price": 1846.8,
+ "list_price": 3470.62,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 46235,
+ "stock": 302,
+ "seller_id": "s126",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Tundra Leather Belt Grand H325: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H325",
+  "weight_kg": 8.58,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "tundra",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1067",
+ "sku": "SS-CAM-01067",
+ "name": "Kite Action Camera Core A266",
+ "brand": "Kite",
+ "category": "cameras",
+ "price": 2088.37,
+ "list_price": 2306.32,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 7485,
+ "stock": 509,
+ "seller_id": "s067",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Kite Action Camera Core A266: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A266",
+  "weight_kg": 10.75,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "kite",
+  "core"
+ ]
+}

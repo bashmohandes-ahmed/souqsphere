@@ -1,0 +1,29 @@
+{
+ "id": "p0108",
+ "sku": "SS-AUD-00108",
+ "name": "Flora Turntable Ultra D207",
+ "brand": "Flora",
+ "category": "audio",
+ "price": 176.97,
+ "list_price": 283.22,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 27531,
+ "stock": 842,
+ "seller_id": "s108",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Flora Turntable Ultra D207: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D207",
+  "weight_kg": 8.87,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "flora",
+  "ultra"
+ ]
+}

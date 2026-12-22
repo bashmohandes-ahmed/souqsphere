@@ -1,0 +1,29 @@
+{
+ "id": "p1264",
+ "sku": "SS-BAG-01264",
+ "name": "Nomad Leather Handbag Classic P463",
+ "brand": "Nomad",
+ "category": "bags",
+ "price": 2226.89,
+ "list_price": 3446.84,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 273,
+ "stock": 538,
+ "seller_id": "s014",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Nomad Leather Handbag Classic P463: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P463",
+  "weight_kg": 13.83,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "nomad",
+  "classic"
+ ]
+}

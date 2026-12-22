@@ -1,0 +1,29 @@
+{
+ "id": "p0040",
+ "sku": "SS-DEA-00040",
+ "name": "Lumina Deal Bundle Flex N139",
+ "brand": "Lumina",
+ "category": "deals",
+ "price": 1205.5,
+ "list_price": 2151.76,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 10792,
+ "stock": 388,
+ "seller_id": "s040",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Lumina Deal Bundle Flex N139: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N139",
+  "weight_kg": 0.14,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "lumina",
+  "flex"
+ ]
+}

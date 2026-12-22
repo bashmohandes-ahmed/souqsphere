@@ -1,0 +1,29 @@
+{
+ "id": "p0787",
+ "sku": "SS-CAM-00787",
+ "name": "Cedar Camera Lens 50mm Core G886",
+ "brand": "Cedar",
+ "category": "cameras",
+ "price": 885.69,
+ "list_price": 1227.45,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 33933,
+ "stock": 15,
+ "seller_id": "s037",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Cedar Camera Lens 50mm Core G886: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G886",
+  "weight_kg": 13.29,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "cedar",
+  "core"
+ ]
+}

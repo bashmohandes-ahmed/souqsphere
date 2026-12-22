@@ -1,0 +1,29 @@
+{
+ "id": "p0006",
+ "sku": "SS-FAS-00006",
+ "name": "IronWorks Denim Jacket Grand F105",
+ "brand": "IronWorks",
+ "category": "fashion",
+ "price": 246.2,
+ "list_price": 435.87,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2850,
+ "stock": 747,
+ "seller_id": "s006",
+ "prime": true,
+ "emoji": "👗",
+ "description": "IronWorks Denim Jacket Grand F105: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F105",
+  "weight_kg": 8.32,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "ironworks",
+  "grand"
+ ]
+}

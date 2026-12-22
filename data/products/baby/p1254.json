@@ -1,0 +1,29 @@
+{
+ "id": "p1254",
+ "sku": "SS-BAB-01254",
+ "name": "Dune Diaper Bag Edge F453",
+ "brand": "Dune",
+ "category": "baby",
+ "price": 1400.54,
+ "list_price": 2161.61,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 33016,
+ "stock": 504,
+ "seller_id": "s004",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Dune Diaper Bag Edge F453: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F453",
+  "weight_kg": 16.75,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "dune",
+  "edge"
+ ]
+}

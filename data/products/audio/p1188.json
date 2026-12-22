@@ -1,0 +1,29 @@
+{
+ "id": "p1188",
+ "sku": "SS-AUD-01188",
+ "name": "Xenon Amplifier Ultra R387",
+ "brand": "Xenon",
+ "category": "audio",
+ "price": 789.5,
+ "list_price": 1081.53,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 2156,
+ "stock": 181,
+ "seller_id": "s188",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Xenon Amplifier Ultra R387: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R387",
+  "weight_kg": 10.06,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "xenon",
+  "ultra"
+ ]
+}

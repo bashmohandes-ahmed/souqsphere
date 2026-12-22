@@ -1,0 +1,29 @@
+{
+ "id": "p1227",
+ "sku": "SS-CAM-01227",
+ "name": "Marble Mirrorless Camera Core E426",
+ "brand": "Marble",
+ "category": "cameras",
+ "price": 1656.58,
+ "list_price": 3064.21,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 44016,
+ "stock": 245,
+ "seller_id": "s227",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Marble Mirrorless Camera Core E426: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E426",
+  "weight_kg": 4.63,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "marble",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1000",
+ "sku": "SS-DEA-01000",
+ "name": "Willow Mega Pack Flex L199",
+ "brand": "Willow",
+ "category": "deals",
+ "price": 2035.28,
+ "list_price": 3471.46,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 32397,
+ "stock": 660,
+ "seller_id": "s250",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Willow Mega Pack Flex L199: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L199",
+  "weight_kg": 11.92,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "willow",
+  "flex"
+ ]
+}

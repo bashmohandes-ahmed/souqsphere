@@ -1,0 +1,29 @@
+{
+ "id": "p1049",
+ "sku": "SS-BOO-01049",
+ "name": "Summit History Atlas Prime I248",
+ "brand": "Summit",
+ "category": "books",
+ "price": 269.98,
+ "list_price": 384.81,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 2287,
+ "stock": 74,
+ "seller_id": "s049",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Summit History Atlas Prime I248: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I248",
+  "weight_kg": 1.36,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "summit",
+  "prime"
+ ]
+}

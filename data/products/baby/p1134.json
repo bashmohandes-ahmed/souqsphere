@@ -1,0 +1,29 @@
+{
+ "id": "p1134",
+ "sku": "SS-BAB-01134",
+ "name": "MotionLab Baby Monitor Edge P333",
+ "brand": "MotionLab",
+ "category": "baby",
+ "price": 373.97,
+ "list_price": 664.07,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 24436,
+ "stock": 12,
+ "seller_id": "s134",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "MotionLab Baby Monitor Edge P333: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P333",
+  "weight_kg": 5.2,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "motionlab",
+  "edge"
+ ]
+}

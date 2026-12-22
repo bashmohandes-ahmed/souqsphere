@@ -1,0 +1,29 @@
+{
+ "id": "p0961",
+ "sku": "SS-ELE-00961",
+ "name": "CraftHouse Charging Dock Pro Y160",
+ "brand": "CraftHouse",
+ "category": "electronics",
+ "price": 1039.09,
+ "list_price": 1131.22,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 41782,
+ "stock": 217,
+ "seller_id": "s211",
+ "prime": false,
+ "emoji": "📱",
+ "description": "CraftHouse Charging Dock Pro Y160: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y160",
+  "weight_kg": 0.3,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "crafthouse",
+  "pro"
+ ]
+}

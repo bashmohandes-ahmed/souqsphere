@@ -1,0 +1,29 @@
+{
+ "id": "p1348",
+ "sku": "SS-AUD-01348",
+ "name": "Zephyr Microphone Ultra V547",
+ "brand": "Zephyr",
+ "category": "audio",
+ "price": 74.77,
+ "list_price": 87.59,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27643,
+ "stock": 49,
+ "seller_id": "s098",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Zephyr Microphone Ultra V547: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V547",
+  "weight_kg": 16.87,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "zephyr",
+  "ultra"
+ ]
+}

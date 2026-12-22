@@ -1,0 +1,29 @@
+{
+ "id": "p0760",
+ "sku": "SS-DEA-00760",
+ "name": "Lagoon Value Combo Flex F859",
+ "brand": "Lagoon",
+ "category": "deals",
+ "price": 2305.58,
+ "list_price": 3433.34,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 36939,
+ "stock": 652,
+ "seller_id": "s010",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Lagoon Value Combo Flex F859: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F859",
+  "weight_kg": 0.43,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "lagoon",
+  "flex"
+ ]
+}

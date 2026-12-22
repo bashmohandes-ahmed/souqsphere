@@ -1,0 +1,29 @@
+{
+ "id": "p0348",
+ "sku": "SS-AUD-00348",
+ "name": "Velvet Microphone Ultra J447",
+ "brand": "Velvet",
+ "category": "audio",
+ "price": 2201.33,
+ "list_price": 3201.49,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 18827,
+ "stock": 328,
+ "seller_id": "s098",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Velvet Microphone Ultra J447: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J447",
+  "weight_kg": 5.21,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "velvet",
+  "ultra"
+ ]
+}

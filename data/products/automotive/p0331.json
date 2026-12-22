@@ -1,0 +1,29 @@
+{
+ "id": "p0331",
+ "sku": "SS-AUT-00331",
+ "name": "Sable Jump Starter Deluxe S430",
+ "brand": "Sable",
+ "category": "automotive",
+ "price": 1957.56,
+ "list_price": 3346.91,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 47280,
+ "stock": 52,
+ "seller_id": "s081",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Sable Jump Starter Deluxe S430: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S430",
+  "weight_kg": 10.55,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "sable",
+  "deluxe"
+ ]
+}

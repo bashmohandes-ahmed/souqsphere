@@ -1,0 +1,29 @@
+{
+ "id": "p0651",
+ "sku": "SS-AUT-00651",
+ "name": "Walnut Car Vacuum Deluxe A750",
+ "brand": "Walnut",
+ "category": "automotive",
+ "price": 660.9,
+ "list_price": 987.83,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 46103,
+ "stock": 419,
+ "seller_id": "s151",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Walnut Car Vacuum Deluxe A750: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A750",
+  "weight_kg": 5.39,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "walnut",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0846",
+ "sku": "SS-FAS-00846",
+ "name": "Lagoon Summer Dress Grand N945",
+ "brand": "Lagoon",
+ "category": "fashion",
+ "price": 1359.72,
+ "list_price": 1637.6,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 16392,
+ "stock": 836,
+ "seller_id": "s096",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Lagoon Summer Dress Grand N945: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N945",
+  "weight_kg": 6.93,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "lagoon",
+  "grand"
+ ]
+}

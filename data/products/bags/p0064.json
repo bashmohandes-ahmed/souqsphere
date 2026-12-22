@@ -1,0 +1,29 @@
+{
+ "id": "p0064",
+ "sku": "SS-BAG-00064",
+ "name": "OrbitX Leather Handbag Classic L163",
+ "brand": "OrbitX",
+ "category": "bags",
+ "price": 623.92,
+ "list_price": 739.54,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 25073,
+ "stock": 893,
+ "seller_id": "s064",
+ "prime": false,
+ "emoji": "👜",
+ "description": "OrbitX Leather Handbag Classic L163: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L163",
+  "weight_kg": 0.79,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "orbitx",
+  "classic"
+ ]
+}

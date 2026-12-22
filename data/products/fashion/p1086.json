@@ -1,0 +1,29 @@
+{
+ "id": "p1086",
+ "sku": "SS-FAS-01086",
+ "name": "Willow Cotton Hoodie Grand T285",
+ "brand": "Willow",
+ "category": "fashion",
+ "price": 1844.94,
+ "list_price": 3301.34,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 14464,
+ "stock": 75,
+ "seller_id": "s086",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Willow Cotton Hoodie Grand T285: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T285",
+  "weight_kg": 8.53,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "willow",
+  "grand"
+ ]
+}

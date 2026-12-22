@@ -1,0 +1,29 @@
+{
+ "id": "p0566",
+ "sku": "SS-FAS-00566",
+ "name": "Dune Sunglasses Grand T665",
+ "brand": "Dune",
+ "category": "fashion",
+ "price": 1768.71,
+ "list_price": 2702.02,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 40223,
+ "stock": 805,
+ "seller_id": "s066",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Dune Sunglasses Grand T665: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T665",
+  "weight_kg": 6.49,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "dune",
+  "grand"
+ ]
+}

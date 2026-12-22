@@ -1,0 +1,29 @@
+{
+ "id": "p1486",
+ "sku": "SS-FAS-01486",
+ "name": "Topaz Cotton Hoodie Grand D685",
+ "brand": "Topaz",
+ "category": "fashion",
+ "price": 809.76,
+ "list_price": 1281.66,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35504,
+ "stock": 404,
+ "seller_id": "s236",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Topaz Cotton Hoodie Grand D685: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D685",
+  "weight_kg": 16.91,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "topaz",
+  "grand"
+ ]
+}

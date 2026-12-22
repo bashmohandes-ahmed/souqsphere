@@ -1,0 +1,29 @@
+{
+ "id": "p0487",
+ "sku": "SS-BEA-00487",
+ "name": "Sierra Lipstick Set Core S586",
+ "brand": "Sierra",
+ "category": "beauty",
+ "price": 1960.02,
+ "list_price": 2823.69,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 10356,
+ "stock": 451,
+ "seller_id": "s237",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Sierra Lipstick Set Core S586: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S586",
+  "weight_kg": 8.27,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "sierra",
+  "core"
+ ]
+}

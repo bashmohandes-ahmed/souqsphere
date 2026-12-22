@@ -1,0 +1,29 @@
+{
+ "id": "p0409",
+ "sku": "SS-BOO-00409",
+ "name": "Heritage Programming Guide Prime S508",
+ "brand": "Heritage",
+ "category": "books",
+ "price": 2273.97,
+ "list_price": 2594.52,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 9761,
+ "stock": 246,
+ "seller_id": "s159",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Heritage Programming Guide Prime S508: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S508",
+  "weight_kg": 3.54,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "heritage",
+  "prime"
+ ]
+}

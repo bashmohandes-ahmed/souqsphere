@@ -1,0 +1,29 @@
+{
+ "id": "p0840",
+ "sku": "SS-DEA-00840",
+ "name": "Harbor Deal Bundle Flex H939",
+ "brand": "Harbor",
+ "category": "deals",
+ "price": 175.74,
+ "list_price": 204.94,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 29844,
+ "stock": 632,
+ "seller_id": "s090",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Harbor Deal Bundle Flex H939: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H939",
+  "weight_kg": 8.2,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "harbor",
+  "flex"
+ ]
+}

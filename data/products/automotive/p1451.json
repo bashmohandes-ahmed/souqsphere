@@ -1,0 +1,29 @@
+{
+ "id": "p1451",
+ "sku": "SS-AUT-01451",
+ "name": "PixelPro Car Vacuum Deluxe U650",
+ "brand": "PixelPro",
+ "category": "automotive",
+ "price": 80.07,
+ "list_price": 93.53,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 20028,
+ "stock": 755,
+ "seller_id": "s201",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "PixelPro Car Vacuum Deluxe U650: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U650",
+  "weight_kg": 0.27,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "pixelpro",
+  "deluxe"
+ ]
+}

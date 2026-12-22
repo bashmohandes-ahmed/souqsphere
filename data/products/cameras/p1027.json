@@ -1,0 +1,29 @@
+{
+ "id": "p1027",
+ "sku": "SS-CAM-01027",
+ "name": "Onyx Mirrorless Camera Core M226",
+ "brand": "Onyx",
+ "category": "cameras",
+ "price": 442.44,
+ "list_price": 758.85,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 11852,
+ "stock": 818,
+ "seller_id": "s027",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Onyx Mirrorless Camera Core M226: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M226",
+  "weight_kg": 9.54,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "onyx",
+  "core"
+ ]
+}

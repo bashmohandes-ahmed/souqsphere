@@ -1,0 +1,29 @@
+{
+ "id": "p0988",
+ "sku": "SS-AUD-00988",
+ "name": "Frost Amplifier Ultra Z187",
+ "brand": "Frost",
+ "category": "audio",
+ "price": 2433.36,
+ "list_price": 4118.17,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 8640,
+ "stock": 95,
+ "seller_id": "s238",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Frost Amplifier Ultra Z187: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z187",
+  "weight_kg": 14.65,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "frost",
+  "ultra"
+ ]
+}

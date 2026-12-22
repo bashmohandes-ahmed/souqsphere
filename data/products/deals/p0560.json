@@ -1,0 +1,29 @@
+{
+ "id": "p0560",
+ "sku": "SS-DEA-00560",
+ "name": "Lotus Value Combo Flex N659",
+ "brand": "Lotus",
+ "category": "deals",
+ "price": 1228.14,
+ "list_price": 1383.77,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 14342,
+ "stock": 20,
+ "seller_id": "s060",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Lotus Value Combo Flex N659: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N659",
+  "weight_kg": 9.52,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "lotus",
+  "flex"
+ ]
+}

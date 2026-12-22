@@ -1,0 +1,29 @@
+{
+ "id": "p0947",
+ "sku": "SS-CAM-00947",
+ "name": "NovaTech Tripod Core K146",
+ "brand": "NovaTech",
+ "category": "cameras",
+ "price": 203.03,
+ "list_price": 316.74,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 35873,
+ "stock": 284,
+ "seller_id": "s197",
+ "prime": true,
+ "emoji": "📷",
+ "description": "NovaTech Tripod Core K146: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K146",
+  "weight_kg": 11.19,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "novatech",
+  "core"
+ ]
+}

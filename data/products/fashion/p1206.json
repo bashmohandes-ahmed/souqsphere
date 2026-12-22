@@ -1,0 +1,29 @@
+{
+ "id": "p1206",
+ "sku": "SS-FAS-01206",
+ "name": "VoltEdge Denim Jacket Grand J405",
+ "brand": "VoltEdge",
+ "category": "fashion",
+ "price": 1263.57,
+ "list_price": 1648.86,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 20538,
+ "stock": 204,
+ "seller_id": "s206",
+ "prime": true,
+ "emoji": "👗",
+ "description": "VoltEdge Denim Jacket Grand J405: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J405",
+  "weight_kg": 7.52,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "voltedge",
+  "grand"
+ ]
+}

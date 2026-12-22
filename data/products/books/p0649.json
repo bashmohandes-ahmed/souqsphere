@@ -1,0 +1,29 @@
+{
+ "id": "p0649",
+ "sku": "SS-BOO-00649",
+ "name": "Indigo History Atlas Prime Y748",
+ "brand": "Indigo",
+ "category": "books",
+ "price": 1558.25,
+ "list_price": 2564.28,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 6878,
+ "stock": 523,
+ "seller_id": "s149",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Indigo History Atlas Prime Y748: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y748",
+  "weight_kg": 12.97,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "indigo",
+  "prime"
+ ]
+}

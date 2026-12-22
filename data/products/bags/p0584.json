@@ -1,0 +1,29 @@
+{
+ "id": "p0584",
+ "sku": "SS-BAG-00584",
+ "name": "Pulse Crossbody Bag Classic L683",
+ "brand": "Pulse",
+ "category": "bags",
+ "price": 431.05,
+ "list_price": 559.52,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 7572,
+ "stock": 315,
+ "seller_id": "s084",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Pulse Crossbody Bag Classic L683: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L683",
+  "weight_kg": 14.15,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "pulse",
+  "classic"
+ ]
+}

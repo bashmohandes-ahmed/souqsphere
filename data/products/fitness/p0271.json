@@ -1,0 +1,29 @@
+{
+ "id": "p0271",
+ "sku": "SS-FIT-00271",
+ "name": "Cedar Resistance Bands Deluxe K370",
+ "brand": "Cedar",
+ "category": "fitness",
+ "price": 1290.34,
+ "list_price": 1620.21,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 28133,
+ "stock": 1,
+ "seller_id": "s021",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Cedar Resistance Bands Deluxe K370: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K370",
+  "weight_kg": 11.11,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "cedar",
+  "deluxe"
+ ]
+}

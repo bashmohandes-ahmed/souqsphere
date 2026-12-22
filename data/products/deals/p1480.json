@@ -1,0 +1,29 @@
+{
+ "id": "p1480",
+ "sku": "SS-DEA-01480",
+ "name": "Aroma Flash Sale Pack Flex X679",
+ "brand": "Aroma",
+ "category": "deals",
+ "price": 1332.55,
+ "list_price": 1899.88,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 41604,
+ "stock": 830,
+ "seller_id": "s230",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Aroma Flash Sale Pack Flex X679: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X679",
+  "weight_kg": 9.46,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "aroma",
+  "flex"
+ ]
+}

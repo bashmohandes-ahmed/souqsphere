@@ -1,0 +1,29 @@
+{
+ "id": "p0080",
+ "sku": "SS-DEA-00080",
+ "name": "GoldenGate Flash Sale Pack Flex B179",
+ "brand": "GoldenGate",
+ "category": "deals",
+ "price": 2016.57,
+ "list_price": 2369.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 31141,
+ "stock": 625,
+ "seller_id": "s080",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "GoldenGate Flash Sale Pack Flex B179: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B179",
+  "weight_kg": 15.31,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "goldengate",
+  "flex"
+ ]
+}

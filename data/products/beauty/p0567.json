@@ -1,0 +1,29 @@
+{
+ "id": "p0567",
+ "sku": "SS-BEA-00567",
+ "name": "TerraHome Perfume Core U666",
+ "brand": "TerraHome",
+ "category": "beauty",
+ "price": 1664.83,
+ "list_price": 2900.61,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 45124,
+ "stock": 301,
+ "seller_id": "s067",
+ "prime": true,
+ "emoji": "💄",
+ "description": "TerraHome Perfume Core U666: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U666",
+  "weight_kg": 2.38,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "terrahome",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0464",
+ "sku": "SS-BAG-00464",
+ "name": "Delta Leather Handbag Classic V563",
+ "brand": "Delta",
+ "category": "bags",
+ "price": 2297.39,
+ "list_price": 4229.7,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 10938,
+ "stock": 501,
+ "seller_id": "s214",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Delta Leather Handbag Classic V563: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V563",
+  "weight_kg": 5.27,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "delta",
+  "classic"
+ ]
+}

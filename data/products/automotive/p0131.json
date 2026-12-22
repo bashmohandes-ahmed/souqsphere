@@ -1,0 +1,29 @@
+{
+ "id": "p0131",
+ "sku": "SS-AUT-00131",
+ "name": "Umbra Jump Starter Deluxe A230",
+ "brand": "Umbra",
+ "category": "automotive",
+ "price": 1652.1,
+ "list_price": 1955.26,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 4922,
+ "stock": 160,
+ "seller_id": "s131",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Umbra Jump Starter Deluxe A230: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A230",
+  "weight_kg": 0.15,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "umbra",
+  "deluxe"
+ ]
+}

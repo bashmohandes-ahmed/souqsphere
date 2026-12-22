@@ -1,0 +1,29 @@
+{
+ "id": "p1108",
+ "sku": "SS-AUD-01108",
+ "name": "NordicStyle Turntable Ultra P307",
+ "brand": "NordicStyle",
+ "category": "audio",
+ "price": 1902.65,
+ "list_price": 2516.05,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 33004,
+ "stock": 696,
+ "seller_id": "s108",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "NordicStyle Turntable Ultra P307: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P307",
+  "weight_kg": 7.67,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "nordicstyle",
+  "ultra"
+ ]
+}

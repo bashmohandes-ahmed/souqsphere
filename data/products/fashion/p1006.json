@@ -1,0 +1,29 @@
+{
+ "id": "p1006",
+ "sku": "SS-FAS-01006",
+ "name": "Nomad Denim Jacket Grand R205",
+ "brand": "Nomad",
+ "category": "fashion",
+ "price": 1373.92,
+ "list_price": 1504.66,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 23546,
+ "stock": 112,
+ "seller_id": "s006",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Nomad Denim Jacket Grand R205: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R205",
+  "weight_kg": 15.52,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "nomad",
+  "grand"
+ ]
+}

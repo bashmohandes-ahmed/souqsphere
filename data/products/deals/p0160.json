@@ -1,0 +1,29 @@
+{
+ "id": "p0160",
+ "sku": "SS-DEA-00160",
+ "name": "Zinc Value Combo Flex D259",
+ "brand": "Zinc",
+ "category": "deals",
+ "price": 253.67,
+ "list_price": 462.66,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 9450,
+ "stock": 419,
+ "seller_id": "s160",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Zinc Value Combo Flex D259: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D259",
+  "weight_kg": 15.69,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "zinc",
+  "flex"
+ ]
+}

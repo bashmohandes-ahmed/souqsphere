@@ -1,0 +1,29 @@
+{
+ "id": "p0544",
+ "sku": "SS-BAG-00544",
+ "name": "Skyline Duffel Bag Classic X643",
+ "brand": "Skyline",
+ "category": "bags",
+ "price": 2293.07,
+ "list_price": 2553.88,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 12962,
+ "stock": 661,
+ "seller_id": "s044",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Skyline Duffel Bag Classic X643: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X643",
+  "weight_kg": 8.04,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "skyline",
+  "classic"
+ ]
+}

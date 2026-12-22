@@ -1,0 +1,29 @@
+{
+ "id": "p0680",
+ "sku": "SS-DEA-00680",
+ "name": "Oasis Flash Sale Pack Flex D779",
+ "brand": "Oasis",
+ "category": "deals",
+ "price": 119.16,
+ "list_price": 141.74,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 46982,
+ "stock": 760,
+ "seller_id": "s180",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Oasis Flash Sale Pack Flex D779: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D779",
+  "weight_kg": 13.02,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "oasis",
+  "flex"
+ ]
+}

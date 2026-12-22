@@ -1,0 +1,29 @@
+{
+ "id": "p0864",
+ "sku": "SS-BAG-00864",
+ "name": "Velvet Leather Handbag Classic F963",
+ "brand": "Velvet",
+ "category": "bags",
+ "price": 2047.71,
+ "list_price": 2480.57,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 36143,
+ "stock": 157,
+ "seller_id": "s114",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Velvet Leather Handbag Classic F963: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F963",
+  "weight_kg": 11.07,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "velvet",
+  "classic"
+ ]
+}

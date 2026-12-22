@@ -1,0 +1,29 @@
+{
+ "id": "p0480",
+ "sku": "SS-DEA-00480",
+ "name": "Dune Flash Sale Pack Flex L579",
+ "brand": "Dune",
+ "category": "deals",
+ "price": 2108.83,
+ "list_price": 2918.19,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 41448,
+ "stock": 275,
+ "seller_id": "s230",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Dune Flash Sale Pack Flex L579: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L579",
+  "weight_kg": 11.34,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "dune",
+  "flex"
+ ]
+}

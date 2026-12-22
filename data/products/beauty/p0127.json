@@ -1,0 +1,29 @@
+{
+ "id": "p0127",
+ "sku": "SS-BEA-00127",
+ "name": "Atlas Face Mask Core W226",
+ "brand": "Atlas",
+ "category": "beauty",
+ "price": 377.09,
+ "list_price": 576.35,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 16268,
+ "stock": 121,
+ "seller_id": "s127",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Atlas Face Mask Core W226: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W226",
+  "weight_kg": 10.09,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "atlas",
+  "core"
+ ]
+}

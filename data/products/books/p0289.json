@@ -1,0 +1,29 @@
+{
+ "id": "p0289",
+ "sku": "SS-BOO-00289",
+ "name": "Mirage Cookbook Prime C388",
+ "brand": "Mirage",
+ "category": "books",
+ "price": 1520.28,
+ "list_price": 2605.94,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 4409,
+ "stock": 241,
+ "seller_id": "s039",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Mirage Cookbook Prime C388: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C388",
+  "weight_kg": 14.04,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "mirage",
+  "prime"
+ ]
+}

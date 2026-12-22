@@ -1,0 +1,29 @@
+{
+ "id": "p1446",
+ "sku": "SS-FAS-01446",
+ "name": "Xenon Summer Dress Grand P645",
+ "brand": "Xenon",
+ "category": "fashion",
+ "price": 751.88,
+ "list_price": 1315.01,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 26467,
+ "stock": 415,
+ "seller_id": "s196",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Xenon Summer Dress Grand P645: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P645",
+  "weight_kg": 14.81,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "xenon",
+  "grand"
+ ]
+}

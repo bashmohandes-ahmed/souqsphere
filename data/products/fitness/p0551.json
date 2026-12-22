@@ -1,0 +1,29 @@
+{
+ "id": "p0551",
+ "sku": "SS-FIT-00551",
+ "name": "Kite Foam Roller Deluxe E650",
+ "brand": "Kite",
+ "category": "fitness",
+ "price": 53.7,
+ "list_price": 73.84,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 31439,
+ "stock": 557,
+ "seller_id": "s051",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Kite Foam Roller Deluxe E650: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E650",
+  "weight_kg": 14.09,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "kite",
+  "deluxe"
+ ]
+}

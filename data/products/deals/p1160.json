@@ -1,0 +1,29 @@
+{
+ "id": "p1160",
+ "sku": "SS-DEA-01160",
+ "name": "Frost Value Combo Flex P359",
+ "brand": "Frost",
+ "category": "deals",
+ "price": 771.72,
+ "list_price": 947.95,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 27843,
+ "stock": 707,
+ "seller_id": "s160",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Frost Value Combo Flex P359: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P359",
+  "weight_kg": 13.76,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "frost",
+  "flex"
+ ]
+}

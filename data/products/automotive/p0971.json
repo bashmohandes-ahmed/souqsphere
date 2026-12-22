@@ -1,0 +1,29 @@
+{
+ "id": "p0971",
+ "sku": "SS-AUT-00971",
+ "name": "Alpine Tire Inflator Deluxe I170",
+ "brand": "Alpine",
+ "category": "automotive",
+ "price": 1489.4,
+ "list_price": 2658.44,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 46223,
+ "stock": 878,
+ "seller_id": "s221",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Alpine Tire Inflator Deluxe I170: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I170",
+  "weight_kg": 5.73,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "alpine",
+  "deluxe"
+ ]
+}

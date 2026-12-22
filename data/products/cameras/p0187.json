@@ -1,0 +1,29 @@
+{
+ "id": "p0187",
+ "sku": "SS-CAM-00187",
+ "name": "CraftHouse Camera Lens 50mm Core E286",
+ "brand": "CraftHouse",
+ "category": "cameras",
+ "price": 162.65,
+ "list_price": 284.68,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 19807,
+ "stock": 664,
+ "seller_id": "s187",
+ "prime": false,
+ "emoji": "📷",
+ "description": "CraftHouse Camera Lens 50mm Core E286: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E286",
+  "weight_kg": 7.41,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "crafthouse",
+  "core"
+ ]
+}

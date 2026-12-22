@@ -1,0 +1,29 @@
+{
+ "id": "p0969",
+ "sku": "SS-BOO-00969",
+ "name": "Marble Language Course Prime G168",
+ "brand": "Marble",
+ "category": "books",
+ "price": 2219.74,
+ "list_price": 2997.88,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 18383,
+ "stock": 860,
+ "seller_id": "s219",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Marble Language Course Prime G168: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G168",
+  "weight_kg": 0.66,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "books",
+  "marble",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0664",
+ "sku": "SS-BAG-00664",
+ "name": "Breeze Leather Handbag Classic N763",
+ "brand": "Breeze",
+ "category": "bags",
+ "price": 2199.59,
+ "list_price": 3669.33,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 31662,
+ "stock": 499,
+ "seller_id": "s164",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Breeze Leather Handbag Classic N763: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N763",
+  "weight_kg": 2.12,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "breeze",
+  "classic"
+ ]
+}

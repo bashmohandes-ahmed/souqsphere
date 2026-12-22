@@ -1,0 +1,29 @@
+{
+ "id": "p0344",
+ "sku": "SS-BAG-00344",
+ "name": "Xylem Duffel Bag Classic F443",
+ "brand": "Xylem",
+ "category": "bags",
+ "price": 538.68,
+ "list_price": 944.71,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 36835,
+ "stock": 712,
+ "seller_id": "s094",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Xylem Duffel Bag Classic F443: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F443",
+  "weight_kg": 4.96,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "xylem",
+  "classic"
+ ]
+}

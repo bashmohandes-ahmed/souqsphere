@@ -1,0 +1,29 @@
+{
+ "id": "p0766",
+ "sku": "SS-FAS-00766",
+ "name": "Oasis Sunglasses Grand L865",
+ "brand": "Oasis",
+ "category": "fashion",
+ "price": 378.0,
+ "list_price": 427.84,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 40291,
+ "stock": 614,
+ "seller_id": "s016",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Oasis Sunglasses Grand L865: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L865",
+  "weight_kg": 0.8,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "oasis",
+  "grand"
+ ]
+}

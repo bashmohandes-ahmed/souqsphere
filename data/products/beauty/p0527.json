@@ -1,0 +1,29 @@
+{
+ "id": "p0527",
+ "sku": "SS-BEA-00527",
+ "name": "Opal Face Mask Core G626",
+ "brand": "Opal",
+ "category": "beauty",
+ "price": 380.5,
+ "list_price": 701.09,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 35493,
+ "stock": 354,
+ "seller_id": "s027",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Opal Face Mask Core G626: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G626",
+  "weight_kg": 11.48,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "opal",
+  "core"
+ ]
+}

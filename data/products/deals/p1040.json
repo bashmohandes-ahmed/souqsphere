@@ -1,0 +1,29 @@
+{
+ "id": "p1040",
+ "sku": "SS-DEA-01040",
+ "name": "Tundra Deal Bundle Flex Z239",
+ "brand": "Tundra",
+ "category": "deals",
+ "price": 552.22,
+ "list_price": 712.81,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 1556,
+ "stock": 634,
+ "seller_id": "s040",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Tundra Deal Bundle Flex Z239: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z239",
+  "weight_kg": 1.75,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "tundra",
+  "flex"
+ ]
+}

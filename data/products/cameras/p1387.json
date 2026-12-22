@@ -1,0 +1,29 @@
+{
+ "id": "p1387",
+ "sku": "SS-CAM-01387",
+ "name": "Opal Camera Lens 50mm Core I586",
+ "brand": "Opal",
+ "category": "cameras",
+ "price": 589.23,
+ "list_price": 866.01,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 18402,
+ "stock": 504,
+ "seller_id": "s137",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Opal Camera Lens 50mm Core I586: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I586",
+  "weight_kg": 16.29,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "opal",
+  "core"
+ ]
+}

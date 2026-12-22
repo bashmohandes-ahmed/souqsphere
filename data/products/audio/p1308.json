@@ -1,0 +1,29 @@
+{
+ "id": "p1308",
+ "sku": "SS-AUD-01308",
+ "name": "Aroma Turntable Ultra H507",
+ "brand": "Aroma",
+ "category": "audio",
+ "price": 527.32,
+ "list_price": 574.77,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 17095,
+ "stock": 365,
+ "seller_id": "s058",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Aroma Turntable Ultra H507: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H507",
+  "weight_kg": 12.22,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "aroma",
+  "ultra"
+ ]
+}

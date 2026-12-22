@@ -1,0 +1,29 @@
+{
+ "id": "p1051",
+ "sku": "SS-AUT-01051",
+ "name": "Echo Car Vacuum Deluxe K250",
+ "brand": "Echo",
+ "category": "automotive",
+ "price": 7.15,
+ "list_price": 7.74,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 9938,
+ "stock": 716,
+ "seller_id": "s051",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Echo Car Vacuum Deluxe K250: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K250",
+  "weight_kg": 6.0,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "echo",
+  "deluxe"
+ ]
+}

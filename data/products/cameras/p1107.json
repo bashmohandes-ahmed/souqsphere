@@ -1,0 +1,29 @@
+{
+ "id": "p1107",
+ "sku": "SS-CAM-01107",
+ "name": "PixelPro Drone 4K Core O306",
+ "brand": "PixelPro",
+ "category": "cameras",
+ "price": 1623.7,
+ "list_price": 2722.58,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 46064,
+ "stock": 214,
+ "seller_id": "s107",
+ "prime": true,
+ "emoji": "📷",
+ "description": "PixelPro Drone 4K Core O306: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O306",
+  "weight_kg": 13.58,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "pixelpro",
+  "core"
+ ]
+}

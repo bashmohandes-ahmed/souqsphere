@@ -1,0 +1,29 @@
+{
+ "id": "p0166",
+ "sku": "SS-FAS-00166",
+ "name": "GoldenGate Sunglasses Grand J265",
+ "brand": "GoldenGate",
+ "category": "fashion",
+ "price": 751.86,
+ "list_price": 807.95,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 3680,
+ "stock": 300,
+ "seller_id": "s166",
+ "prime": false,
+ "emoji": "👗",
+ "description": "GoldenGate Sunglasses Grand J265: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J265",
+  "weight_kg": 6.52,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "goldengate",
+  "grand"
+ ]
+}

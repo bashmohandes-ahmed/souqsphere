@@ -1,0 +1,29 @@
+{
+ "id": "p0280",
+ "sku": "SS-DEA-00280",
+ "name": "Flora Flash Sale Pack Flex T379",
+ "brand": "Flora",
+ "category": "deals",
+ "price": 2038.62,
+ "list_price": 2960.87,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 42398,
+ "stock": 195,
+ "seller_id": "s030",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Flora Flash Sale Pack Flex T379: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T379",
+  "weight_kg": 5.22,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "flora",
+  "flex"
+ ]
+}

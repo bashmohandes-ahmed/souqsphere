@@ -1,0 +1,29 @@
+{
+ "id": "p0720",
+ "sku": "SS-DEA-00720",
+ "name": "Prism Clearance Kit Flex R819",
+ "brand": "Prism",
+ "category": "deals",
+ "price": 187.67,
+ "list_price": 225.45,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 4619,
+ "stock": 588,
+ "seller_id": "s220",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Prism Clearance Kit Flex R819: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R819",
+  "weight_kg": 14.81,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "prism",
+  "flex"
+ ]
+}

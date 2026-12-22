@@ -1,0 +1,29 @@
+{
+ "id": "p0267",
+ "sku": "SS-CAM-00267",
+ "name": "Amber Action Camera Core G366",
+ "brand": "Amber",
+ "category": "cameras",
+ "price": 1897.55,
+ "list_price": 2749.06,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 5195,
+ "stock": 19,
+ "seller_id": "s017",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Amber Action Camera Core G366: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G366",
+  "weight_kg": 4.68,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "amber",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1028",
+ "sku": "SS-AUD-01028",
+ "name": "Vista Noise-Cancelling Headphones Ultra N227",
+ "brand": "Vista",
+ "category": "audio",
+ "price": 87.52,
+ "list_price": 165.1,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 39032,
+ "stock": 841,
+ "seller_id": "s028",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Vista Noise-Cancelling Headphones Ultra N227: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N227",
+  "weight_kg": 2.86,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "vista",
+  "ultra"
+ ]
+}

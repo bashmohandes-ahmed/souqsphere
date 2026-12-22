@@ -1,0 +1,29 @@
+{
+ "id": "p0504",
+ "sku": "SS-BAG-00504",
+ "name": "Zinc Laptop Bag Classic J603",
+ "brand": "Zinc",
+ "category": "bags",
+ "price": 334.16,
+ "list_price": 595.37,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 23950,
+ "stock": 559,
+ "seller_id": "s004",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Zinc Laptop Bag Classic J603: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J603",
+  "weight_kg": 12.32,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "zinc",
+  "classic"
+ ]
+}

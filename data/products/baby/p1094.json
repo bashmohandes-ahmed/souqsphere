@@ -1,0 +1,29 @@
+{
+ "id": "p1094",
+ "sku": "SS-BAB-01094",
+ "name": "Breeze Bottle Warmer Edge B293",
+ "brand": "Breeze",
+ "category": "baby",
+ "price": 1450.19,
+ "list_price": 2622.01,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 9765,
+ "stock": 587,
+ "seller_id": "s094",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Breeze Bottle Warmer Edge B293: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B293",
+  "weight_kg": 16.18,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "breeze",
+  "edge"
+ ]
+}

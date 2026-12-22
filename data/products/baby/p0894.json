@@ -1,0 +1,29 @@
+{
+ "id": "p0894",
+ "sku": "SS-BAB-00894",
+ "name": "Delta Bottle Warmer Edge J993",
+ "brand": "Delta",
+ "category": "baby",
+ "price": 1372.09,
+ "list_price": 1746.91,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 28477,
+ "stock": 792,
+ "seller_id": "s144",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Delta Bottle Warmer Edge J993: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J993",
+  "weight_kg": 12.59,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "delta",
+  "edge"
+ ]
+}

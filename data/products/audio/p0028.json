@@ -1,0 +1,29 @@
+{
+ "id": "p0028",
+ "sku": "SS-AUD-00028",
+ "name": "Skyline Noise-Cancelling Headphones Ultra B127",
+ "brand": "Skyline",
+ "category": "audio",
+ "price": 1321.01,
+ "list_price": 2068.18,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 35346,
+ "stock": 773,
+ "seller_id": "s028",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Skyline Noise-Cancelling Headphones Ultra B127: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B127",
+  "weight_kg": 13.17,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "skyline",
+  "ultra"
+ ]
+}

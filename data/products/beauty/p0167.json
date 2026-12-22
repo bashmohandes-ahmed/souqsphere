@@ -1,0 +1,29 @@
+{
+ "id": "p0167",
+ "sku": "SS-BEA-00167",
+ "name": "Onyx Perfume Core K266",
+ "brand": "Onyx",
+ "category": "beauty",
+ "price": 1079.13,
+ "list_price": 1357.08,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 44685,
+ "stock": 811,
+ "seller_id": "s167",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Onyx Perfume Core K266: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K266",
+  "weight_kg": 3.32,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "onyx",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0147",
+ "sku": "SS-CAM-00147",
+ "name": "Unity Tripod Core Q246",
+ "brand": "Unity",
+ "category": "cameras",
+ "price": 133.71,
+ "list_price": 170.75,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 18879,
+ "stock": 448,
+ "seller_id": "s147",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Unity Tripod Core Q246: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q246",
+  "weight_kg": 15.87,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "unity",
+  "core"
+ ]
+}

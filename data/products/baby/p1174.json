@@ -1,0 +1,29 @@
+{
+ "id": "p1174",
+ "sku": "SS-BAB-01174",
+ "name": "Drift Play Mat Edge D373",
+ "brand": "Drift",
+ "category": "baby",
+ "price": 2439.59,
+ "list_price": 3482.18,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 19047,
+ "stock": 875,
+ "seller_id": "s174",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Drift Play Mat Edge D373: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D373",
+  "weight_kg": 7.76,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "drift",
+  "edge"
+ ]
+}

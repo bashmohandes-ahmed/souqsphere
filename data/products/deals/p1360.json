@@ -1,0 +1,29 @@
+{
+ "id": "p1360",
+ "sku": "SS-DEA-01360",
+ "name": "Xenon Value Combo Flex H559",
+ "brand": "Xenon",
+ "category": "deals",
+ "price": 1335.65,
+ "list_price": 1766.22,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 32212,
+ "stock": 882,
+ "seller_id": "s110",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Xenon Value Combo Flex H559: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H559",
+  "weight_kg": 16.82,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "xenon",
+  "flex"
+ ]
+}

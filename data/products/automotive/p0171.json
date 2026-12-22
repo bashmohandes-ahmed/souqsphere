@@ -1,0 +1,29 @@
+{
+ "id": "p0171",
+ "sku": "SS-AUT-00171",
+ "name": "Quest Tire Inflator Deluxe O270",
+ "brand": "Quest",
+ "category": "automotive",
+ "price": 2362.42,
+ "list_price": 4463.8,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 27810,
+ "stock": 706,
+ "seller_id": "s171",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Quest Tire Inflator Deluxe O270: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O270",
+  "weight_kg": 4.58,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "quest",
+  "deluxe"
+ ]
+}

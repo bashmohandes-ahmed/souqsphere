@@ -1,0 +1,29 @@
+{
+ "id": "p1201",
+ "sku": "SS-ELE-01201",
+ "name": "Cobalt Wireless Earbuds Pro E400",
+ "brand": "Cobalt",
+ "category": "electronics",
+ "price": 1669.46,
+ "list_price": 1989.38,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 28576,
+ "stock": 206,
+ "seller_id": "s201",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Cobalt Wireless Earbuds Pro E400: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E400",
+  "weight_kg": 9.0,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "cobalt",
+  "pro"
+ ]
+}

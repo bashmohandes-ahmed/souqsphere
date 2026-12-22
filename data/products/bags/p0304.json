@@ -1,0 +1,29 @@
+{
+ "id": "p0304",
+ "sku": "SS-BAG-00304",
+ "name": "Birch Laptop Bag Classic R403",
+ "brand": "Birch",
+ "category": "bags",
+ "price": 2170.32,
+ "list_price": 3812.56,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 19934,
+ "stock": 168,
+ "seller_id": "s054",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Birch Laptop Bag Classic R403: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R403",
+  "weight_kg": 3.0,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "birch",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1294",
+ "sku": "SS-BAB-01294",
+ "name": "Velvet Bottle Warmer Edge T493",
+ "brand": "Velvet",
+ "category": "baby",
+ "price": 1160.78,
+ "list_price": 1686.49,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 10888,
+ "stock": 156,
+ "seller_id": "s044",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Velvet Bottle Warmer Edge T493: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T493",
+  "weight_kg": 13.32,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "velvet",
+  "edge"
+ ]
+}

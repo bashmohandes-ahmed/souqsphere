@@ -1,0 +1,29 @@
+{
+ "id": "p0387",
+ "sku": "SS-CAM-00387",
+ "name": "BluePeak Camera Lens 50mm Core W486",
+ "brand": "BluePeak",
+ "category": "cameras",
+ "price": 1313.01,
+ "list_price": 2155.78,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 19656,
+ "stock": 385,
+ "seller_id": "s137",
+ "prime": true,
+ "emoji": "📷",
+ "description": "BluePeak Camera Lens 50mm Core W486: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W486",
+  "weight_kg": 3.39,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "bluepeak",
+  "core"
+ ]
+}

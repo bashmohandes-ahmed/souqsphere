@@ -1,0 +1,29 @@
+{
+ "id": "p1246",
+ "sku": "SS-FAS-01246",
+ "name": "Frost Summer Dress Grand X445",
+ "brand": "Frost",
+ "category": "fashion",
+ "price": 957.89,
+ "list_price": 1356.96,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 14130,
+ "stock": 843,
+ "seller_id": "s246",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Frost Summer Dress Grand X445: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X445",
+  "weight_kg": 5.17,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "frost",
+  "grand"
+ ]
+}

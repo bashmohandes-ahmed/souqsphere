@@ -1,0 +1,29 @@
+{
+ "id": "p0011",
+ "sku": "SS-AUT-00011",
+ "name": "Opal Dash Cam Deluxe K110",
+ "brand": "Opal",
+ "category": "automotive",
+ "price": 2341.02,
+ "list_price": 3747.58,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 11218,
+ "stock": 546,
+ "seller_id": "s011",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Opal Dash Cam Deluxe K110: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K110",
+  "weight_kg": 13.15,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "opal",
+  "deluxe"
+ ]
+}

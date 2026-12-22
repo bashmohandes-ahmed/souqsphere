@@ -1,0 +1,29 @@
+{
+ "id": "p1187",
+ "sku": "SS-CAM-01187",
+ "name": "Quartz Camera Lens 50mm Core Q386",
+ "brand": "Quartz",
+ "category": "cameras",
+ "price": 1353.07,
+ "list_price": 1441.05,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 28210,
+ "stock": 121,
+ "seller_id": "s187",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Quartz Camera Lens 50mm Core Q386: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q386",
+  "weight_kg": 6.97,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "quartz",
+  "core"
+ ]
+}

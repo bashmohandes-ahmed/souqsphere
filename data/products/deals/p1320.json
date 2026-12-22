@@ -1,0 +1,29 @@
+{
+ "id": "p1320",
+ "sku": "SS-DEA-01320",
+ "name": "Nebula Clearance Kit Flex T519",
+ "brand": "Nebula",
+ "category": "deals",
+ "price": 1884.24,
+ "list_price": 2653.88,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 28106,
+ "stock": 423,
+ "seller_id": "s070",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Nebula Clearance Kit Flex T519: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T519",
+  "weight_kg": 16.53,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "nebula",
+  "flex"
+ ]
+}

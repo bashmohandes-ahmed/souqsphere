@@ -1,0 +1,29 @@
+{
+ "id": "p0744",
+ "sku": "SS-BAG-00744",
+ "name": "Drift Duffel Bag Classic P843",
+ "brand": "Drift",
+ "category": "bags",
+ "price": 2228.24,
+ "list_price": 3456.36,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 8777,
+ "stock": 475,
+ "seller_id": "s244",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Drift Duffel Bag Classic P843: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P843",
+  "weight_kg": 9.07,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "drift",
+  "classic"
+ ]
+}

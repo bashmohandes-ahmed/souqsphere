@@ -1,0 +1,29 @@
+{
+ "id": "p0771",
+ "sku": "SS-AUT-00771",
+ "name": "Cobalt Tire Inflator Deluxe Q870",
+ "brand": "Cobalt",
+ "category": "automotive",
+ "price": 338.9,
+ "list_price": 493.29,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 5496,
+ "stock": 290,
+ "seller_id": "s021",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Cobalt Tire Inflator Deluxe Q870: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q870",
+  "weight_kg": 10.81,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "cobalt",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1091",
+ "sku": "SS-AUT-01091",
+ "name": "Granite Seat Cover Deluxe Y290",
+ "brand": "Granite",
+ "category": "automotive",
+ "price": 1986.64,
+ "list_price": 3694.84,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 37890,
+ "stock": 566,
+ "seller_id": "s091",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Granite Seat Cover Deluxe Y290: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y290",
+  "weight_kg": 15.4,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "granite",
+  "deluxe"
+ ]
+}

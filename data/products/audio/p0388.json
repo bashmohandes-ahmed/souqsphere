@@ -1,0 +1,29 @@
+{
+ "id": "p0388",
+ "sku": "SS-AUD-00388",
+ "name": "Lotus Amplifier Ultra X487",
+ "brand": "Lotus",
+ "category": "audio",
+ "price": 1346.59,
+ "list_price": 1689.73,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 46374,
+ "stock": 147,
+ "seller_id": "s138",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Lotus Amplifier Ultra X487: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X487",
+  "weight_kg": 14.52,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "lotus",
+  "ultra"
+ ]
+}

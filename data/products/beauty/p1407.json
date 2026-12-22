@@ -1,0 +1,29 @@
+{
+ "id": "p1407",
+ "sku": "SS-BEA-01407",
+ "name": "Mirage Vitamin C Serum Core C606",
+ "brand": "Mirage",
+ "category": "beauty",
+ "price": 962.49,
+ "list_price": 1661.15,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 40584,
+ "stock": 103,
+ "seller_id": "s157",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Mirage Vitamin C Serum Core C606: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C606",
+  "weight_kg": 6.18,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "mirage",
+  "core"
+ ]
+}

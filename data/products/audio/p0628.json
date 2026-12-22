@@ -1,0 +1,29 @@
+{
+ "id": "p0628",
+ "sku": "SS-AUD-00628",
+ "name": "UrbanNest Noise-Cancelling Headphones Ultra D727",
+ "brand": "UrbanNest",
+ "category": "audio",
+ "price": 2366.63,
+ "list_price": 4294.61,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 14568,
+ "stock": 363,
+ "seller_id": "s128",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "UrbanNest Noise-Cancelling Headphones Ultra D727: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D727",
+  "weight_kg": 4.1,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "urbannest",
+  "ultra"
+ ]
+}

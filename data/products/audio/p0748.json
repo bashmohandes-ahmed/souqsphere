@@ -1,0 +1,29 @@
+{
+ "id": "p0748",
+ "sku": "SS-AUD-00748",
+ "name": "Nomad Microphone Ultra T847",
+ "brand": "Nomad",
+ "category": "audio",
+ "price": 2347.3,
+ "list_price": 2545.31,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 15190,
+ "stock": 64,
+ "seller_id": "s248",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Nomad Microphone Ultra T847: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T847",
+  "weight_kg": 4.83,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "nomad",
+  "ultra"
+ ]
+}

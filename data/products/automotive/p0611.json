@@ -1,0 +1,29 @@
+{
+ "id": "p0611",
+ "sku": "SS-AUT-00611",
+ "name": "Amber Dash Cam Deluxe M710",
+ "brand": "Amber",
+ "category": "automotive",
+ "price": 1224.03,
+ "list_price": 1749.37,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 31105,
+ "stock": 600,
+ "seller_id": "s111",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Amber Dash Cam Deluxe M710: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M710",
+  "weight_kg": 9.97,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "amber",
+  "deluxe"
+ ]
+}

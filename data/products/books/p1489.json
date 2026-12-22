@@ -1,0 +1,29 @@
+{
+ "id": "p1489",
+ "sku": "SS-BOO-01489",
+ "name": "Zenith Cookbook Prime G688",
+ "brand": "Zenith",
+ "category": "books",
+ "price": 1625.96,
+ "list_price": 2217.21,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 14326,
+ "stock": 420,
+ "seller_id": "s239",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Zenith Cookbook Prime G688: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G688",
+  "weight_kg": 5.5,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "zenith",
+  "prime"
+ ]
+}

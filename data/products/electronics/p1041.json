@@ -1,0 +1,29 @@
+{
+ "id": "p1041",
+ "sku": "SS-ELE-01041",
+ "name": "Amber Smart Speaker Pro A240",
+ "brand": "Amber",
+ "category": "electronics",
+ "price": 2345.63,
+ "list_price": 3772.04,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 39284,
+ "stock": 653,
+ "seller_id": "s041",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Amber Smart Speaker Pro A240: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A240",
+  "weight_kg": 2.28,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "electronics",
+  "amber",
+  "pro"
+ ]
+}

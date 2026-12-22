@@ -1,0 +1,29 @@
+{
+ "id": "p1400",
+ "sku": "SS-DEA-01400",
+ "name": "Topaz Mega Pack Flex V599",
+ "brand": "Topaz",
+ "category": "deals",
+ "price": 838.74,
+ "list_price": 1059.2,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 15624,
+ "stock": 348,
+ "seller_id": "s150",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Topaz Mega Pack Flex V599: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V599",
+  "weight_kg": 15.0,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "topaz",
+  "flex"
+ ]
+}

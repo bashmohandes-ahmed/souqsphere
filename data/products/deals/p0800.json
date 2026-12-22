@@ -1,0 +1,29 @@
+{
+ "id": "p0800",
+ "sku": "SS-DEA-00800",
+ "name": "UrbanNest Mega Pack Flex T899",
+ "brand": "UrbanNest",
+ "category": "deals",
+ "price": 627.73,
+ "list_price": 989.18,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 6994,
+ "stock": 122,
+ "seller_id": "s050",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "UrbanNest Mega Pack Flex T899: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T899",
+  "weight_kg": 16.57,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "urbannest",
+  "flex"
+ ]
+}

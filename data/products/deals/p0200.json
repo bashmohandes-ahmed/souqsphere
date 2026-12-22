@@ -1,0 +1,29 @@
+{
+ "id": "p0200",
+ "sku": "SS-DEA-00200",
+ "name": "Skyline Mega Pack Flex R299",
+ "brand": "Skyline",
+ "category": "deals",
+ "price": 439.56,
+ "list_price": 481.12,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 34480,
+ "stock": 116,
+ "seller_id": "s200",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Skyline Mega Pack Flex R299: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R299",
+  "weight_kg": 13.45,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "skyline",
+  "flex"
+ ]
+}

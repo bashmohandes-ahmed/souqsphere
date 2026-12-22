@@ -1,0 +1,29 @@
+{
+ "id": "p1424",
+ "sku": "SS-BAG-01424",
+ "name": "Pioneer Travel Backpack Classic T623",
+ "brand": "Pioneer",
+ "category": "bags",
+ "price": 2118.75,
+ "list_price": 2667.65,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 11542,
+ "stock": 863,
+ "seller_id": "s174",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Pioneer Travel Backpack Classic T623: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T623",
+  "weight_kg": 4.79,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "pioneer",
+  "classic"
+ ]
+}

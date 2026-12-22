@@ -1,0 +1,29 @@
+{
+ "id": "p0827",
+ "sku": "SS-CAM-00827",
+ "name": "Crystal Mirrorless Camera Core U926",
+ "brand": "Crystal",
+ "category": "cameras",
+ "price": 1638.15,
+ "list_price": 2953.01,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 16216,
+ "stock": 755,
+ "seller_id": "s077",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Crystal Mirrorless Camera Core U926: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U926",
+  "weight_kg": 5.19,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "crystal",
+  "core"
+ ]
+}

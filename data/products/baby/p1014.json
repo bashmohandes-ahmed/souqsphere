@@ -1,0 +1,29 @@
+{
+ "id": "p1014",
+ "sku": "SS-BAB-01014",
+ "name": "Pulse Baby Stroller Edge Z213",
+ "brand": "Pulse",
+ "category": "baby",
+ "price": 468.35,
+ "list_price": 732.45,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 47904,
+ "stock": 242,
+ "seller_id": "s014",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Pulse Baby Stroller Edge Z213: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z213",
+  "weight_kg": 12.85,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "pulse",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1080",
+ "sku": "SS-DEA-01080",
+ "name": "Pioneer Flash Sale Pack Flex N279",
+ "brand": "Pioneer",
+ "category": "deals",
+ "price": 137.34,
+ "list_price": 157.36,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31094,
+ "stock": 509,
+ "seller_id": "s080",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Pioneer Flash Sale Pack Flex N279: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N279",
+  "weight_kg": 3.26,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "pioneer",
+  "flex"
+ ]
+}

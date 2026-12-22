@@ -1,0 +1,29 @@
+{
+ "id": "p0987",
+ "sku": "SS-CAM-00987",
+ "name": "Atlas Camera Lens 50mm Core Y186",
+ "brand": "Atlas",
+ "category": "cameras",
+ "price": 891.92,
+ "list_price": 1188.47,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 43969,
+ "stock": 828,
+ "seller_id": "s237",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Atlas Camera Lens 50mm Core Y186: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y186",
+  "weight_kg": 9.65,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "atlas",
+  "core"
+ ]
+}

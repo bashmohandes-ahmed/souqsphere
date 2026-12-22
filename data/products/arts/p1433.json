@@ -1,0 +1,29 @@
+{
+ "id": "p1433",
+ "sku": "SS-ART-01433",
+ "name": "Sierra Watercolor Set Neo C632",
+ "brand": "Sierra",
+ "category": "arts",
+ "price": 166.78,
+ "list_price": 247.22,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 42278,
+ "stock": 769,
+ "seller_id": "s183",
+ "prime": true,
+ "emoji": "🎨",
+ "description": "Sierra Watercolor Set Neo C632: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C632",
+  "weight_kg": 9.21,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "arts",
+  "sierra",
+  "neo"
+ ]
+}

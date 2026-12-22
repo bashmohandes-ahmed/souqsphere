@@ -1,0 +1,29 @@
+{
+ "id": "p0607",
+ "sku": "SS-BEA-00607",
+ "name": "Ember Vitamin C Serum Core I706",
+ "brand": "Ember",
+ "category": "beauty",
+ "price": 1978.97,
+ "list_price": 2188.29,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 26439,
+ "stock": 138,
+ "seller_id": "s107",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Ember Vitamin C Serum Core I706: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I706",
+  "weight_kg": 14.07,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "ember",
+  "core"
+ ]
+}

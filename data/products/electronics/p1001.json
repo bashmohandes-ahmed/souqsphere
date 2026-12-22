@@ -1,0 +1,29 @@
+{
+ "id": "p1001",
+ "sku": "SS-ELE-01001",
+ "name": "SilkRoad Wireless Earbuds Pro M200",
+ "brand": "SilkRoad",
+ "category": "electronics",
+ "price": 230.78,
+ "list_price": 402.59,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 41692,
+ "stock": 829,
+ "seller_id": "s001",
+ "prime": true,
+ "emoji": "📱",
+ "description": "SilkRoad Wireless Earbuds Pro M200: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M200",
+  "weight_kg": 0.1,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "silkroad",
+  "pro"
+ ]
+}

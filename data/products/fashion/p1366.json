@@ -1,0 +1,29 @@
+{
+ "id": "p1366",
+ "sku": "SS-FAS-01366",
+ "name": "NordicStyle Sunglasses Grand N565",
+ "brand": "NordicStyle",
+ "category": "fashion",
+ "price": 1880.82,
+ "list_price": 2911.74,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 33060,
+ "stock": 394,
+ "seller_id": "s116",
+ "prime": false,
+ "emoji": "👗",
+ "description": "NordicStyle Sunglasses Grand N565: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N565",
+  "weight_kg": 17.09,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "nordicstyle",
+  "grand"
+ ]
+}

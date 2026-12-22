@@ -1,0 +1,29 @@
+{
+ "id": "p1321",
+ "sku": "SS-ELE-01321",
+ "name": "Mirage Power Bank Pro U520",
+ "brand": "Mirage",
+ "category": "electronics",
+ "price": 2244.77,
+ "list_price": 4173.17,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 44711,
+ "stock": 370,
+ "seller_id": "s071",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Mirage Power Bank Pro U520: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U520",
+  "weight_kg": 16.99,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "mirage",
+  "pro"
+ ]
+}

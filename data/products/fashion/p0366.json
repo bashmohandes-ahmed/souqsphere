@@ -1,0 +1,29 @@
+{
+ "id": "p0366",
+ "sku": "SS-FAS-00366",
+ "name": "Flora Sunglasses Grand B465",
+ "brand": "Flora",
+ "category": "fashion",
+ "price": 1760.19,
+ "list_price": 1965.05,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 4050,
+ "stock": 848,
+ "seller_id": "s116",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Flora Sunglasses Grand B465: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B465",
+  "weight_kg": 9.9,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "flora",
+  "grand"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0847",
+ "sku": "SS-BEA-00847",
+ "name": "Sable Hair Dryer Core O946",
+ "brand": "Sable",
+ "category": "beauty",
+ "price": 36.45,
+ "list_price": 68.47,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 25221,
+ "stock": 789,
+ "seller_id": "s097",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Sable Hair Dryer Core O946: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O946",
+  "weight_kg": 17.55,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "sable",
+  "core"
+ ]
+}

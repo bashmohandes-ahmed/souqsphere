@@ -1,0 +1,29 @@
+{
+ "id": "p1464",
+ "sku": "SS-BAG-01464",
+ "name": "VoltEdge Leather Handbag Classic H663",
+ "brand": "VoltEdge",
+ "category": "bags",
+ "price": 1712.98,
+ "list_price": 2199.68,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 9354,
+ "stock": 456,
+ "seller_id": "s214",
+ "prime": true,
+ "emoji": "👜",
+ "description": "VoltEdge Leather Handbag Classic H663: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H663",
+  "weight_kg": 1.25,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "voltedge",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0320",
+ "sku": "SS-DEA-00320",
+ "name": "Breeze Clearance Kit Flex H419",
+ "brand": "Breeze",
+ "category": "deals",
+ "price": 1343.5,
+ "list_price": 2378.12,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 17335,
+ "stock": 744,
+ "seller_id": "s070",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Breeze Clearance Kit Flex H419: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H419",
+  "weight_kg": 6.65,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "breeze",
+  "flex"
+ ]
+}

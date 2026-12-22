@@ -1,0 +1,29 @@
+{
+ "id": "p1280",
+ "sku": "SS-DEA-01280",
+ "name": "NordicStyle Flash Sale Pack Flex F479",
+ "brand": "NordicStyle",
+ "category": "deals",
+ "price": 2004.05,
+ "list_price": 2615.96,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 44850,
+ "stock": 307,
+ "seller_id": "s030",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "NordicStyle Flash Sale Pack Flex F479: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F479",
+  "weight_kg": 15.16,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "nordicstyle",
+  "flex"
+ ]
+}

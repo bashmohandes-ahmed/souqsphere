@@ -1,0 +1,29 @@
+{
+ "id": "p1447",
+ "sku": "SS-BEA-01447",
+ "name": "Everest Hair Dryer Core Q646",
+ "brand": "Everest",
+ "category": "beauty",
+ "price": 1894.97,
+ "list_price": 2008.87,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 9786,
+ "stock": 886,
+ "seller_id": "s197",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Everest Hair Dryer Core Q646: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q646",
+  "weight_kg": 7.22,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "everest",
+  "core"
+ ]
+}

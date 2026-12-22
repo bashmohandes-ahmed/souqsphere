@@ -1,0 +1,29 @@
+{
+ "id": "p0521",
+ "sku": "SS-ELE-00521",
+ "name": "Ember Power Bank Pro A620",
+ "brand": "Ember",
+ "category": "electronics",
+ "price": 564.93,
+ "list_price": 712.39,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 20970,
+ "stock": 277,
+ "seller_id": "s021",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Ember Power Bank Pro A620: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A620",
+  "weight_kg": 14.89,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "ember",
+  "pro"
+ ]
+}

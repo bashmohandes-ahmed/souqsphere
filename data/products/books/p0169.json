@@ -1,0 +1,29 @@
+{
+ "id": "p0169",
+ "sku": "SS-BOO-00169",
+ "name": "Cobalt Language Course Prime M268",
+ "brand": "Cobalt",
+ "category": "books",
+ "price": 1459.39,
+ "list_price": 1820.38,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 30121,
+ "stock": 261,
+ "seller_id": "s169",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Cobalt Language Course Prime M268: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M268",
+  "weight_kg": 12.04,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "cobalt",
+  "prime"
+ ]
+}

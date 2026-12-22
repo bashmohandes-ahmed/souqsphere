@@ -1,0 +1,29 @@
+{
+ "id": "p1441",
+ "sku": "SS-ELE-01441",
+ "name": "Heritage Smart Speaker Pro K640",
+ "brand": "Heritage",
+ "category": "electronics",
+ "price": 452.83,
+ "list_price": 565.46,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 23536,
+ "stock": 84,
+ "seller_id": "s191",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Heritage Smart Speaker Pro K640: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K640",
+  "weight_kg": 5.37,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "heritage",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0841",
+ "sku": "SS-ELE-00841",
+ "name": "Vertex Smart Speaker Pro I940",
+ "brand": "Vertex",
+ "category": "electronics",
+ "price": 1751.98,
+ "list_price": 2572.25,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 9974,
+ "stock": 50,
+ "seller_id": "s091",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Vertex Smart Speaker Pro I940: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I940",
+  "weight_kg": 17.46,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "vertex",
+  "pro"
+ ]
+}

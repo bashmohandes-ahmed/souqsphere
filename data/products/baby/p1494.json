@@ -1,0 +1,29 @@
+{
+ "id": "p1494",
+ "sku": "SS-BAB-01494",
+ "name": "Prism Bottle Warmer Edge L693",
+ "brand": "Prism",
+ "category": "baby",
+ "price": 49.01,
+ "list_price": 89.46,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 33493,
+ "stock": 655,
+ "seller_id": "s244",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Prism Bottle Warmer Edge L693: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L693",
+  "weight_kg": 13.38,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "prism",
+  "edge"
+ ]
+}

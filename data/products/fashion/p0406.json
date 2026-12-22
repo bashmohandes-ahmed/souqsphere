@@ -1,0 +1,29 @@
+{
+ "id": "p0406",
+ "sku": "SS-FAS-00406",
+ "name": "Breeze Denim Jacket Grand P505",
+ "brand": "Breeze",
+ "category": "fashion",
+ "price": 1545.88,
+ "list_price": 2499.29,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 31670,
+ "stock": 675,
+ "seller_id": "s156",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Breeze Denim Jacket Grand P505: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P505",
+  "weight_kg": 8.83,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "breeze",
+  "grand"
+ ]
+}

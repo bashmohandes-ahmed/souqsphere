@@ -1,0 +1,29 @@
+{
+ "id": "p0264",
+ "sku": "SS-BAG-00264",
+ "name": "IronWorks Leather Handbag Classic D363",
+ "brand": "IronWorks",
+ "category": "bags",
+ "price": 876.86,
+ "list_price": 940.58,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 32902,
+ "stock": 382,
+ "seller_id": "s014",
+ "prime": true,
+ "emoji": "👜",
+ "description": "IronWorks Leather Handbag Classic D363: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D363",
+  "weight_kg": 4.32,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "ironworks",
+  "classic"
+ ]
+}

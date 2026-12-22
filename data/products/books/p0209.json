@@ -1,0 +1,29 @@
+{
+ "id": "p0209",
+ "sku": "SS-BOO-00209",
+ "name": "Yonder Programming Guide Prime A308",
+ "brand": "Yonder",
+ "category": "books",
+ "price": 242.14,
+ "list_price": 342.08,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 24533,
+ "stock": 156,
+ "seller_id": "s209",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Yonder Programming Guide Prime A308: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A308",
+  "weight_kg": 12.39,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "yonder",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0494",
+ "sku": "SS-BAB-00494",
+ "name": "OrbitX Bottle Warmer Edge Z593",
+ "brand": "OrbitX",
+ "category": "baby",
+ "price": 575.99,
+ "list_price": 648.53,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 6766,
+ "stock": 320,
+ "seller_id": "s244",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "OrbitX Bottle Warmer Edge Z593: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z593",
+  "weight_kg": 6.68,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "orbitx",
+  "edge"
+ ]
+}

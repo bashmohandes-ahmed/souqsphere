@@ -1,0 +1,29 @@
+{
+ "id": "p0811",
+ "sku": "SS-AUT-00811",
+ "name": "Yonder Dash Cam Deluxe E910",
+ "brand": "Yonder",
+ "category": "automotive",
+ "price": 1390.01,
+ "list_price": 2471.25,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 9803,
+ "stock": 484,
+ "seller_id": "s061",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Yonder Dash Cam Deluxe E910: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E910",
+  "weight_kg": 14.52,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "yonder",
+  "deluxe"
+ ]
+}

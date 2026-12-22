@@ -1,0 +1,29 @@
+{
+ "id": "p0601",
+ "sku": "SS-ELE-00601",
+ "name": "Quest Wireless Earbuds Pro C700",
+ "brand": "Quest",
+ "category": "electronics",
+ "price": 1522.98,
+ "list_price": 2497.1,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 21727,
+ "stock": 707,
+ "seller_id": "s101",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Quest Wireless Earbuds Pro C700: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C700",
+  "weight_kg": 4.35,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "quest",
+  "pro"
+ ]
+}

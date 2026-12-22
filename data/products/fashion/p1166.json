@@ -1,0 +1,29 @@
+{
+ "id": "p1166",
+ "sku": "SS-FAS-01166",
+ "name": "Pioneer Sunglasses Grand V365",
+ "brand": "Pioneer",
+ "category": "fashion",
+ "price": 2137.71,
+ "list_price": 3663.35,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 33092,
+ "stock": 583,
+ "seller_id": "s166",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Pioneer Sunglasses Grand V365: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V365",
+  "weight_kg": 1.32,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "pioneer",
+  "grand"
+ ]
+}

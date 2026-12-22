@@ -1,0 +1,29 @@
+{
+ "id": "p0654",
+ "sku": "SS-BAB-00654",
+ "name": "PureLeaf Diaper Bag Edge D753",
+ "brand": "PureLeaf",
+ "category": "baby",
+ "price": 2372.92,
+ "list_price": 4063.86,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 47423,
+ "stock": 103,
+ "seller_id": "s154",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "PureLeaf Diaper Bag Edge D753: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D753",
+  "weight_kg": 16.3,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "pureleaf",
+  "edge"
+ ]
+}

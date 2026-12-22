@@ -1,0 +1,29 @@
+{
+ "id": "p0311",
+ "sku": "SS-FIT-00311",
+ "name": "Crystal Kettlebell Deluxe Y410",
+ "brand": "Crystal",
+ "category": "fitness",
+ "price": 1605.91,
+ "list_price": 2098.57,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 44894,
+ "stock": 415,
+ "seller_id": "s061",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Crystal Kettlebell Deluxe Y410: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y410",
+  "weight_kg": 5.42,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "fitness",
+  "crystal",
+  "deluxe"
+ ]
+}

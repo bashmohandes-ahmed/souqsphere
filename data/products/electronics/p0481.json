@@ -1,0 +1,29 @@
+{
+ "id": "p0481",
+ "sku": "SS-ELE-00481",
+ "name": "TerraHome Bluetooth Tracker Pro M580",
+ "brand": "TerraHome",
+ "category": "electronics",
+ "price": 940.67,
+ "list_price": 1048.08,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 6104,
+ "stock": 412,
+ "seller_id": "s231",
+ "prime": false,
+ "emoji": "📱",
+ "description": "TerraHome Bluetooth Tracker Pro M580: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M580",
+  "weight_kg": 9.33,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "terrahome",
+  "pro"
+ ]
+}

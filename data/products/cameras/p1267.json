@@ -1,0 +1,29 @@
+{
+ "id": "p1267",
+ "sku": "SS-CAM-01267",
+ "name": "FlexFit Action Camera Core S466",
+ "brand": "FlexFit",
+ "category": "cameras",
+ "price": 2322.3,
+ "list_price": 2647.79,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 1895,
+ "stock": 83,
+ "seller_id": "s017",
+ "prime": false,
+ "emoji": "📷",
+ "description": "FlexFit Action Camera Core S466: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S466",
+  "weight_kg": 8.34,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "flexfit",
+  "core"
+ ]
+}

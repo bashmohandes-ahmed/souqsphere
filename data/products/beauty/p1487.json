@@ -1,0 +1,29 @@
+{
+ "id": "p1487",
+ "sku": "SS-BEA-01487",
+ "name": "Alpine Lipstick Set Core E686",
+ "brand": "Alpine",
+ "category": "beauty",
+ "price": 306.28,
+ "list_price": 377.25,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 11381,
+ "stock": 15,
+ "seller_id": "s237",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Alpine Lipstick Set Core E686: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E686",
+  "weight_kg": 7.3,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "alpine",
+  "core"
+ ]
+}

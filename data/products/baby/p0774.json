@@ -1,0 +1,29 @@
+{
+ "id": "p0774",
+ "sku": "SS-BAB-00774",
+ "name": "Xylem Play Mat Edge T873",
+ "brand": "Xylem",
+ "category": "baby",
+ "price": 391.01,
+ "list_price": 627.12,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 35137,
+ "stock": 433,
+ "seller_id": "s024",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Xylem Play Mat Edge T873: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T873",
+  "weight_kg": 10.21,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "xylem",
+  "edge"
+ ]
+}

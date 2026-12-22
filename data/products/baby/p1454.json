@@ -1,0 +1,29 @@
+{
+ "id": "p1454",
+ "sku": "SS-BAB-01454",
+ "name": "Oasis Diaper Bag Edge X653",
+ "brand": "Oasis",
+ "category": "baby",
+ "price": 1963.68,
+ "list_price": 3601.04,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 21646,
+ "stock": 581,
+ "seller_id": "s204",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Oasis Diaper Bag Edge X653: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X653",
+  "weight_kg": 11.37,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "oasis",
+  "edge"
+ ]
+}

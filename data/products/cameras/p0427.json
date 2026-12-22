@@ -1,0 +1,29 @@
+{
+ "id": "p0427",
+ "sku": "SS-CAM-00427",
+ "name": "Cobalt Mirrorless Camera Core K526",
+ "brand": "Cobalt",
+ "category": "cameras",
+ "price": 1903.8,
+ "list_price": 2164.42,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 28247,
+ "stock": 459,
+ "seller_id": "s177",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Cobalt Mirrorless Camera Core K526: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K526",
+  "weight_kg": 10.07,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "cobalt",
+  "core"
+ ]
+}

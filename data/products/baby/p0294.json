@@ -1,0 +1,29 @@
+{
+ "id": "p0294",
+ "sku": "SS-BAB-00294",
+ "name": "Raven Bottle Warmer Edge H393",
+ "brand": "Raven",
+ "category": "baby",
+ "price": 1118.0,
+ "list_price": 2120.75,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 32194,
+ "stock": 204,
+ "seller_id": "s044",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Raven Bottle Warmer Edge H393: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H393",
+  "weight_kg": 2.3,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "raven",
+  "edge"
+ ]
+}

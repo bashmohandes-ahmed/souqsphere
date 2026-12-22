@@ -1,0 +1,29 @@
+{
+ "id": "p0646",
+ "sku": "SS-FAS-00646",
+ "name": "Lotus Summer Dress Grand V745",
+ "brand": "Lotus",
+ "category": "fashion",
+ "price": 124.6,
+ "list_price": 142.28,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 3164,
+ "stock": 706,
+ "seller_id": "s146",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Lotus Summer Dress Grand V745: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V745",
+  "weight_kg": 2.17,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "lotus",
+  "grand"
+ ]
+}

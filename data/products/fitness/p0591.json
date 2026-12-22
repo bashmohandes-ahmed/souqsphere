@@ -1,0 +1,29 @@
+{
+ "id": "p0591",
+ "sku": "SS-FIT-00591",
+ "name": "PixelPro Pull-Up Bar Deluxe S690",
+ "brand": "PixelPro",
+ "category": "fitness",
+ "price": 2134.72,
+ "list_price": 2304.47,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 33873,
+ "stock": 819,
+ "seller_id": "s091",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "PixelPro Pull-Up Bar Deluxe S690: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S690",
+  "weight_kg": 10.33,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "pixelpro",
+  "deluxe"
+ ]
+}

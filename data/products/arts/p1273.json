@@ -1,0 +1,29 @@
+{
+ "id": "p1273",
+ "sku": "SS-ART-01273",
+ "name": "Quartz Canvas Pack Neo Y472",
+ "brand": "Quartz",
+ "category": "arts",
+ "price": 524.3,
+ "list_price": 723.65,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 42415,
+ "stock": 770,
+ "seller_id": "s023",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Quartz Canvas Pack Neo Y472: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y472",
+  "weight_kg": 17.18,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "quartz",
+  "neo"
+ ]
+}

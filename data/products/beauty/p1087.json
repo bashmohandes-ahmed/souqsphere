@@ -1,0 +1,29 @@
+{
+ "id": "p1087",
+ "sku": "SS-BEA-01087",
+ "name": "SilkRoad Lipstick Set Core U286",
+ "brand": "SilkRoad",
+ "category": "beauty",
+ "price": 1213.11,
+ "list_price": 2191.99,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 39942,
+ "stock": 465,
+ "seller_id": "s087",
+ "prime": false,
+ "emoji": "💄",
+ "description": "SilkRoad Lipstick Set Core U286: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U286",
+  "weight_kg": 3.29,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "silkroad",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0867",
+ "sku": "SS-CAM-00867",
+ "name": "Haven Action Camera Core I966",
+ "brand": "Haven",
+ "category": "cameras",
+ "price": 251.28,
+ "list_price": 385.81,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 43120,
+ "stock": 501,
+ "seller_id": "s117",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Haven Action Camera Core I966: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I966",
+  "weight_kg": 9.51,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "haven",
+  "core"
+ ]
+}

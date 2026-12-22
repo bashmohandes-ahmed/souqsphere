@@ -1,0 +1,29 @@
+{
+ "id": "p1007",
+ "sku": "SS-BEA-01007",
+ "name": "Unity Vitamin C Serum Core S206",
+ "brand": "Unity",
+ "category": "beauty",
+ "price": 2164.0,
+ "list_price": 2704.9,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 25841,
+ "stock": 640,
+ "seller_id": "s007",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Unity Vitamin C Serum Core S206: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S206",
+  "weight_kg": 5.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "unity",
+  "core"
+ ]
+}

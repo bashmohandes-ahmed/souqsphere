@@ -1,0 +1,29 @@
+{
+ "id": "p0647",
+ "sku": "SS-BEA-00647",
+ "name": "Umbra Hair Dryer Core W746",
+ "brand": "Umbra",
+ "category": "beauty",
+ "price": 1113.11,
+ "list_price": 1285.7,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 46000,
+ "stock": 156,
+ "seller_id": "s147",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Umbra Hair Dryer Core W746: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W746",
+  "weight_kg": 3.78,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "umbra",
+  "core"
+ ]
+}

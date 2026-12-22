@@ -1,0 +1,29 @@
+{
+ "id": "p0068",
+ "sku": "SS-AUD-00068",
+ "name": "Pulse Bookshelf Speakers Ultra P167",
+ "brand": "Pulse",
+ "category": "audio",
+ "price": 2109.09,
+ "list_price": 2808.21,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 17121,
+ "stock": 182,
+ "seller_id": "s068",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Pulse Bookshelf Speakers Ultra P167: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P167",
+  "weight_kg": 10.49,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "pulse",
+  "ultra"
+ ]
+}

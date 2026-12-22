@@ -1,0 +1,29 @@
+{
+ "id": "p1054",
+ "sku": "SS-BAB-01054",
+ "name": "Flora Diaper Bag Edge N253",
+ "brand": "Flora",
+ "category": "baby",
+ "price": 2384.66,
+ "list_price": 4161.9,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 37177,
+ "stock": 548,
+ "seller_id": "s054",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Flora Diaper Bag Edge N253: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N253",
+  "weight_kg": 16.84,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "flora",
+  "edge"
+ ]
+}

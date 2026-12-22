@@ -1,0 +1,29 @@
+{
+ "id": "p0384",
+ "sku": "SS-BAG-00384",
+ "name": "Lumina Crossbody Bag Classic T483",
+ "brand": "Lumina",
+ "category": "bags",
+ "price": 2046.04,
+ "list_price": 2560.35,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 43270,
+ "stock": 533,
+ "seller_id": "s134",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Lumina Crossbody Bag Classic T483: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T483",
+  "weight_kg": 4.06,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "lumina",
+  "classic"
+ ]
+}

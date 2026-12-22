@@ -1,0 +1,29 @@
+{
+ "id": "p1369",
+ "sku": "SS-BOO-01369",
+ "name": "Solaris Language Course Prime Q568",
+ "brand": "Solaris",
+ "category": "books",
+ "price": 619.3,
+ "list_price": 942.27,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 19966,
+ "stock": 581,
+ "seller_id": "s119",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Solaris Language Course Prime Q568: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q568",
+  "weight_kg": 7.38,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "solaris",
+  "prime"
+ ]
+}

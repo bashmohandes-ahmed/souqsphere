@@ -1,0 +1,29 @@
+{
+ "id": "p1388",
+ "sku": "SS-AUD-01388",
+ "name": "Vapor Amplifier Ultra J587",
+ "brand": "Vapor",
+ "category": "audio",
+ "price": 1768.18,
+ "list_price": 2170.84,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 41843,
+ "stock": 405,
+ "seller_id": "s138",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Vapor Amplifier Ultra J587: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J587",
+  "weight_kg": 2.09,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "vapor",
+  "ultra"
+ ]
+}

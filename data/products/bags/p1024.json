@@ -1,0 +1,29 @@
+{
+ "id": "p1024",
+ "sku": "SS-BAG-01024",
+ "name": "Oasis Travel Backpack Classic J223",
+ "brand": "Oasis",
+ "category": "bags",
+ "price": 73.07,
+ "list_price": 106.83,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 5040,
+ "stock": 871,
+ "seller_id": "s024",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Oasis Travel Backpack Classic J223: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J223",
+  "weight_kg": 14.13,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "oasis",
+  "classic"
+ ]
+}

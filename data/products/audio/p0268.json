@@ -1,0 +1,29 @@
+{
+ "id": "p0268",
+ "sku": "SS-AUD-00268",
+ "name": "Horizon Bookshelf Speakers Ultra H367",
+ "brand": "Horizon",
+ "category": "audio",
+ "price": 2087.4,
+ "list_price": 3165.51,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 34591,
+ "stock": 433,
+ "seller_id": "s018",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Horizon Bookshelf Speakers Ultra H367: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H367",
+  "weight_kg": 2.09,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "horizon",
+  "ultra"
+ ]
+}

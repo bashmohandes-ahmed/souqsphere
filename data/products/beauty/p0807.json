@@ -1,0 +1,29 @@
+{
+ "id": "p0807",
+ "sku": "SS-BEA-00807",
+ "name": "Wave Vitamin C Serum Core A906",
+ "brand": "Wave",
+ "category": "beauty",
+ "price": 906.83,
+ "list_price": 1616.48,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 17229,
+ "stock": 242,
+ "seller_id": "s057",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Wave Vitamin C Serum Core A906: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A906",
+  "weight_kg": 4.92,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "wave",
+  "core"
+ ]
+}

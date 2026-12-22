@@ -1,0 +1,29 @@
+{
+ "id": "p0224",
+ "sku": "SS-BAG-00224",
+ "name": "PureLeaf Travel Backpack Classic P323",
+ "brand": "PureLeaf",
+ "category": "bags",
+ "price": 1696.47,
+ "list_price": 2636.59,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 20215,
+ "stock": 46,
+ "seller_id": "s224",
+ "prime": true,
+ "emoji": "👜",
+ "description": "PureLeaf Travel Backpack Classic P323: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P323",
+  "weight_kg": 4.05,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "pureleaf",
+  "classic"
+ ]
+}

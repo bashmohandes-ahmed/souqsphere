@@ -1,0 +1,29 @@
+{
+ "id": "p0286",
+ "sku": "SS-FAS-00286",
+ "name": "Skyline Cotton Hoodie Grand Z385",
+ "brand": "Skyline",
+ "category": "fashion",
+ "price": 420.6,
+ "list_price": 600.33,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 47635,
+ "stock": 890,
+ "seller_id": "s036",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Skyline Cotton Hoodie Grand Z385: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z385",
+  "weight_kg": 16.42,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "skyline",
+  "grand"
+ ]
+}

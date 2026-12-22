@@ -1,0 +1,29 @@
+{
+ "id": "p0440",
+ "sku": "SS-DEA-00440",
+ "name": "Horizon Deal Bundle Flex X539",
+ "brand": "Horizon",
+ "category": "deals",
+ "price": 1156.28,
+ "list_price": 1910.3,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 19095,
+ "stock": 851,
+ "seller_id": "s190",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Horizon Deal Bundle Flex X539: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X539",
+  "weight_kg": 12.5,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "horizon",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1367",
+ "sku": "SS-BEA-01367",
+ "name": "EchoWave Perfume Core O566",
+ "brand": "EchoWave",
+ "category": "beauty",
+ "price": 676.6,
+ "list_price": 893.51,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 4292,
+ "stock": 495,
+ "seller_id": "s117",
+ "prime": true,
+ "emoji": "💄",
+ "description": "EchoWave Perfume Core O566: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O566",
+  "weight_kg": 0.62,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "echowave",
+  "core"
+ ]
+}

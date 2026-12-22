@@ -1,0 +1,29 @@
+{
+ "id": "p0411",
+ "sku": "SS-AUT-00411",
+ "name": "Vertex Dash Cam Deluxe U510",
+ "brand": "Vertex",
+ "category": "automotive",
+ "price": 1017.63,
+ "list_price": 1557.23,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 14804,
+ "stock": 307,
+ "seller_id": "s161",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Vertex Dash Cam Deluxe U510: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U510",
+  "weight_kg": 12.34,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "vertex",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0329",
+ "sku": "SS-BOO-00329",
+ "name": "Everest Novel Collection Prime Q428",
+ "brand": "Everest",
+ "category": "books",
+ "price": 923.68,
+ "list_price": 1498.89,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 38256,
+ "stock": 315,
+ "seller_id": "s079",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Everest Novel Collection Prime Q428: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q428",
+  "weight_kg": 14.36,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "everest",
+  "prime"
+ ]
+}

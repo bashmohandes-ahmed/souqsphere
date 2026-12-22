@@ -1,0 +1,29 @@
+{
+ "id": "p0931",
+ "sku": "SS-AUT-00931",
+ "name": "Everest Jump Starter Deluxe U130",
+ "brand": "Everest",
+ "category": "automotive",
+ "price": 1431.4,
+ "list_price": 2155.31,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 46147,
+ "stock": 805,
+ "seller_id": "s181",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Everest Jump Starter Deluxe U130: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U130",
+  "weight_kg": 0.79,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "everest",
+  "deluxe"
+ ]
+}

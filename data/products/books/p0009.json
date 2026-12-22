@@ -1,0 +1,29 @@
+{
+ "id": "p0009",
+ "sku": "SS-BOO-00009",
+ "name": "Amber Programming Guide Prime I108",
+ "brand": "Amber",
+ "category": "books",
+ "price": 1933.03,
+ "list_price": 3648.47,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 6622,
+ "stock": 389,
+ "seller_id": "s009",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Amber Programming Guide Prime I108: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I108",
+  "weight_kg": 5.08,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "books",
+  "amber",
+  "prime"
+ ]
+}

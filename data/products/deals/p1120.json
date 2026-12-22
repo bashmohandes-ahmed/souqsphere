@@ -1,0 +1,29 @@
+{
+ "id": "p1120",
+ "sku": "SS-DEA-01120",
+ "name": "VoltEdge Clearance Kit Flex B319",
+ "brand": "VoltEdge",
+ "category": "deals",
+ "price": 1142.08,
+ "list_price": 1360.68,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 46652,
+ "stock": 548,
+ "seller_id": "s120",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "VoltEdge Clearance Kit Flex B319: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B319",
+  "weight_kg": 5.21,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "voltedge",
+  "flex"
+ ]
+}

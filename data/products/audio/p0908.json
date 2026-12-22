@@ -1,0 +1,29 @@
+{
+ "id": "p0908",
+ "sku": "SS-AUD-00908",
+ "name": "Pioneer Turntable Ultra X107",
+ "brand": "Pioneer",
+ "category": "audio",
+ "price": 52.57,
+ "list_price": 93.96,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 15152,
+ "stock": 389,
+ "seller_id": "s158",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Pioneer Turntable Ultra X107: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X107",
+  "weight_kg": 9.2,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "pioneer",
+  "ultra"
+ ]
+}

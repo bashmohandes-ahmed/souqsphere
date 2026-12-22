@@ -1,0 +1,29 @@
+{
+ "id": "p0784",
+ "sku": "SS-BAG-00784",
+ "name": "Horizon Crossbody Bag Classic D883",
+ "brand": "Horizon",
+ "category": "bags",
+ "price": 31.7,
+ "list_price": 56.2,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 33960,
+ "stock": 292,
+ "seller_id": "s034",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Horizon Crossbody Bag Classic D883: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D883",
+  "weight_kg": 3.59,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "horizon",
+  "classic"
+ ]
+}

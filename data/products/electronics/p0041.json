@@ -1,0 +1,29 @@
+{
+ "id": "p0041",
+ "sku": "SS-ELE-00041",
+ "name": "Atlas Smart Speaker Pro O140",
+ "brand": "Atlas",
+ "category": "electronics",
+ "price": 978.71,
+ "list_price": 1798.42,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 18697,
+ "stock": 433,
+ "seller_id": "s041",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Atlas Smart Speaker Pro O140: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O140",
+  "weight_kg": 12.57,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "atlas",
+  "pro"
+ ]
+}

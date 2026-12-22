@@ -1,0 +1,29 @@
+{
+ "id": "p1127",
+ "sku": "SS-BEA-01127",
+ "name": "Amber Face Mask Core I326",
+ "brand": "Amber",
+ "category": "beauty",
+ "price": 727.82,
+ "list_price": 1348.22,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 37602,
+ "stock": 682,
+ "seller_id": "s127",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Amber Face Mask Core I326: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I326",
+  "weight_kg": 2.73,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "amber",
+  "core"
+ ]
+}

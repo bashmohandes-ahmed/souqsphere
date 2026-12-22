@@ -1,0 +1,29 @@
+{
+ "id": "p0051",
+ "sku": "SS-AUT-00051",
+ "name": "TerraHome Car Vacuum Deluxe Y150",
+ "brand": "TerraHome",
+ "category": "automotive",
+ "price": 2201.87,
+ "list_price": 3957.6,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 10341,
+ "stock": 448,
+ "seller_id": "s051",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "TerraHome Car Vacuum Deluxe Y150: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y150",
+  "weight_kg": 15.02,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "terrahome",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0667",
+ "sku": "SS-CAM-00667",
+ "name": "Heritage Action Camera Core Q766",
+ "brand": "Heritage",
+ "category": "cameras",
+ "price": 1675.59,
+ "list_price": 2241.19,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 45916,
+ "stock": 633,
+ "seller_id": "s167",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Heritage Action Camera Core Q766: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q766",
+  "weight_kg": 1.8,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "heritage",
+  "core"
+ ]
+}

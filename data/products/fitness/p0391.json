@@ -1,0 +1,29 @@
+{
+ "id": "p0391",
+ "sku": "SS-FIT-00391",
+ "name": "Indigo Pull-Up Bar Deluxe A490",
+ "brand": "Indigo",
+ "category": "fitness",
+ "price": 1340.87,
+ "list_price": 2353.22,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 24721,
+ "stock": 689,
+ "seller_id": "s141",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Indigo Pull-Up Bar Deluxe A490: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A490",
+  "weight_kg": 10.93,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "indigo",
+  "deluxe"
+ ]
+}

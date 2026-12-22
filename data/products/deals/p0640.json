@@ -1,0 +1,29 @@
+{
+ "id": "p0640",
+ "sku": "SS-DEA-00640",
+ "name": "AeroSound Deal Bundle Flex P739",
+ "brand": "AeroSound",
+ "category": "deals",
+ "price": 961.57,
+ "list_price": 1490.79,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 2999,
+ "stock": 305,
+ "seller_id": "s140",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "AeroSound Deal Bundle Flex P739: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P739",
+  "weight_kg": 17.08,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "aerosound",
+  "flex"
+ ]
+}

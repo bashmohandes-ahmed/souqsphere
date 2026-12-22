@@ -1,0 +1,29 @@
+{
+ "id": "p0134",
+ "sku": "SS-BAB-00134",
+ "name": "Pioneer Baby Monitor Edge D233",
+ "brand": "Pioneer",
+ "category": "baby",
+ "price": 1475.93,
+ "list_price": 2558.26,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 7524,
+ "stock": 557,
+ "seller_id": "s134",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Pioneer Baby Monitor Edge D233: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D233",
+  "weight_kg": 4.12,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "pioneer",
+  "edge"
+ ]
+}

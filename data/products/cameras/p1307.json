@@ -1,0 +1,29 @@
+{
+ "id": "p1307",
+ "sku": "SS-CAM-01307",
+ "name": "Summit Drone 4K Core G506",
+ "brand": "Summit",
+ "category": "cameras",
+ "price": 437.18,
+ "list_price": 517.13,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 27264,
+ "stock": 505,
+ "seller_id": "s057",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Summit Drone 4K Core G506: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G506",
+  "weight_kg": 5.54,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "summit",
+  "core"
+ ]
+}

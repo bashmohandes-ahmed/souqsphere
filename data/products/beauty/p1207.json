@@ -1,0 +1,29 @@
+{
+ "id": "p1207",
+ "sku": "SS-BEA-01207",
+ "name": "TitanGear Vitamin C Serum Core K406",
+ "brand": "TitanGear",
+ "category": "beauty",
+ "price": 631.65,
+ "list_price": 939.94,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35888,
+ "stock": 184,
+ "seller_id": "s207",
+ "prime": false,
+ "emoji": "💄",
+ "description": "TitanGear Vitamin C Serum Core K406: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K406",
+  "weight_kg": 15.87,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "titangear",
+  "core"
+ ]
+}

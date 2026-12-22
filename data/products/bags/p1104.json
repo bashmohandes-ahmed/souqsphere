@@ -1,0 +1,29 @@
+{
+ "id": "p1104",
+ "sku": "SS-BAG-01104",
+ "name": "Lagoon Laptop Bag Classic L303",
+ "brand": "Lagoon",
+ "category": "bags",
+ "price": 1288.75,
+ "list_price": 2350.04,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 3382,
+ "stock": 113,
+ "seller_id": "s104",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Lagoon Laptop Bag Classic L303: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L303",
+  "weight_kg": 6.95,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "lagoon",
+  "classic"
+ ]
+}

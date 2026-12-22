@@ -1,0 +1,29 @@
+{
+ "id": "p0960",
+ "sku": "SS-DEA-00960",
+ "name": "GlowLab Value Combo Flex X159",
+ "brand": "GlowLab",
+ "category": "deals",
+ "price": 1164.42,
+ "list_price": 2011.21,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 13590,
+ "stock": 818,
+ "seller_id": "s210",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "GlowLab Value Combo Flex X159: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X159",
+  "weight_kg": 11.11,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "glowlab",
+  "flex"
+ ]
+}

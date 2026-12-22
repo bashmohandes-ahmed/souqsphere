@@ -1,0 +1,29 @@
+{
+ "id": "p0721",
+ "sku": "SS-ELE-00721",
+ "name": "Wave Power Bank Pro S820",
+ "brand": "Wave",
+ "category": "electronics",
+ "price": 2277.0,
+ "list_price": 3179.8,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 26508,
+ "stock": 443,
+ "seller_id": "s221",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Wave Power Bank Pro S820: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S820",
+  "weight_kg": 5.76,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "wave",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0984",
+ "sku": "SS-BAG-00984",
+ "name": "AeroSound Crossbody Bag Classic V183",
+ "brand": "AeroSound",
+ "category": "bags",
+ "price": 182.67,
+ "list_price": 287.02,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 29077,
+ "stock": 51,
+ "seller_id": "s234",
+ "prime": true,
+ "emoji": "👜",
+ "description": "AeroSound Crossbody Bag Classic V183: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V183",
+  "weight_kg": 2.43,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "aerosound",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0624",
+ "sku": "SS-BAG-00624",
+ "name": "Flora Travel Backpack Classic Z723",
+ "brand": "Flora",
+ "category": "bags",
+ "price": 1014.06,
+ "list_price": 1699.79,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 37492,
+ "stock": 835,
+ "seller_id": "s124",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Flora Travel Backpack Classic Z723: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z723",
+  "weight_kg": 3.5,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "bags",
+  "flora",
+  "classic"
+ ]
+}

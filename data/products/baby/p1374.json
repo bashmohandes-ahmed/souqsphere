@@ -1,0 +1,29 @@
+{
+ "id": "p1374",
+ "sku": "SS-BAB-01374",
+ "name": "Jade Play Mat Edge V573",
+ "brand": "Jade",
+ "category": "baby",
+ "price": 2106.04,
+ "list_price": 2592.2,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 18439,
+ "stock": 46,
+ "seller_id": "s124",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Jade Play Mat Edge V573: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V573",
+  "weight_kg": 2.99,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "jade",
+  "edge"
+ ]
+}

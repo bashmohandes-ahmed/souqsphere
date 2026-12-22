@@ -1,0 +1,29 @@
+{
+ "id": "p1481",
+ "sku": "SS-ELE-01481",
+ "name": "Echo Bluetooth Tracker Pro Y680",
+ "brand": "Echo",
+ "category": "electronics",
+ "price": 1657.37,
+ "list_price": 2670.08,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 45245,
+ "stock": 315,
+ "seller_id": "s231",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Echo Bluetooth Tracker Pro Y680: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y680",
+  "weight_kg": 8.05,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "echo",
+  "pro"
+ ]
+}

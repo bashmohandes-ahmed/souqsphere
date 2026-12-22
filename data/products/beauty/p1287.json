@@ -1,0 +1,29 @@
+{
+ "id": "p1287",
+ "sku": "SS-BEA-01287",
+ "name": "Cobalt Lipstick Set Core M486",
+ "brand": "Cobalt",
+ "category": "beauty",
+ "price": 1868.09,
+ "list_price": 2920.66,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 6971,
+ "stock": 444,
+ "seller_id": "s037",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Cobalt Lipstick Set Core M486: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M486",
+  "weight_kg": 9.67,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "cobalt",
+  "core"
+ ]
+}

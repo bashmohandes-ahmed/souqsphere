@@ -1,0 +1,29 @@
+{
+ "id": "p1211",
+ "sku": "SS-AUT-01211",
+ "name": "Haven Dash Cam Deluxe O410",
+ "brand": "Haven",
+ "category": "automotive",
+ "price": 505.41,
+ "list_price": 729.36,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 44915,
+ "stock": 783,
+ "seller_id": "s211",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Haven Dash Cam Deluxe O410: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O410",
+  "weight_kg": 5.47,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "haven",
+  "deluxe"
+ ]
+}

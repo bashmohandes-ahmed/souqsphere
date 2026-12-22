@@ -1,0 +1,29 @@
+{
+ "id": "p0606",
+ "sku": "SS-FAS-00606",
+ "name": "Velvet Denim Jacket Grand H705",
+ "brand": "Velvet",
+ "category": "fashion",
+ "price": 2059.98,
+ "list_price": 3460.36,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 24507,
+ "stock": 840,
+ "seller_id": "s106",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Velvet Denim Jacket Grand H705: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H705",
+  "weight_kg": 1.11,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "velvet",
+  "grand"
+ ]
+}

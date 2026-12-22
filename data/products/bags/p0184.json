@@ -1,0 +1,29 @@
+{
+ "id": "p0184",
+ "sku": "SS-BAG-00184",
+ "name": "Vapor Crossbody Bag Classic B283",
+ "brand": "Vapor",
+ "category": "bags",
+ "price": 989.06,
+ "list_price": 1260.84,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 24158,
+ "stock": 688,
+ "seller_id": "s184",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Vapor Crossbody Bag Classic B283: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B283",
+  "weight_kg": 13.51,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "vapor",
+  "classic"
+ ]
+}

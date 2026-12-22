@@ -1,0 +1,29 @@
+{
+ "id": "p0287",
+ "sku": "SS-BEA-00287",
+ "name": "Quantum Lipstick Set Core A386",
+ "brand": "Quantum",
+ "category": "beauty",
+ "price": 1538.44,
+ "list_price": 2184.12,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 3762,
+ "stock": 76,
+ "seller_id": "s037",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Quantum Lipstick Set Core A386: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A386",
+  "weight_kg": 12.11,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "quantum",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1440",
+ "sku": "SS-DEA-01440",
+ "name": "OrbitX Deal Bundle Flex J639",
+ "brand": "OrbitX",
+ "category": "deals",
+ "price": 1171.07,
+ "list_price": 1636.7,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 20779,
+ "stock": 279,
+ "seller_id": "s190",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "OrbitX Deal Bundle Flex J639: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J639",
+  "weight_kg": 6.94,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "orbitx",
+  "flex"
+ ]
+}

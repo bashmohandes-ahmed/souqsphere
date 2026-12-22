@@ -1,0 +1,29 @@
+{
+ "id": "p0291",
+ "sku": "SS-AUT-00291",
+ "name": "Wave Seat Cover Deluxe E390",
+ "brand": "Wave",
+ "category": "automotive",
+ "price": 2371.37,
+ "list_price": 3239.79,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 37615,
+ "stock": 140,
+ "seller_id": "s041",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Wave Seat Cover Deluxe E390: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E390",
+  "weight_kg": 9.58,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "wave",
+  "deluxe"
+ ]
+}

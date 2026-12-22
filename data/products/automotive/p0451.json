@@ -1,0 +1,29 @@
+{
+ "id": "p0451",
+ "sku": "SS-AUT-00451",
+ "name": "Yield Car Vacuum Deluxe I550",
+ "brand": "Yield",
+ "category": "automotive",
+ "price": 860.6,
+ "list_price": 1477.33,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 22829,
+ "stock": 487,
+ "seller_id": "s201",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Yield Car Vacuum Deluxe I550: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I550",
+  "weight_kg": 1.85,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "yield",
+  "deluxe"
+ ]
+}

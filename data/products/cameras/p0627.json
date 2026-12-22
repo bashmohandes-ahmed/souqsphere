@@ -1,0 +1,29 @@
+{
+ "id": "p0627",
+ "sku": "SS-CAM-00627",
+ "name": "Alpine Mirrorless Camera Core C726",
+ "brand": "Alpine",
+ "category": "cameras",
+ "price": 1179.12,
+ "list_price": 1980.66,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 36639,
+ "stock": 781,
+ "seller_id": "s127",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Alpine Mirrorless Camera Core C726: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C726",
+  "weight_kg": 16.44,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "alpine",
+  "core"
+ ]
+}

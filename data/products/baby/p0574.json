@@ -1,0 +1,29 @@
+{
+ "id": "p0574",
+ "sku": "SS-BAB-00574",
+ "name": "Zephyr Play Mat Edge B673",
+ "brand": "Zephyr",
+ "category": "baby",
+ "price": 2421.94,
+ "list_price": 4364.02,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 24822,
+ "stock": 359,
+ "seller_id": "s074",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Zephyr Play Mat Edge B673: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B673",
+  "weight_kg": 9.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "zephyr",
+  "edge"
+ ]
+}

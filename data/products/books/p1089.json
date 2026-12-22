@@ -1,0 +1,29 @@
+{
+ "id": "p1089",
+ "sku": "SS-BOO-01089",
+ "name": "Sierra Cookbook Prime W288",
+ "brand": "Sierra",
+ "category": "books",
+ "price": 322.26,
+ "list_price": 527.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 8948,
+ "stock": 113,
+ "seller_id": "s089",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Sierra Cookbook Prime W288: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W288",
+  "weight_kg": 15.34,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "books",
+  "sierra",
+  "prime"
+ ]
+}

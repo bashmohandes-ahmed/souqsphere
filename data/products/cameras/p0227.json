@@ -1,0 +1,29 @@
+{
+ "id": "p0227",
+ "sku": "SS-CAM-00227",
+ "name": "SilkRoad Mirrorless Camera Core S326",
+ "brand": "SilkRoad",
+ "category": "cameras",
+ "price": 1333.26,
+ "list_price": 1660.7,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43784,
+ "stock": 825,
+ "seller_id": "s227",
+ "prime": true,
+ "emoji": "📷",
+ "description": "SilkRoad Mirrorless Camera Core S326: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S326",
+  "weight_kg": 6.44,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "silkroad",
+  "core"
+ ]
+}

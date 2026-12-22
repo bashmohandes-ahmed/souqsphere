@@ -1,0 +1,29 @@
+{
+ "id": "p1361",
+ "sku": "SS-ELE-01361",
+ "name": "Everest Charging Dock Pro I560",
+ "brand": "Everest",
+ "category": "electronics",
+ "price": 852.85,
+ "list_price": 1026.35,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 34599,
+ "stock": 324,
+ "seller_id": "s111",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Everest Charging Dock Pro I560: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I560",
+  "weight_kg": 6.94,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "everest",
+  "pro"
+ ]
+}

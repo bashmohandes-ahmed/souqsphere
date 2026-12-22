@@ -1,0 +1,29 @@
+{
+ "id": "p0361",
+ "sku": "SS-ELE-00361",
+ "name": "Summit Charging Dock Pro W460",
+ "brand": "Summit",
+ "category": "electronics",
+ "price": 770.17,
+ "list_price": 1074.08,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 46111,
+ "stock": 788,
+ "seller_id": "s111",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Summit Charging Dock Pro W460: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W460",
+  "weight_kg": 5.67,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "summit",
+  "pro"
+ ]
+}

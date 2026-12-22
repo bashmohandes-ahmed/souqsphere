@@ -1,0 +1,29 @@
+{
+ "id": "p0731",
+ "sku": "SS-AUT-00731",
+ "name": "BluePeak Jump Starter Deluxe C830",
+ "brand": "BluePeak",
+ "category": "automotive",
+ "price": 635.33,
+ "list_price": 729.0,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 37181,
+ "stock": 872,
+ "seller_id": "s231",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "BluePeak Jump Starter Deluxe C830: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C830",
+  "weight_kg": 1.07,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "bluepeak",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0120",
+ "sku": "SS-DEA-00120",
+ "name": "Delta Clearance Kit Flex P219",
+ "brand": "Delta",
+ "category": "deals",
+ "price": 791.97,
+ "list_price": 1331.66,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 45233,
+ "stock": 189,
+ "seller_id": "s120",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Delta Clearance Kit Flex P219: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P219",
+  "weight_kg": 3.53,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "delta",
+  "flex"
+ ]
+}

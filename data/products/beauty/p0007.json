@@ -1,0 +1,29 @@
+{
+ "id": "p0007",
+ "sku": "SS-BEA-00007",
+ "name": "Haven Vitamin C Serum Core G106",
+ "brand": "Haven",
+ "category": "beauty",
+ "price": 316.31,
+ "list_price": 580.1,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 19216,
+ "stock": 849,
+ "seller_id": "s007",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Haven Vitamin C Serum Core G106: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G106",
+  "weight_kg": 11.35,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "haven",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0614",
+ "sku": "SS-BAB-00614",
+ "name": "Vapor Baby Stroller Edge P713",
+ "brand": "Vapor",
+ "category": "baby",
+ "price": 566.42,
+ "list_price": 694.27,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 33641,
+ "stock": 20,
+ "seller_id": "s114",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Vapor Baby Stroller Edge P713: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P713",
+  "weight_kg": 15.58,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "vapor",
+  "edge"
+ ]
+}

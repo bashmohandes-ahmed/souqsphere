@@ -1,0 +1,29 @@
+{
+ "id": "p0326",
+ "sku": "SS-FAS-00326",
+ "name": "Pulse Leather Belt Grand N425",
+ "brand": "Pulse",
+ "category": "fashion",
+ "price": 1300.21,
+ "list_price": 1529.83,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 9163,
+ "stock": 335,
+ "seller_id": "s076",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Pulse Leather Belt Grand N425: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N425",
+  "weight_kg": 16.77,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "pulse",
+  "grand"
+ ]
+}

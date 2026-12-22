@@ -1,0 +1,29 @@
+{
+ "id": "p0927",
+ "sku": "SS-BEA-00927",
+ "name": "Vertex Face Mask Core Q126",
+ "brand": "Vertex",
+ "category": "beauty",
+ "price": 1024.02,
+ "list_price": 1918.49,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 27072,
+ "stock": 227,
+ "seller_id": "s177",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Vertex Face Mask Core Q126: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q126",
+  "weight_kg": 13.39,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "vertex",
+  "core"
+ ]
+}

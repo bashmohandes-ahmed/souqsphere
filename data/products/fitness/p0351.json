@@ -1,0 +1,29 @@
+{
+ "id": "p0351",
+ "sku": "SS-FIT-00351",
+ "name": "Haven Foam Roller Deluxe M450",
+ "brand": "Haven",
+ "category": "fitness",
+ "price": 2298.57,
+ "list_price": 4361.76,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 32468,
+ "stock": 190,
+ "seller_id": "s101",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Haven Foam Roller Deluxe M450: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M450",
+  "weight_kg": 16.87,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "haven",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0891",
+ "sku": "SS-AUT-00891",
+ "name": "Mirage Seat Cover Deluxe G990",
+ "brand": "Mirage",
+ "category": "automotive",
+ "price": 820.11,
+ "list_price": 1347.53,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44150,
+ "stock": 749,
+ "seller_id": "s141",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Mirage Seat Cover Deluxe G990: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G990",
+  "weight_kg": 17.95,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "mirage",
+  "deluxe"
+ ]
+}

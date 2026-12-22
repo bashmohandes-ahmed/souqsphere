@@ -1,0 +1,29 @@
+{
+ "id": "p0046",
+ "sku": "SS-FAS-00046",
+ "name": "Birch Summer Dress Grand T145",
+ "brand": "Birch",
+ "category": "fashion",
+ "price": 1012.01,
+ "list_price": 1872.58,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 37943,
+ "stock": 608,
+ "seller_id": "s046",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Birch Summer Dress Grand T145: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T145",
+  "weight_kg": 0.81,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "birch",
+  "grand"
+ ]
+}

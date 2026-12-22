@@ -1,0 +1,29 @@
+{
+ "id": "p0547",
+ "sku": "SS-CAM-00547",
+ "name": "Mirage Tripod Core A646",
+ "brand": "Mirage",
+ "category": "cameras",
+ "price": 959.52,
+ "list_price": 1355.48,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 12268,
+ "stock": 281,
+ "seller_id": "s047",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Mirage Tripod Core A646: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A646",
+  "weight_kg": 5.11,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "mirage",
+  "core"
+ ]
+}

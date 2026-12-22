@@ -1,0 +1,29 @@
+{
+ "id": "p0491",
+ "sku": "SS-AUT-00491",
+ "name": "Unity Seat Cover Deluxe W590",
+ "brand": "Unity",
+ "category": "automotive",
+ "price": 1888.55,
+ "list_price": 2672.01,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 6240,
+ "stock": 1,
+ "seller_id": "s241",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Unity Seat Cover Deluxe W590: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W590",
+  "weight_kg": 3.92,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "unity",
+  "deluxe"
+ ]
+}

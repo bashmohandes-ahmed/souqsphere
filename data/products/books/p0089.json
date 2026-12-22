@@ -1,0 +1,29 @@
+{
+ "id": "p0089",
+ "sku": "SS-BOO-00089",
+ "name": "TitanGear Cookbook Prime K188",
+ "brand": "TitanGear",
+ "category": "books",
+ "price": 682.65,
+ "list_price": 902.29,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 9071,
+ "stock": 154,
+ "seller_id": "s089",
+ "prime": true,
+ "emoji": "📚",
+ "description": "TitanGear Cookbook Prime K188: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K188",
+  "weight_kg": 4.24,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "titangear",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0531",
+ "sku": "SS-AUT-00531",
+ "name": "CraftHouse Jump Starter Deluxe K630",
+ "brand": "CraftHouse",
+ "category": "automotive",
+ "price": 2242.83,
+ "list_price": 3345.84,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 24414,
+ "stock": 469,
+ "seller_id": "s031",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "CraftHouse Jump Starter Deluxe K630: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K630",
+  "weight_kg": 17.54,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "crafthouse",
+  "deluxe"
+ ]
+}

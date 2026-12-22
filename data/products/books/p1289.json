@@ -1,0 +1,29 @@
+{
+ "id": "p1289",
+ "sku": "SS-BOO-01289",
+ "name": "Quest Cookbook Prime O488",
+ "brand": "Quest",
+ "category": "books",
+ "price": 2171.74,
+ "list_price": 4063.18,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 31900,
+ "stock": 310,
+ "seller_id": "s039",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Quest Cookbook Prime O488: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O488",
+  "weight_kg": 11.17,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "quest",
+  "prime"
+ ]
+}

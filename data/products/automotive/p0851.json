@@ -1,0 +1,29 @@
+{
+ "id": "p0851",
+ "sku": "SS-AUT-00851",
+ "name": "EchoWave Car Vacuum Deluxe S950",
+ "brand": "EchoWave",
+ "category": "automotive",
+ "price": 500.61,
+ "list_price": 903.3,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 14275,
+ "stock": 115,
+ "seller_id": "s101",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "EchoWave Car Vacuum Deluxe S950: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S950",
+  "weight_kg": 4.32,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "echowave",
+  "deluxe"
+ ]
+}

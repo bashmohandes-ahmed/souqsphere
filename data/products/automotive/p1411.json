@@ -1,0 +1,29 @@
+{
+ "id": "p1411",
+ "sku": "SS-AUT-01411",
+ "name": "Kite Dash Cam Deluxe G610",
+ "brand": "Kite",
+ "category": "automotive",
+ "price": 348.35,
+ "list_price": 378.82,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 38310,
+ "stock": 446,
+ "seller_id": "s161",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "Kite Dash Cam Deluxe G610: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G610",
+  "weight_kg": 9.28,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "kite",
+  "deluxe"
+ ]
+}

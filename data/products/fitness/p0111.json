@@ -1,0 +1,29 @@
+{
+ "id": "p0111",
+ "sku": "SS-FIT-00111",
+ "name": "Alpine Kettlebell Deluxe G210",
+ "brand": "Alpine",
+ "category": "fitness",
+ "price": 1936.95,
+ "list_price": 2799.17,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 38831,
+ "stock": 274,
+ "seller_id": "s111",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Alpine Kettlebell Deluxe G210: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G210",
+  "weight_kg": 5.87,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "alpine",
+  "deluxe"
+ ]
+}

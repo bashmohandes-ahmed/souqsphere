@@ -1,0 +1,29 @@
+{
+ "id": "p0809",
+ "sku": "SS-BOO-00809",
+ "name": "Kite Programming Guide Prime C908",
+ "brand": "Kite",
+ "category": "books",
+ "price": 1880.97,
+ "list_price": 2558.71,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 29541,
+ "stock": 184,
+ "seller_id": "s059",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Kite Programming Guide Prime C908: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C908",
+  "weight_kg": 10.33,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "kite",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0489",
+ "sku": "SS-BOO-00489",
+ "name": "Granite Cookbook Prime U588",
+ "brand": "Granite",
+ "category": "books",
+ "price": 2185.81,
+ "list_price": 3923.76,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 23624,
+ "stock": 256,
+ "seller_id": "s239",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Granite Cookbook Prime U588: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U588",
+  "weight_kg": 1.58,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "books",
+  "granite",
+  "prime"
+ ]
+}

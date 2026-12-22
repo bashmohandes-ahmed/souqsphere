@@ -1,0 +1,29 @@
+{
+ "id": "p0588",
+ "sku": "SS-AUD-00588",
+ "name": "Lagoon Amplifier Ultra P687",
+ "brand": "Lagoon",
+ "category": "audio",
+ "price": 246.17,
+ "list_price": 398.28,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27134,
+ "stock": 774,
+ "seller_id": "s088",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Lagoon Amplifier Ultra P687: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P687",
+  "weight_kg": 10.66,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "lagoon",
+  "ultra"
+ ]
+}

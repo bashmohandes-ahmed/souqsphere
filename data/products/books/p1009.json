@@ -1,0 +1,29 @@
+{
+ "id": "p1009",
+ "sku": "SS-BOO-01009",
+ "name": "FlexFit Programming Guide Prime U208",
+ "brand": "FlexFit",
+ "category": "books",
+ "price": 474.43,
+ "list_price": 653.25,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 27346,
+ "stock": 157,
+ "seller_id": "s009",
+ "prime": false,
+ "emoji": "📚",
+ "description": "FlexFit Programming Guide Prime U208: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U208",
+  "weight_kg": 5.26,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "flexfit",
+  "prime"
+ ]
+}

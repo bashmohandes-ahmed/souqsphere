@@ -1,0 +1,29 @@
+{
+ "id": "p0734",
+ "sku": "SS-BAB-00734",
+ "name": "Birch Baby Monitor Edge F833",
+ "brand": "Birch",
+ "category": "baby",
+ "price": 895.7,
+ "list_price": 1451.57,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 18689,
+ "stock": 634,
+ "seller_id": "s234",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Birch Baby Monitor Edge F833: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F833",
+  "weight_kg": 1.35,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "birch",
+  "edge"
+ ]
+}

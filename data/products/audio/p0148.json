@@ -1,0 +1,29 @@
+{
+ "id": "p0148",
+ "sku": "SS-AUD-00148",
+ "name": "Breeze Microphone Ultra R247",
+ "brand": "Breeze",
+ "category": "audio",
+ "price": 1213.87,
+ "list_price": 1304.35,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 15685,
+ "stock": 726,
+ "seller_id": "s148",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Breeze Microphone Ultra R247: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R247",
+  "weight_kg": 2.93,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "breeze",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1081",
+ "sku": "SS-ELE-01081",
+ "name": "Walnut Bluetooth Tracker Pro O280",
+ "brand": "Walnut",
+ "category": "electronics",
+ "price": 1676.33,
+ "list_price": 1821.58,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 18684,
+ "stock": 214,
+ "seller_id": "s081",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Walnut Bluetooth Tracker Pro O280: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O280",
+  "weight_kg": 7.88,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "walnut",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0824",
+ "sku": "SS-BAG-00824",
+ "name": "Dune Travel Backpack Classic R923",
+ "brand": "Dune",
+ "category": "bags",
+ "price": 1656.08,
+ "list_price": 3062.71,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 5250,
+ "stock": 215,
+ "seller_id": "s074",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Dune Travel Backpack Classic R923: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R923",
+  "weight_kg": 3.09,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "dune",
+  "classic"
+ ]
+}

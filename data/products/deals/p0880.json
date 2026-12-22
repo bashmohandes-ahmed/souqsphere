@@ -1,0 +1,29 @@
+{
+ "id": "p0880",
+ "sku": "SS-DEA-00880",
+ "name": "Ridge Flash Sale Pack Flex V979",
+ "brand": "Ridge",
+ "category": "deals",
+ "price": 1121.06,
+ "list_price": 1555.5,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 18646,
+ "stock": 610,
+ "seller_id": "s130",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Ridge Flash Sale Pack Flex V979: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V979",
+  "weight_kg": 0.39,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "ridge",
+  "flex"
+ ]
+}

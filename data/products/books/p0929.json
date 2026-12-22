@@ -1,0 +1,29 @@
+{
+ "id": "p0929",
+ "sku": "SS-BOO-00929",
+ "name": "Quartz Novel Collection Prime S128",
+ "brand": "Quartz",
+ "category": "books",
+ "price": 1720.53,
+ "list_price": 3074.17,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 28023,
+ "stock": 414,
+ "seller_id": "s179",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Quartz Novel Collection Prime S128: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S128",
+  "weight_kg": 13.99,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "quartz",
+  "prime"
+ ]
+}

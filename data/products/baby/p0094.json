@@ -1,0 +1,29 @@
+{
+ "id": "p0094",
+ "sku": "SS-BAB-00094",
+ "name": "Tundra Bottle Warmer Edge P193",
+ "brand": "Tundra",
+ "category": "baby",
+ "price": 555.02,
+ "list_price": 686.29,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 1905,
+ "stock": 398,
+ "seller_id": "s094",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Tundra Bottle Warmer Edge P193: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P193",
+  "weight_kg": 6.12,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "tundra",
+  "edge"
+ ]
+}

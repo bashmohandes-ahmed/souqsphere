@@ -1,0 +1,29 @@
+{
+ "id": "p0334",
+ "sku": "SS-BAB-00334",
+ "name": "NordicStyle Baby Monitor Edge V433",
+ "brand": "NordicStyle",
+ "category": "baby",
+ "price": 1049.43,
+ "list_price": 1470.27,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32890,
+ "stock": 793,
+ "seller_id": "s084",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "NordicStyle Baby Monitor Edge V433: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V433",
+  "weight_kg": 11.05,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "nordicstyle",
+  "edge"
+ ]
+}

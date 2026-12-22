@@ -1,0 +1,29 @@
+{
+ "id": "p1047",
+ "sku": "SS-BEA-01047",
+ "name": "CraftHouse Hair Dryer Core G246",
+ "brand": "CraftHouse",
+ "category": "beauty",
+ "price": 665.07,
+ "list_price": 947.38,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 13154,
+ "stock": 624,
+ "seller_id": "s047",
+ "prime": true,
+ "emoji": "💄",
+ "description": "CraftHouse Hair Dryer Core G246: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G246",
+  "weight_kg": 7.13,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "crafthouse",
+  "core"
+ ]
+}

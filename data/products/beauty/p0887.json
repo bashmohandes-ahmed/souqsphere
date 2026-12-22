@@ -1,0 +1,29 @@
+{
+ "id": "p0887",
+ "sku": "SS-BEA-00887",
+ "name": "Zenith Lipstick Set Core C986",
+ "brand": "Zenith",
+ "category": "beauty",
+ "price": 242.83,
+ "list_price": 387.54,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 37770,
+ "stock": 390,
+ "seller_id": "s137",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Zenith Lipstick Set Core C986: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C986",
+  "weight_kg": 1.5,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "beauty",
+  "zenith",
+  "core"
+ ]
+}

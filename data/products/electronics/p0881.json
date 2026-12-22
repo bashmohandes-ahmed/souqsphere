@@ -1,0 +1,29 @@
+{
+ "id": "p0881",
+ "sku": "SS-ELE-00881",
+ "name": "Yield Bluetooth Tracker Pro W980",
+ "brand": "Yield",
+ "category": "electronics",
+ "price": 341.9,
+ "list_price": 617.74,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 14544,
+ "stock": 219,
+ "seller_id": "s131",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Yield Bluetooth Tracker Pro W980: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W980",
+  "weight_kg": 15.42,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "yield",
+  "pro"
+ ]
+}

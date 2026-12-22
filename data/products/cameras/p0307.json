@@ -1,0 +1,29 @@
+{
+ "id": "p0307",
+ "sku": "SS-CAM-00307",
+ "name": "Walnut Drone 4K Core U406",
+ "brand": "Walnut",
+ "category": "cameras",
+ "price": 1335.49,
+ "list_price": 1972.77,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 38056,
+ "stock": 157,
+ "seller_id": "s057",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Walnut Drone 4K Core U406: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U406",
+  "weight_kg": 3.16,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "walnut",
+  "core"
+ ]
+}

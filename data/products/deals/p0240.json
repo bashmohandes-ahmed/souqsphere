@@ -1,0 +1,29 @@
+{
+ "id": "p0240",
+ "sku": "SS-DEA-00240",
+ "name": "Pulse Deal Bundle Flex F339",
+ "brand": "Pulse",
+ "category": "deals",
+ "price": 924.63,
+ "list_price": 1196.49,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 5920,
+ "stock": 629,
+ "seller_id": "s240",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Pulse Deal Bundle Flex F339: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F339",
+  "weight_kg": 10.73,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "pulse",
+  "flex"
+ ]
+}

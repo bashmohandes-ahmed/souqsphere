@@ -1,0 +1,29 @@
+{
+ "id": "p0014",
+ "sku": "SS-BAB-00014",
+ "name": "GlowLab Baby Stroller Edge N113",
+ "brand": "GlowLab",
+ "category": "baby",
+ "price": 791.73,
+ "list_price": 1011.5,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 37173,
+ "stock": 897,
+ "seller_id": "s014",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "GlowLab Baby Stroller Edge N113: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N113",
+  "weight_kg": 12.95,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "glowlab",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0868",
+ "sku": "SS-AUD-00868",
+ "name": "Tundra Bookshelf Speakers Ultra J967",
+ "brand": "Tundra",
+ "category": "audio",
+ "price": 1754.07,
+ "list_price": 2223.37,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 39714,
+ "stock": 735,
+ "seller_id": "s118",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Tundra Bookshelf Speakers Ultra J967: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J967",
+  "weight_kg": 1.37,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "tundra",
+  "ultra"
+ ]
+}

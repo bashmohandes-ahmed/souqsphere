@@ -1,0 +1,29 @@
+{
+ "id": "p0371",
+ "sku": "SS-AUT-00371",
+ "name": "Zenith Tire Inflator Deluxe G470",
+ "brand": "Zenith",
+ "category": "automotive",
+ "price": 548.44,
+ "list_price": 609.91,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 45903,
+ "stock": 65,
+ "seller_id": "s121",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Zenith Tire Inflator Deluxe G470: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G470",
+  "weight_kg": 9.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "zenith",
+  "deluxe"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0534",
+ "sku": "SS-BAB-00534",
+ "name": "Aroma Baby Monitor Edge N633",
+ "brand": "Aroma",
+ "category": "baby",
+ "price": 2314.55,
+ "list_price": 3203.36,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 21384,
+ "stock": 325,
+ "seller_id": "s034",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Aroma Baby Monitor Edge N633: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N633",
+  "weight_kg": 8.2,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "aroma",
+  "edge"
+ ]
+}

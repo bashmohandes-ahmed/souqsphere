@@ -1,0 +1,29 @@
+{
+ "id": "p0920",
+ "sku": "SS-DEA-00920",
+ "name": "Nomad Clearance Kit Flex J119",
+ "brand": "Nomad",
+ "category": "deals",
+ "price": 1334.2,
+ "list_price": 2216.81,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 9539,
+ "stock": 744,
+ "seller_id": "s170",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Nomad Clearance Kit Flex J119: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J119",
+  "weight_kg": 0.63,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "deals",
+  "nomad",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0707",
+ "sku": "SS-CAM-00707",
+ "name": "Echo Drone 4K Core E806",
+ "brand": "Echo",
+ "category": "cameras",
+ "price": 2330.36,
+ "list_price": 3666.28,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 32151,
+ "stock": 808,
+ "seller_id": "s207",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Echo Drone 4K Core E806: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E806",
+  "weight_kg": 10.35,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "echo",
+  "core"
+ ]
+}

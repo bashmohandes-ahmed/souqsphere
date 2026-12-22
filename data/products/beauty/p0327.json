@@ -1,0 +1,29 @@
+{
+ "id": "p0327",
+ "sku": "SS-BEA-00327",
+ "name": "Quartz Face Mask Core O426",
+ "brand": "Quartz",
+ "category": "beauty",
+ "price": 799.41,
+ "list_price": 1106.39,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 19613,
+ "stock": 607,
+ "seller_id": "s077",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Quartz Face Mask Core O426: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O426",
+  "weight_kg": 6.12,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "quartz",
+  "core"
+ ]
+}

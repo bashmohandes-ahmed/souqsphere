@@ -1,0 +1,29 @@
+{
+ "id": "p0241",
+ "sku": "SS-ELE-00241",
+ "name": "Quartz Smart Speaker Pro G340",
+ "brand": "Quartz",
+ "category": "electronics",
+ "price": 963.89,
+ "list_price": 1487.55,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 2691,
+ "stock": 460,
+ "seller_id": "s241",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Quartz Smart Speaker Pro G340: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G340",
+  "weight_kg": 16.37,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "quartz",
+  "pro"
+ ]
+}

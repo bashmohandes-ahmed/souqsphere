@@ -1,0 +1,29 @@
+{
+ "id": "p0788",
+ "sku": "SS-AUD-00788",
+ "name": "GlowLab Amplifier Ultra H887",
+ "brand": "GlowLab",
+ "category": "audio",
+ "price": 176.12,
+ "list_price": 198.42,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 36645,
+ "stock": 596,
+ "seller_id": "s038",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "GlowLab Amplifier Ultra H887: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H887",
+  "weight_kg": 6.33,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "glowlab",
+  "ultra"
+ ]
+}

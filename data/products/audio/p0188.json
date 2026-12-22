@@ -1,0 +1,29 @@
+{
+ "id": "p0188",
+ "sku": "SS-AUD-00188",
+ "name": "MotionLab Amplifier Ultra F287",
+ "brand": "MotionLab",
+ "category": "audio",
+ "price": 353.6,
+ "list_price": 655.69,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 32287,
+ "stock": 118,
+ "seller_id": "s188",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "MotionLab Amplifier Ultra F287: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F287",
+  "weight_kg": 1.84,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "motionlab",
+  "ultra"
+ ]
+}

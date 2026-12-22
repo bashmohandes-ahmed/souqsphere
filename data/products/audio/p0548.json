@@ -1,0 +1,29 @@
+{
+ "id": "p0548",
+ "sku": "SS-AUD-00548",
+ "name": "Prism Microphone Ultra B647",
+ "brand": "Prism",
+ "category": "audio",
+ "price": 2208.26,
+ "list_price": 2383.71,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 16110,
+ "stock": 662,
+ "seller_id": "s048",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Prism Microphone Ultra B647: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B647",
+  "weight_kg": 5.38,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "prism",
+  "ultra"
+ ]
+}

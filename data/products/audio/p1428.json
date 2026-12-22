@@ -1,0 +1,29 @@
+{
+ "id": "p1428",
+ "sku": "SS-AUD-01428",
+ "name": "PureLeaf Noise-Cancelling Headphones Ultra X627",
+ "brand": "PureLeaf",
+ "category": "audio",
+ "price": 168.04,
+ "list_price": 197.07,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 12431,
+ "stock": 196,
+ "seller_id": "s178",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "PureLeaf Noise-Cancelling Headphones Ultra X627: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X627",
+  "weight_kg": 9.63,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "pureleaf",
+  "ultra"
+ ]
+}

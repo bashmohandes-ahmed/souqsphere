@@ -1,0 +1,29 @@
+{
+ "id": "p1384",
+ "sku": "SS-BAG-01384",
+ "name": "Tundra Crossbody Bag Classic F583",
+ "brand": "Tundra",
+ "category": "bags",
+ "price": 1920.3,
+ "list_price": 3154.05,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 30326,
+ "stock": 379,
+ "seller_id": "s134",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Tundra Crossbody Bag Classic F583: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F583",
+  "weight_kg": 16.86,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "tundra",
+  "classic"
+ ]
+}

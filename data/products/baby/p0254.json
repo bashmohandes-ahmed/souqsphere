@@ -1,0 +1,29 @@
+{
+ "id": "p0254",
+ "sku": "SS-BAB-00254",
+ "name": "Vista Diaper Bag Edge T353",
+ "brand": "Vista",
+ "category": "baby",
+ "price": 2087.79,
+ "list_price": 3760.38,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 22073,
+ "stock": 897,
+ "seller_id": "s004",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Vista Diaper Bag Edge T353: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T353",
+  "weight_kg": 13.82,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "vista",
+  "edge"
+ ]
+}

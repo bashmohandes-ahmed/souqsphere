@@ -1,0 +1,29 @@
+{
+ "id": "p1068",
+ "sku": "SS-AUD-01068",
+ "name": "Raven Bookshelf Speakers Ultra B267",
+ "brand": "Raven",
+ "category": "audio",
+ "price": 1540.37,
+ "list_price": 1700.02,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 22111,
+ "stock": 830,
+ "seller_id": "s068",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Raven Bookshelf Speakers Ultra B267: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B267",
+  "weight_kg": 15.06,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "raven",
+  "ultra"
+ ]
+}

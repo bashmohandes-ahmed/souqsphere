@@ -1,0 +1,29 @@
+{
+ "id": "p1200",
+ "sku": "SS-DEA-01200",
+ "name": "Vista Mega Pack Flex D399",
+ "brand": "Vista",
+ "category": "deals",
+ "price": 1222.96,
+ "list_price": 2002.27,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32556,
+ "stock": 514,
+ "seller_id": "s200",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "Vista Mega Pack Flex D399: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D399",
+  "weight_kg": 14.63,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "vista",
+  "flex"
+ ]
+}

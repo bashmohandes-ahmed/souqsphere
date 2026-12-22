@@ -1,0 +1,29 @@
+{
+ "id": "p1214",
+ "sku": "SS-BAB-01214",
+ "name": "Horizon Baby Stroller Edge R413",
+ "brand": "Horizon",
+ "category": "baby",
+ "price": 1017.22,
+ "list_price": 1166.27,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 16097,
+ "stock": 816,
+ "seller_id": "s214",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "Horizon Baby Stroller Edge R413: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R413",
+  "weight_kg": 14.91,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "horizon",
+  "edge"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0886",
+ "sku": "SS-FAS-00886",
+ "name": "UrbanNest Cotton Hoodie Grand B985",
+ "brand": "UrbanNest",
+ "category": "fashion",
+ "price": 1208.43,
+ "list_price": 1770.39,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 46064,
+ "stock": 590,
+ "seller_id": "s136",
+ "prime": false,
+ "emoji": "👗",
+ "description": "UrbanNest Cotton Hoodie Grand B985: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B985",
+  "weight_kg": 14.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "urbannest",
+  "grand"
+ ]
+}

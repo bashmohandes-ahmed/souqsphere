@@ -1,0 +1,29 @@
+{
+ "id": "p1406",
+ "sku": "SS-FAS-01406",
+ "name": "Nebula Denim Jacket Grand B605",
+ "brand": "Nebula",
+ "category": "fashion",
+ "price": 1880.39,
+ "list_price": 2347.0,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 43238,
+ "stock": 638,
+ "seller_id": "s156",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Nebula Denim Jacket Grand B605: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B605",
+  "weight_kg": 0.29,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "nebula",
+  "grand"
+ ]
+}

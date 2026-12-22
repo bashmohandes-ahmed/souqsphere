@@ -1,0 +1,29 @@
+{
+ "id": "p1393",
+ "sku": "SS-ART-01393",
+ "name": "Summit Acrylic Paints Neo O592",
+ "brand": "Summit",
+ "category": "arts",
+ "price": 635.78,
+ "list_price": 970.26,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 27994,
+ "stock": 656,
+ "seller_id": "s143",
+ "prime": false,
+ "emoji": "🎨",
+ "description": "Summit Acrylic Paints Neo O592: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O592",
+  "weight_kg": 12.15,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "arts",
+  "summit",
+  "neo"
+ ]
+}

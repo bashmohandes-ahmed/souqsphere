@@ -1,0 +1,29 @@
+{
+ "id": "p0214",
+ "sku": "SS-BAB-00214",
+ "name": "Frost Baby Stroller Edge F313",
+ "brand": "Frost",
+ "category": "baby",
+ "price": 390.89,
+ "list_price": 570.65,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 22948,
+ "stock": 865,
+ "seller_id": "s214",
+ "prime": false,
+ "emoji": "🍼",
+ "description": "Frost Baby Stroller Edge F313: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F313",
+  "weight_kg": 10.06,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "baby",
+  "frost",
+  "edge"
+ ]
+}

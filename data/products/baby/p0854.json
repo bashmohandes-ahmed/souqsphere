@@ -1,0 +1,29 @@
+{
+ "id": "p0854",
+ "sku": "SS-BAB-00854",
+ "name": "GoldenGate Diaper Bag Edge V953",
+ "brand": "GoldenGate",
+ "category": "baby",
+ "price": 391.54,
+ "list_price": 667.65,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32765,
+ "stock": 93,
+ "seller_id": "s104",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "GoldenGate Diaper Bag Edge V953: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V953",
+  "weight_kg": 12.38,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "baby",
+  "goldengate",
+  "edge"
+ ]
+}

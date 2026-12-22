@@ -1,0 +1,29 @@
+{
+ "id": "p1046",
+ "sku": "SS-FAS-01046",
+ "name": "GlowLab Summer Dress Grand F245",
+ "brand": "GlowLab",
+ "category": "fashion",
+ "price": 696.55,
+ "list_price": 768.32,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 3939,
+ "stock": 264,
+ "seller_id": "s046",
+ "prime": true,
+ "emoji": "👗",
+ "description": "GlowLab Summer Dress Grand F245: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F245",
+  "weight_kg": 17.21,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "glowlab",
+  "grand"
+ ]
+}

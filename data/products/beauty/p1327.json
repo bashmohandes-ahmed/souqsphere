@@ -1,0 +1,29 @@
+{
+ "id": "p1327",
+ "sku": "SS-BEA-01327",
+ "name": "Yonder Face Mask Core A526",
+ "brand": "Yonder",
+ "category": "beauty",
+ "price": 702.77,
+ "list_price": 1053.19,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 45897,
+ "stock": 413,
+ "seller_id": "s077",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Yonder Face Mask Core A526: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A526",
+  "weight_kg": 8.09,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "yonder",
+  "core"
+ ]
+}

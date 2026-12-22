@@ -1,0 +1,29 @@
+{
+ "id": "p0347",
+ "sku": "SS-CAM-00347",
+ "name": "TitanGear Tripod Core I446",
+ "brand": "TitanGear",
+ "category": "cameras",
+ "price": 1703.89,
+ "list_price": 1988.18,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 10353,
+ "stock": 416,
+ "seller_id": "s097",
+ "prime": true,
+ "emoji": "📷",
+ "description": "TitanGear Tripod Core I446: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I446",
+  "weight_kg": 11.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "titangear",
+  "core"
+ ]
+}

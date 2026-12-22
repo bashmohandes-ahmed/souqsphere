@@ -1,0 +1,29 @@
+{
+ "id": "p1129",
+ "sku": "SS-BOO-01129",
+ "name": "Opal Novel Collection Prime K328",
+ "brand": "Opal",
+ "category": "books",
+ "price": 2250.03,
+ "list_price": 2629.18,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 20193,
+ "stock": 25,
+ "seller_id": "s129",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Opal Novel Collection Prime K328: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K328",
+  "weight_kg": 7.29,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "opal",
+  "prime"
+ ]
+}

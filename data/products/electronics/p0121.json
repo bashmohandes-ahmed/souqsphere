@@ -1,0 +1,29 @@
+{
+ "id": "p0121",
+ "sku": "SS-ELE-00121",
+ "name": "Kite Power Bank Pro Q220",
+ "brand": "Kite",
+ "category": "electronics",
+ "price": 1847.08,
+ "list_price": 2373.54,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 34385,
+ "stock": 611,
+ "seller_id": "s121",
+ "prime": false,
+ "emoji": "📱",
+ "description": "Kite Power Bank Pro Q220: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q220",
+  "weight_kg": 5.17,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "kite",
+  "pro"
+ ]
+}

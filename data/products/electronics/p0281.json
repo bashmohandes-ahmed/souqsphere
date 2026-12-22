@@ -1,0 +1,29 @@
+{
+ "id": "p0281",
+ "sku": "SS-ELE-00281",
+ "name": "Marble Bluetooth Tracker Pro U380",
+ "brand": "Marble",
+ "category": "electronics",
+ "price": 2155.17,
+ "list_price": 2350.5,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 17908,
+ "stock": 127,
+ "seller_id": "s031",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Marble Bluetooth Tracker Pro U380: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U380",
+  "weight_kg": 14.41,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "marble",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0468",
+ "sku": "SS-AUD-00468",
+ "name": "AeroSound Bookshelf Speakers Ultra Z567",
+ "brand": "AeroSound",
+ "category": "audio",
+ "price": 1989.92,
+ "list_price": 2462.43,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 14738,
+ "stock": 550,
+ "seller_id": "s218",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "AeroSound Bookshelf Speakers Ultra Z567: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z567",
+  "weight_kg": 5.27,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "aerosound",
+  "ultra"
+ ]
+}

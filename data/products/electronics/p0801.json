@@ -1,0 +1,29 @@
+{
+ "id": "p0801",
+ "sku": "SS-ELE-00801",
+ "name": "Zenith Wireless Earbuds Pro U900",
+ "brand": "Zenith",
+ "category": "electronics",
+ "price": 1690.47,
+ "list_price": 2728.27,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35489,
+ "stock": 43,
+ "seller_id": "s051",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Zenith Wireless Earbuds Pro U900: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U900",
+  "weight_kg": 15.28,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "electronics",
+  "zenith",
+  "pro"
+ ]
+}

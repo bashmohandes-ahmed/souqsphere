@@ -1,0 +1,29 @@
+{
+ "id": "p0247",
+ "sku": "SS-BEA-00247",
+ "name": "PixelPro Hair Dryer Core M346",
+ "brand": "PixelPro",
+ "category": "beauty",
+ "price": 1696.87,
+ "list_price": 2191.55,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 43031,
+ "stock": 617,
+ "seller_id": "s247",
+ "prime": false,
+ "emoji": "💄",
+ "description": "PixelPro Hair Dryer Core M346: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M346",
+  "weight_kg": 15.73,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "pixelpro",
+  "core"
+ ]
+}

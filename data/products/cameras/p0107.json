@@ -1,0 +1,29 @@
+{
+ "id": "p0107",
+ "sku": "SS-CAM-00107",
+ "name": "Yield Drone 4K Core C206",
+ "brand": "Yield",
+ "category": "cameras",
+ "price": 1990.79,
+ "list_price": 3047.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 34916,
+ "stock": 438,
+ "seller_id": "s107",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Yield Drone 4K Core C206: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C206",
+  "weight_kg": 11.94,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "yield",
+  "core"
+ ]
+}

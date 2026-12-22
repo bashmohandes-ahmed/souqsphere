@@ -1,0 +1,29 @@
+{
+ "id": "p1304",
+ "sku": "SS-BAG-01304",
+ "name": "GlowLab Laptop Bag Classic D503",
+ "brand": "GlowLab",
+ "category": "bags",
+ "price": 1643.45,
+ "list_price": 1908.84,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 46624,
+ "stock": 399,
+ "seller_id": "s054",
+ "prime": true,
+ "emoji": "👜",
+ "description": "GlowLab Laptop Bag Classic D503: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D503",
+  "weight_kg": 17.28,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "glowlab",
+  "classic"
+ ]
+}

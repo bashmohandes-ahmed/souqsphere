@@ -1,0 +1,29 @@
+{
+ "id": "p1409",
+ "sku": "SS-BOO-01409",
+ "name": "Wave Programming Guide Prime E608",
+ "brand": "Wave",
+ "category": "books",
+ "price": 261.1,
+ "list_price": 406.25,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 12691,
+ "stock": 586,
+ "seller_id": "s159",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Wave Programming Guide Prime E608: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E608",
+  "weight_kg": 2.36,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "wave",
+  "prime"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0828",
+ "sku": "SS-AUD-00828",
+ "name": "Willow Noise-Cancelling Headphones Ultra V927",
+ "brand": "Willow",
+ "category": "audio",
+ "price": 1567.44,
+ "list_price": 1820.72,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 1875,
+ "stock": 35,
+ "seller_id": "s078",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Willow Noise-Cancelling Headphones Ultra V927: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V927",
+  "weight_kg": 11.98,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "willow",
+  "ultra"
+ ]
+}

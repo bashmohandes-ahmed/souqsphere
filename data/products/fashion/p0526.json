@@ -1,0 +1,29 @@
+{
+ "id": "p0526",
+ "sku": "SS-FAS-00526",
+ "name": "Horizon Leather Belt Grand F625",
+ "brand": "Horizon",
+ "category": "fashion",
+ "price": 1235.44,
+ "list_price": 2108.55,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 35822,
+ "stock": 778,
+ "seller_id": "s026",
+ "prime": false,
+ "emoji": "👗",
+ "description": "Horizon Leather Belt Grand F625: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F625",
+  "weight_kg": 14.35,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "fashion",
+  "horizon",
+  "grand"
+ ]
+}

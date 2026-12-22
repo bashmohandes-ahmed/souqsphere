@@ -1,0 +1,29 @@
+{
+ "id": "p0449",
+ "sku": "SS-BOO-00449",
+ "name": "Echo History Atlas Prime G548",
+ "brand": "Echo",
+ "category": "books",
+ "price": 1699.81,
+ "list_price": 2782.37,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 1612,
+ "stock": 494,
+ "seller_id": "s199",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Echo History Atlas Prime G548: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G548",
+  "weight_kg": 1.97,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "books",
+  "echo",
+  "prime"
+ ]
+}

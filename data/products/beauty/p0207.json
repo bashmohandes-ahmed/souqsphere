@@ -1,0 +1,29 @@
+{
+ "id": "p0207",
+ "sku": "SS-BEA-00207",
+ "name": "Kite Vitamin C Serum Core Y306",
+ "brand": "Kite",
+ "category": "beauty",
+ "price": 1755.23,
+ "list_price": 3115.31,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 36135,
+ "stock": 738,
+ "seller_id": "s207",
+ "prime": true,
+ "emoji": "💄",
+ "description": "Kite Vitamin C Serum Core Y306: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y306",
+  "weight_kg": 15.59,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "kite",
+  "core"
+ ]
+}

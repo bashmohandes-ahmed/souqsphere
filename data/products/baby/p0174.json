@@ -1,0 +1,29 @@
+{
+ "id": "p0174",
+ "sku": "SS-BAB-00174",
+ "name": "VoltEdge Play Mat Edge R273",
+ "brand": "VoltEdge",
+ "category": "baby",
+ "price": 1646.62,
+ "list_price": 2113.12,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 44947,
+ "stock": 796,
+ "seller_id": "s174",
+ "prime": true,
+ "emoji": "🍼",
+ "description": "VoltEdge Play Mat Edge R273: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R273",
+  "weight_kg": 13.43,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "baby",
+  "voltedge",
+  "edge"
+ ]
+}

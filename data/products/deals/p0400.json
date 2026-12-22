@@ -1,0 +1,29 @@
+{
+ "id": "p0400",
+ "sku": "SS-DEA-00400",
+ "name": "Drift Mega Pack Flex J499",
+ "brand": "Drift",
+ "category": "deals",
+ "price": 952.31,
+ "list_price": 1674.5,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 42903,
+ "stock": 701,
+ "seller_id": "s150",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Drift Mega Pack Flex J499: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J499",
+  "weight_kg": 6.14,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "drift",
+  "flex"
+ ]
+}

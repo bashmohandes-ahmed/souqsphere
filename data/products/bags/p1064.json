@@ -1,0 +1,29 @@
+{
+ "id": "p1064",
+ "sku": "SS-BAG-01064",
+ "name": "Prism Leather Handbag Classic X263",
+ "brand": "Prism",
+ "category": "bags",
+ "price": 586.06,
+ "list_price": 651.25,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 32043,
+ "stock": 669,
+ "seller_id": "s064",
+ "prime": true,
+ "emoji": "👜",
+ "description": "Prism Leather Handbag Classic X263: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X263",
+  "weight_kg": 0.44,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "bags",
+  "prism",
+  "classic"
+ ]
+}

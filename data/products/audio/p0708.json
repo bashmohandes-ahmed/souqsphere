@@ -1,0 +1,29 @@
+{
+ "id": "p0708",
+ "sku": "SS-AUD-00708",
+ "name": "Ridge Turntable Ultra F807",
+ "brand": "Ridge",
+ "category": "audio",
+ "price": 898.06,
+ "list_price": 1541.45,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 14418,
+ "stock": 188,
+ "seller_id": "s208",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Ridge Turntable Ultra F807: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F807",
+  "weight_kg": 9.42,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "ridge",
+  "ultra"
+ ]
+}

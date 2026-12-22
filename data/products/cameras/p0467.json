@@ -1,0 +1,29 @@
+{
+ "id": "p0467",
+ "sku": "SS-CAM-00467",
+ "name": "Yonder Action Camera Core Y566",
+ "brand": "Yonder",
+ "category": "cameras",
+ "price": 1231.36,
+ "list_price": 2036.2,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 10964,
+ "stock": 84,
+ "seller_id": "s217",
+ "prime": true,
+ "emoji": "📷",
+ "description": "Yonder Action Camera Core Y566: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y566",
+  "weight_kg": 10.22,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "cameras",
+  "yonder",
+  "core"
+ ]
+}

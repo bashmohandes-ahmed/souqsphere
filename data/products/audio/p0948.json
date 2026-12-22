@@ -1,0 +1,29 @@
+{
+ "id": "p0948",
+ "sku": "SS-AUD-00948",
+ "name": "VoltEdge Microphone Ultra L147",
+ "brand": "VoltEdge",
+ "category": "audio",
+ "price": 1395.52,
+ "list_price": 2444.2,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 9719,
+ "stock": 56,
+ "seller_id": "s198",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "VoltEdge Microphone Ultra L147: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L147",
+  "weight_kg": 11.79,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "audio",
+  "voltedge",
+  "ultra"
+ ]
+}

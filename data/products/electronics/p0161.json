@@ -1,0 +1,29 @@
+{
+ "id": "p0161",
+ "sku": "SS-ELE-00161",
+ "name": "PixelPro Charging Dock Pro E260",
+ "brand": "PixelPro",
+ "category": "electronics",
+ "price": 2424.07,
+ "list_price": 2699.45,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 17371,
+ "stock": 346,
+ "seller_id": "s161",
+ "prime": true,
+ "emoji": "📱",
+ "description": "PixelPro Charging Dock Pro E260: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E260",
+  "weight_kg": 11.26,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "pixelpro",
+  "pro"
+ ]
+}

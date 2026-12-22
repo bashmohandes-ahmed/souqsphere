@@ -1,0 +1,29 @@
+{
+ "id": "p0441",
+ "sku": "SS-ELE-00441",
+ "name": "Opal Smart Speaker Pro Y540",
+ "brand": "Opal",
+ "category": "electronics",
+ "price": 2047.5,
+ "list_price": 3534.62,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 32725,
+ "stock": 142,
+ "seller_id": "s191",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Opal Smart Speaker Pro Y540: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y540",
+  "weight_kg": 11.44,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "electronics",
+  "opal",
+  "pro"
+ ]
+}

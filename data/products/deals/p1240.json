@@ -1,0 +1,29 @@
+{
+ "id": "p1240",
+ "sku": "SS-DEA-01240",
+ "name": "Raven Deal Bundle Flex R439",
+ "brand": "Raven",
+ "category": "deals",
+ "price": 215.48,
+ "list_price": 293.58,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 24731,
+ "stock": 854,
+ "seller_id": "s240",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Raven Deal Bundle Flex R439: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R439",
+  "weight_kg": 15.93,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "raven",
+  "flex"
+ ]
+}

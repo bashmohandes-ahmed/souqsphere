@@ -1,0 +1,29 @@
+{
+ "id": "p0806",
+ "sku": "SS-FAS-00806",
+ "name": "Prism Denim Jacket Grand Z905",
+ "brand": "Prism",
+ "category": "fashion",
+ "price": 792.23,
+ "list_price": 837.51,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 24869,
+ "stock": 594,
+ "seller_id": "s056",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Prism Denim Jacket Grand Z905: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z905",
+  "weight_kg": 1.9,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "prism",
+  "grand"
+ ]
+}

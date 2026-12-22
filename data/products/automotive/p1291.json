@@ -1,0 +1,29 @@
+{
+ "id": "p1291",
+ "sku": "SS-AUT-01291",
+ "name": "NovaTech Seat Cover Deluxe Q490",
+ "brand": "NovaTech",
+ "category": "automotive",
+ "price": 759.82,
+ "list_price": 878.6,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 7337,
+ "stock": 835,
+ "seller_id": "s041",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "NovaTech Seat Cover Deluxe Q490: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q490",
+  "weight_kg": 0.38,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "novatech",
+  "deluxe"
+ ]
+}

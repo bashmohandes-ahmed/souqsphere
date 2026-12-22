@@ -1,0 +1,29 @@
+{
+ "id": "p0471",
+ "sku": "SS-FIT-00471",
+ "name": "Atlas Resistance Bands Deluxe C570",
+ "brand": "Atlas",
+ "category": "fitness",
+ "price": 108.77,
+ "list_price": 180.68,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 27865,
+ "stock": 104,
+ "seller_id": "s221",
+ "prime": true,
+ "emoji": "🏋️",
+ "description": "Atlas Resistance Bands Deluxe C570: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C570",
+  "weight_kg": 13.27,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "fitness",
+  "atlas",
+  "deluxe"
+ ]
+}

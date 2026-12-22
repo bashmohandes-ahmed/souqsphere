@@ -1,0 +1,29 @@
+{
+ "id": "p1228",
+ "sku": "SS-AUD-01228",
+ "name": "Topaz Noise-Cancelling Headphones Ultra F427",
+ "brand": "Topaz",
+ "category": "audio",
+ "price": 964.41,
+ "list_price": 1536.41,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 44911,
+ "stock": 124,
+ "seller_id": "s228",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Topaz Noise-Cancelling Headphones Ultra F427: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F427",
+  "weight_kg": 9.67,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "topaz",
+  "ultra"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0251",
+ "sku": "SS-AUT-00251",
+ "name": "Solaris Car Vacuum Deluxe Q350",
+ "brand": "Solaris",
+ "category": "automotive",
+ "price": 2491.93,
+ "list_price": 4549.22,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 43942,
+ "stock": 433,
+ "seller_id": "s001",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Solaris Car Vacuum Deluxe Q350: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q350",
+  "weight_kg": 9.2,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "automotive",
+  "solaris",
+  "deluxe"
+ ]
+}

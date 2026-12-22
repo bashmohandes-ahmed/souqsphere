@@ -1,0 +1,29 @@
+{
+ "id": "p0001",
+ "sku": "SS-ELE-00001",
+ "name": "NovaTech Wireless Earbuds Pro A100",
+ "brand": "NovaTech",
+ "category": "electronics",
+ "price": 1599.73,
+ "list_price": 1713.73,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 14631,
+ "stock": 142,
+ "seller_id": "s001",
+ "prime": false,
+ "emoji": "📱",
+ "description": "NovaTech Wireless Earbuds Pro A100: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A100",
+  "weight_kg": 13.28,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "electronics",
+  "novatech",
+  "pro"
+ ]
+}

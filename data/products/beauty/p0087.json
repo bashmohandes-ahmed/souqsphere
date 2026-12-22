@@ -1,0 +1,29 @@
+{
+ "id": "p0087",
+ "sku": "SS-BEA-00087",
+ "name": "NovaTech Lipstick Set Core I186",
+ "brand": "NovaTech",
+ "category": "beauty",
+ "price": 1188.83,
+ "list_price": 1510.19,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 41792,
+ "stock": 283,
+ "seller_id": "s087",
+ "prime": true,
+ "emoji": "💄",
+ "description": "NovaTech Lipstick Set Core I186: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I186",
+  "weight_kg": 13.81,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "beauty",
+  "novatech",
+  "core"
+ ]
+}

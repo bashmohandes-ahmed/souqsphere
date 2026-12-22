@@ -1,0 +1,29 @@
+{
+ "id": "p1121",
+ "sku": "SS-ELE-01121",
+ "name": "TitanGear Power Bank Pro C320",
+ "brand": "TitanGear",
+ "category": "electronics",
+ "price": 2432.18,
+ "list_price": 4288.98,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 43673,
+ "stock": 813,
+ "seller_id": "s121",
+ "prime": true,
+ "emoji": "📱",
+ "description": "TitanGear Power Bank Pro C320: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C320",
+  "weight_kg": 2.85,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "titangear",
+  "pro"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0889",
+ "sku": "SS-BOO-00889",
+ "name": "Quantum Cookbook Prime E988",
+ "brand": "Quantum",
+ "category": "books",
+ "price": 305.62,
+ "list_price": 521.03,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 39475,
+ "stock": 11,
+ "seller_id": "s139",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Quantum Cookbook Prime E988: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E988",
+  "weight_kg": 11.45,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "quantum",
+  "prime"
+ ]
+}

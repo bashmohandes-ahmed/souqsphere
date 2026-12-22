@@ -1,0 +1,29 @@
+{
+ "id": "p0571",
+ "sku": "SS-AUT-00571",
+ "name": "SilkRoad Tire Inflator Deluxe Y670",
+ "brand": "SilkRoad",
+ "category": "automotive",
+ "price": 801.87,
+ "list_price": 1275.58,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 46465,
+ "stock": 686,
+ "seller_id": "s071",
+ "prime": false,
+ "emoji": "🚗",
+ "description": "SilkRoad Tire Inflator Deluxe Y670: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y670",
+  "weight_kg": 11.54,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "automotive",
+  "silkroad",
+  "deluxe"
+ ]
+}

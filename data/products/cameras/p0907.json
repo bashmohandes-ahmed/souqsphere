@@ -1,0 +1,29 @@
+{
+ "id": "p0907",
+ "sku": "SS-CAM-00907",
+ "name": "Indigo Drone 4K Core W106",
+ "brand": "Indigo",
+ "category": "cameras",
+ "price": 25.78,
+ "list_price": 35.59,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 43263,
+ "stock": 368,
+ "seller_id": "s157",
+ "prime": false,
+ "emoji": "📷",
+ "description": "Indigo Drone 4K Core W106: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W106",
+  "weight_kg": 15.57,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "cameras",
+  "indigo",
+  "core"
+ ]
+}

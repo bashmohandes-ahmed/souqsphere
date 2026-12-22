@@ -1,0 +1,29 @@
+{
+ "id": "p1468",
+ "sku": "SS-AUD-01468",
+ "name": "IronWorks Bookshelf Speakers Ultra L667",
+ "brand": "IronWorks",
+ "category": "audio",
+ "price": 2249.51,
+ "list_price": 3764.01,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 43196,
+ "stock": 187,
+ "seller_id": "s218",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "IronWorks Bookshelf Speakers Ultra L667: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L667",
+  "weight_kg": 12.6,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "ironworks",
+  "ultra"
+ ]
+}

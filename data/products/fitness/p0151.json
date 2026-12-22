@@ -1,0 +1,29 @@
+{
+ "id": "p0151",
+ "sku": "SS-FIT-00151",
+ "name": "Heritage Foam Roller Deluxe U250",
+ "brand": "Heritage",
+ "category": "fitness",
+ "price": 1041.23,
+ "list_price": 1520.33,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 29938,
+ "stock": 564,
+ "seller_id": "s151",
+ "prime": false,
+ "emoji": "🏋️",
+ "description": "Heritage Foam Roller Deluxe U250: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U250",
+  "weight_kg": 2.69,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "fitness",
+  "heritage",
+  "deluxe"
+ ]
+}

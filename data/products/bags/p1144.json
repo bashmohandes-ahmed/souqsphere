@@ -1,0 +1,29 @@
+{
+ "id": "p1144",
+ "sku": "SS-BAG-01144",
+ "name": "UrbanNest Duffel Bag Classic Z343",
+ "brand": "UrbanNest",
+ "category": "bags",
+ "price": 1045.38,
+ "list_price": 1534.73,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 16042,
+ "stock": 29,
+ "seller_id": "s144",
+ "prime": false,
+ "emoji": "👜",
+ "description": "UrbanNest Duffel Bag Classic Z343: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z343",
+  "weight_kg": 2.24,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "urbannest",
+  "classic"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0367",
+ "sku": "SS-BEA-00367",
+ "name": "Marble Perfume Core C466",
+ "brand": "Marble",
+ "category": "beauty",
+ "price": 1265.68,
+ "list_price": 1945.09,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 21506,
+ "stock": 874,
+ "seller_id": "s117",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Marble Perfume Core C466: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C466",
+  "weight_kg": 9.41,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "marble",
+  "core"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0507",
+ "sku": "SS-CAM-00507",
+ "name": "EchoWave Drone 4K Core M606",
+ "brand": "EchoWave",
+ "category": "cameras",
+ "price": 1782.29,
+ "list_price": 3033.54,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 26366,
+ "stock": 84,
+ "seller_id": "s007",
+ "prime": true,
+ "emoji": "📷",
+ "description": "EchoWave Drone 4K Core M606: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M606",
+  "weight_kg": 11.57,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "cameras",
+  "echowave",
+  "core"
+ ]
+}

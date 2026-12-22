@@ -1,0 +1,29 @@
+{
+ "id": "p0904",
+ "sku": "SS-BAG-00904",
+ "name": "Lotus Laptop Bag Classic T103",
+ "brand": "Lotus",
+ "category": "bags",
+ "price": 650.09,
+ "list_price": 949.5,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 9266,
+ "stock": 711,
+ "seller_id": "s154",
+ "prime": false,
+ "emoji": "👜",
+ "description": "Lotus Laptop Bag Classic T103: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T103",
+  "weight_kg": 12.61,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "bags",
+  "lotus",
+  "classic"
+ ]
+}

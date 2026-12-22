@@ -1,0 +1,29 @@
+{
+ "id": "p0967",
+ "sku": "SS-BEA-00967",
+ "name": "Yield Perfume Core E166",
+ "brand": "Yield",
+ "category": "beauty",
+ "price": 1037.39,
+ "list_price": 1744.06,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 19620,
+ "stock": 578,
+ "seller_id": "s217",
+ "prime": false,
+ "emoji": "💄",
+ "description": "Yield Perfume Core E166: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E166",
+  "weight_kg": 13.08,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "beauty",
+  "yield",
+  "core"
+ ]
+}

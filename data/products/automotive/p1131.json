@@ -1,0 +1,29 @@
+{
+ "id": "p1131",
+ "sku": "SS-AUT-01131",
+ "name": "Cedar Jump Starter Deluxe M330",
+ "brand": "Cedar",
+ "category": "automotive",
+ "price": 1460.07,
+ "list_price": 1808.77,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 18217,
+ "stock": 200,
+ "seller_id": "s131",
+ "prime": true,
+ "emoji": "🚗",
+ "description": "Cedar Jump Starter Deluxe M330: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M330",
+  "weight_kg": 0.5,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "automotive",
+  "cedar",
+  "deluxe"
+ ]
+}

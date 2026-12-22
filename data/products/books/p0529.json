@@ -1,0 +1,29 @@
+{
+ "id": "p0529",
+ "sku": "SS-BOO-00529",
+ "name": "Cedar Novel Collection Prime I628",
+ "brand": "Cedar",
+ "category": "books",
+ "price": 1818.67,
+ "list_price": 2070.3,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 15611,
+ "stock": 429,
+ "seller_id": "s029",
+ "prime": false,
+ "emoji": "📚",
+ "description": "Cedar Novel Collection Prime I628: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I628",
+  "weight_kg": 8.91,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "books",
+  "cedar",
+  "prime"
+ ]
+}

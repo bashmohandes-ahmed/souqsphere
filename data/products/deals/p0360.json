@@ -1,0 +1,29 @@
+{
+ "id": "p0360",
+ "sku": "SS-DEA-00360",
+ "name": "MotionLab Value Combo Flex V459",
+ "brand": "MotionLab",
+ "category": "deals",
+ "price": 33.51,
+ "list_price": 53.8,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 4074,
+ "stock": 683,
+ "seller_id": "s110",
+ "prime": true,
+ "emoji": "🔥",
+ "description": "MotionLab Value Combo Flex V459: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V459",
+  "weight_kg": 2.22,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "deals",
+  "motionlab",
+  "flex"
+ ]
+}

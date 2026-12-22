@@ -1,0 +1,29 @@
+{
+ "id": "p0761",
+ "sku": "SS-ELE-00761",
+ "name": "Sable Charging Dock Pro G860",
+ "brand": "Sable",
+ "category": "electronics",
+ "price": 1799.55,
+ "list_price": 2901.74,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 5622,
+ "stock": 221,
+ "seller_id": "s011",
+ "prime": true,
+ "emoji": "📱",
+ "description": "Sable Charging Dock Pro G860: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G860",
+  "weight_kg": 8.14,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "sable",
+  "pro"
+ ]
+}

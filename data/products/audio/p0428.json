@@ -1,0 +1,29 @@
+{
+ "id": "p0428",
+ "sku": "SS-AUD-00428",
+ "name": "Jade Noise-Cancelling Headphones Ultra L527",
+ "brand": "Jade",
+ "category": "audio",
+ "price": 1283.02,
+ "list_price": 1459.82,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 36324,
+ "stock": 95,
+ "seller_id": "s178",
+ "prime": true,
+ "emoji": "🎧",
+ "description": "Jade Noise-Cancelling Headphones Ultra L527: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L527",
+  "weight_kg": 10.78,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "audio",
+  "jade",
+  "ultra"
+ ]
+}

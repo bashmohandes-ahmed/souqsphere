@@ -1,0 +1,29 @@
+{
+ "id": "p0508",
+ "sku": "SS-AUD-00508",
+ "name": "Oasis Turntable Ultra N607",
+ "brand": "Oasis",
+ "category": "audio",
+ "price": 1345.91,
+ "list_price": 1587.88,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 5181,
+ "stock": 523,
+ "seller_id": "s008",
+ "prime": false,
+ "emoji": "🎧",
+ "description": "Oasis Turntable Ultra N607: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N607",
+  "weight_kg": 16.58,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "audio",
+  "oasis",
+  "ultra"
+ ]
+}

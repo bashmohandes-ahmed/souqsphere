@@ -1,0 +1,29 @@
+{
+ "id": "p0126",
+ "sku": "SS-FAS-00126",
+ "name": "Lumina Leather Belt Grand V225",
+ "brand": "Lumina",
+ "category": "fashion",
+ "price": 2055.35,
+ "list_price": 2858.17,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 41254,
+ "stock": 702,
+ "seller_id": "s126",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Lumina Leather Belt Grand V225: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V225",
+  "weight_kg": 1.06,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "lumina",
+  "grand"
+ ]
+}

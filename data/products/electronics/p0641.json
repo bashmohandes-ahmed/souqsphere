@@ -1,0 +1,29 @@
+{
+ "id": "p0641",
+ "sku": "SS-ELE-00641",
+ "name": "AquaPure Smart Speaker Pro Q740",
+ "brand": "AquaPure",
+ "category": "electronics",
+ "price": 1142.07,
+ "list_price": 1704.25,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 28423,
+ "stock": 703,
+ "seller_id": "s141",
+ "prime": true,
+ "emoji": "📱",
+ "description": "AquaPure Smart Speaker Pro Q740: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q740",
+  "weight_kg": 17.92,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "electronics",
+  "aquapure",
+  "pro"
+ ]
+}

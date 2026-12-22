@@ -1,0 +1,29 @@
+{
+ "id": "p0726",
+ "sku": "SS-FAS-00726",
+ "name": "AeroSound Leather Belt Grand X825",
+ "brand": "AeroSound",
+ "category": "fashion",
+ "price": 1993.92,
+ "list_price": 3018.53,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 9445,
+ "stock": 305,
+ "seller_id": "s226",
+ "prime": true,
+ "emoji": "👗",
+ "description": "AeroSound Leather Belt Grand X825: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X825",
+  "weight_kg": 12.22,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "fashion",
+  "aerosound",
+  "grand"
+ ]
+}

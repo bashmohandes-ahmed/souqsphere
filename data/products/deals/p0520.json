@@ -1,0 +1,29 @@
+{
+ "id": "p0520",
+ "sku": "SS-DEA-00520",
+ "name": "Velvet Clearance Kit Flex Z619",
+ "brand": "Velvet",
+ "category": "deals",
+ "price": 2400.09,
+ "list_price": 2592.24,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 46797,
+ "stock": 758,
+ "seller_id": "s020",
+ "prime": false,
+ "emoji": "🔥",
+ "description": "Velvet Clearance Kit Flex Z619: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z619",
+  "weight_kg": 11.84,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "deals",
+  "velvet",
+  "flex"
+ ]
+}

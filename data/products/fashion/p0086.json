@@ -1,0 +1,29 @@
+{
+ "id": "p0086",
+ "sku": "SS-FAS-00086",
+ "name": "Xylem Cotton Hoodie Grand H185",
+ "brand": "Xylem",
+ "category": "fashion",
+ "price": 2229.7,
+ "list_price": 3149.96,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 29226,
+ "stock": 162,
+ "seller_id": "s086",
+ "prime": true,
+ "emoji": "👗",
+ "description": "Xylem Cotton Hoodie Grand H185: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H185",
+  "weight_kg": 13.41,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "fashion",
+  "xylem",
+  "grand"
+ ]
+}

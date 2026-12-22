@@ -1,0 +1,29 @@
+{
+ "id": "p0369",
+ "sku": "SS-BOO-00369",
+ "name": "Alpine Language Course Prime E468",
+ "brand": "Alpine",
+ "category": "books",
+ "price": 143.75,
+ "list_price": 167.06,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 36959,
+ "stock": 59,
+ "seller_id": "s119",
+ "prime": true,
+ "emoji": "📚",
+ "description": "Alpine Language Course Prime E468: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E468",
+  "weight_kg": 10.1,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "books",
+  "alpine",
+  "prime"
+ ]
+}
