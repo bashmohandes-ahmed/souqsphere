@@ -1,0 +1,9 @@
+{
+ "country": "NO",
+ "vat_rate": 0.011,
+ "free_shipping_over": 35,
+ "delivery_days": [
+  2,
+  5
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "country": "CL",
+ "vat_rate": 0.051,
+ "free_shipping_over": 35,
+ "delivery_days": [
+  2,
+  5
+ ]
+}

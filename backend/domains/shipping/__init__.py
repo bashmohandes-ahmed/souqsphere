@@ -1,0 +1,1 @@
+"""SouqSphere shipping domain."""

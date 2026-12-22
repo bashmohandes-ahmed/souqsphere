@@ -1,0 +1,1 @@
+"""SouqSphere notifications domain."""

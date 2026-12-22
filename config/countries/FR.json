@@ -1,0 +1,9 @@
+{
+ "country": "FR",
+ "vat_rate": 0.062,
+ "free_shipping_over": 35,
+ "delivery_days": [
+  2,
+  5
+ ]
+}

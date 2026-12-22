@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SouqSphere — Everything you love, delivered</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#eaeded;color:#0f1111}
+a{color:#007185;text-decoration:none}button{cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-weight:600}
+.top{background:#131921;color:#fff;display:flex;gap:18px;align-items:center;padding:10px 20px;position:sticky;top:0;z-index:50}
+.logo{font-size:26px;font-weight:900;letter-spacing:-1px}.logo span{color:#f08804}.logo small{display:block;font-size:10px;color:#febd69;letter-spacing:3px}
+.search{flex:1;display:flex;background:#fff;border-radius:8px;overflow:hidden}.search select{border:0;background:#f3f3f3;padding:0 10px}.search input{flex:1;border:0;padding:13px;font-size:15px;outline:0}.search button{background:#febd69;border-radius:0;padding:0 22px;font-size:18px}
+.top .item{font-size:12px;line-height:1.25;white-space:nowrap}.top .item b{font-size:14px;display:block}
+.nav{background:#232f3e;color:#fff;padding:9px 20px;display:flex;gap:20px;font-size:14px;overflow:auto;white-space:nowrap}.nav a{color:#fff}
+.hero{background:linear-gradient(100deg,#131921 0%,#1b3a4b 45%,#007185 75%,#f08804 130%);color:#fff;padding:54px 6vw 90px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(34px,5vw,62px);margin:0 0 12px;max-width:760px;line-height:1.02}.hero p{font-size:19px;color:#d5dbdb;max-width:620px}
+.hero .cta{background:#f08804;color:#131921;font-size:16px;padding:14px 28px}.hero .ghost{background:transparent;color:#fff;border:1px solid #fff;margin-left:10px}
+.stats{display:flex;gap:34px;margin-top:34px}.stats b{font-size:26px;color:#febd69;display:block}.stats span{font-size:13px;color:#d5dbdb}
+.wrap{max-width:1480px;margin:-58px auto 0;padding:0 18px 40px;position:relative;z-index:2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(15,17,17,.14)}.card h3{margin:0 0 14px;font-size:20px}
+.catgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cat{background:linear-gradient(135deg,#fef8ee,#e8f6f8);border-radius:10px;padding:18px 8px;text-align:center;cursor:pointer;transition:.2s}.cat:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.12)}.cat i{font-size:34px;font-style:normal;display:block}.cat span{font-size:13px;font-weight:600}
+.deal{background:linear-gradient(135deg,#cc0c39,#f08804);color:#fff}.deal .price{font-size:34px;font-weight:900}.deal button{background:#fff;color:#cc0c39}
+.toolbar{display:flex;gap:12px;align-items:center;margin:26px 0 14px;flex-wrap:wrap}.toolbar h2{margin:0;font-size:26px}.toolbar select{padding:10px;border-radius:8px;border:1px solid #d5d9d9}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.prod{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(15,17,17,.08);transition:.2s;display:flex;flex-direction:column}.prod:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,17,17,.16)}
+.thumb{height:150px;border-radius:12px;display:grid;place-items:center;font-size:76px;background:linear-gradient(135deg,#fdf3e3,#e3f2f4 55%,#eef0ff)}
+.badge{background:#cc0c39;color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin:12px 0 6px;width:max-content}
+.prod h4{margin:2px 0 6px;font-size:16px;line-height:1.35;min-height:44px}.stars{color:#f08804;font-size:14px}.stars span{color:#007185}
+.price{font-size:26px;font-weight:800;margin:6px 0}.price s{font-size:14px;color:#565959;font-weight:400}.prime{color:#00a8e1;font-weight:800;font-style:italic;font-size:13px}
+.add{background:#ffd814;width:100%;margin-top:auto}.add:hover{background:#f7ca00}.buy{background:#ffa41c;width:100%;margin-top:8px}
+.drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,94vw);background:#fff;z-index:80;box-shadow:-12px 0 40px rgba(0,0,0,.25);transform:translateX(105%);transition:.3s;padding:22px;overflow:auto}.drawer.open{transform:none}
+.line{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee}.qty button{padding:2px 10px;background:#f0f2f2}
+.modal{position:fixed;inset:0;background:rgba(15,17,17,.55);display:none;place-items:center;z-index:90;padding:16px}.modal.open{display:grid}
+.sheet{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:28px;max-height:92vh;overflow:auto}.sheet input,.sheet select{width:100%;padding:12px;margin:6px 0 12px;border:1px solid #d5d9d9;border-radius:8px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#067d62;color:#fff;padding:14px 24px;border-radius:999px;font-weight:700;z-index:99;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.3)}.toast.show{transform:translate(-50%,0)}
+footer{background:#131921;color:#d5dbdb;padding:44px 6vw;margin-top:20px}footer b{color:#fff}
+@media(max-width:760px){.top{flex-wrap:wrap}.search{order:3;flex-basis:100%}.top .item{display:none}.stats{gap:18px}}
+</style></head><body>
+<header class="top"><div class="logo">souq<span>sphere</span><small>.STORE</small></div>
+<div class="item">Deliver to<b>📍 Cairo, Egypt</b></div>
+<div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search SouqSphere — 1,500 products, 40 categories…"><button onclick="render()">🔍</button></div>
+<div class="item">Hello, Ahmed<b>Account & Lists</b></div><div class="item" onclick="showOrders()" style="cursor:pointer">Returns<b>& Orders</b></div>
+<div class="item" onclick="toggleCart()" style="cursor:pointer;font-size:22px">🛒<b id="cartCount" style="display:inline;color:#f08804">0</b></div></header>
+<nav class="nav"><a href="#">☰ All</a><a href="#deals">Today's Deals</a><a href="#grid">Best Sellers</a><a href="#" onclick="filterCat('electronics')">Electronics</a><a href="#" onclick="filterCat('fashion')">Fashion</a><a href="#" onclick="filterCat('gaming')">Gaming</a><a href="#" onclick="filterCat('home')">Home</a><a href="#" onclick="toast('Seller Central: 250 sellers onboarded')">Sell on SouqSphere</a><a href="#" onclick="showAdmin()">Admin</a></nav>
+<section class="hero"><h1>Everything you love.<br>Delivered tomorrow.</h1><p>Shop 1,500 products from 250 verified sellers — secure checkout, double-entry payments ledger, live order tracking and free returns.</p>
+<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">Shop today's deals</button><button class="ghost" onclick="showAdmin()">View platform</button>
+<div class="stats"><div><b>1,500</b><span>products</span></div><div><b>250</b><span>sellers</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
+<main class="wrap"><div class="cards">
+<div class="card"><h3>Shop by category</h3><div class="catgrid" id="cats"></div></div>
+<div class="card deal" id="deals"><h3>⚡ Deal of the day</h3><div style="font-size:64px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="toast('Deal added to cart 🛒')">Grab the deal</button></div>
+<div class="card"><h3>Sign in for the best experience</h3><p>Track orders, manage your wishlist, loyalty points and 1-click checkout.</p><button class="add" onclick="toast('Welcome back, Ahmed 👋')">Sign in securely</button><p style="font-size:13px">New customer? <a href="#">Start here</a></p></div>
+<div class="card"><h3>💎 SouqSphere Prime</h3><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="toast('Prime trial started — 30 days free')">Try Prime free</button></div>
+</div>
+<div class="toolbar"><h2 id="gridTitle">Recommended for you</h2><span id="count2"></span>
+<select id="sort" onchange="render()"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Avg. Customer Review</option></select>
+<select id="primeF" onchange="render()"><option value="">All delivery</option><option value="prime">Prime only</option></select></div>
+<div class="grid" id="grid"></div></main>
+<aside class="drawer" id="drawer"><h2>🛒 Shopping Cart</h2><div id="cartLines"></div><h3 id="cartTotal"></h3>
+<button class="buy" style="font-size:16px;padding:14px" onclick="openCheckout()">Proceed to checkout</button>
+<button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="toggleCart()">Continue shopping</button></aside>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div><div class="toast" id="toast"></div>
+<footer><b>SouqSphere</b> — built by Ahmed Farag · Catalog · Search · Cart · Checkout · Orders · Payments Ledger · Sellers · Reviews · Recommendations · Admin<br><br>Postgres + SQLite · 36 domain services · 5,000+ files · Secure payments · Free returns</footer>
+<script src="frontend/data.js"></script><script>
+let cart=JSON.parse(localStorage.getItem('ss_cart')||'{}'),orders=JSON.parse(localStorage.getItem('ss_orders')||'[]'),cat='';
+const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
+const cats=[...new Set(PRODUCTS.map(p=>p.category))];
+$('catSel').innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${c}</option>`).join('');
+$('cats').innerHTML=cats.slice(0,4).map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="filterCat('${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
+function filterCat(c){cat=c;$('catSel').value=c;render();$('grid').scrollIntoView({behavior:'smooth'})}
+$('catSel').onchange=e=>{cat=e.target.value;render()};$('q').oninput=render;
+function stars(r){return '★'.repeat(Math.round(r))+'☆'.repeat(5-Math.round(r))}
+function render(){let q=$('q').value.toLowerCase(),list=PRODUCTS.filter(p=>(!cat||p.category===cat)&&(!$('primeF').value||p.prime)&&(!q||(p.name+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
+const s=$('sort').value;if(s==='low')list.sort((a,b)=>a.price-b.price);if(s==='high')list.sort((a,b)=>b.price-a.price);if(s==='rating')list.sort((a,b)=>b.rating-a.rating);
+$('gridTitle').textContent=cat?cat[0].toUpperCase()+cat.slice(1):'Recommended for you';$('count2').textContent=list.length+' results';
+$('grid').innerHTML=list.map(p=>{const off=Math.round((1-p.price/p.list_price)*100);return `<article class="prod"><div class="thumb">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4>${p.name}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${p.reviews.toLocaleString()})</span></div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><div>${p.prime?'<span class="prime">✓prime</span> FREE delivery tomorrow':'FREE delivery in 3 days'}</div><div style="font-size:13px;color:${p.stock<20?'#cc0c39':'#067d62'};margin:6px 0">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'}</div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');openCheckout()">Buy Now</button></article>`}).join('')||'<p>No results. Try another search.</p>';updateCart()}
+function add(id){cart[id]=(cart[id]||0)+1;save();toast('Added to cart 🛒')}
+function save(){localStorage.setItem('ss_cart',JSON.stringify(cart));updateCart()}
+function cartItems(){return Object.entries(cart).map(([id,q])=>({p:PRODUCTS.find(x=>x.id===id),q})).filter(x=>x.p)}
+function updateCart(){const items=cartItems();$('cartCount').textContent=items.reduce((a,x)=>a+x.q,0);
+$('cartLines').innerHTML=items.map(({p,q})=>`<div class="line"><div>${p.emoji} <b>${p.name}</b><br>${money(p.price)} <span class="qty"><button onclick="chg('${p.id}',-1)">−</button> ${q} <button onclick="chg('${p.id}',1)">+</button></span></div><b>${money(p.price*q)}</b></div>`).join('')||'<p>Your cart is empty.</p>';
+$('cartTotal').textContent='Subtotal: '+money(items.reduce((a,x)=>a+x.p.price*x.q,0))}
+function chg(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];save()}
+function toggleCart(){$('drawer').classList.toggle('open')}
+function openCheckout(){const items=cartItems();if(!items.length)return toast('Cart is empty');const sub=items.reduce((a,x)=>a+x.p.price*x.q,0);
+$('sheet').innerHTML=`<h2>Secure checkout 🔒</h2><label>Full name<input value="Ahmed Farag"></label><label>Address<input value="Mansoura, Egypt"></label><label>Payment<select><option>Card •••• 4242</option><option>Cash on delivery</option><option>SouqSphere Wallet</option></select></label><div class="line"><span>Items</span><b>${money(sub)}</b></div><div class="line"><span>Shipping (Prime)</span><b style="color:#067d62">FREE</b></div><div class="line"><span>VAT 14%</span><b>${money(sub*.14)}</b></div><h3>Order total: ${money(sub*1.14)}</h3><button class="buy" style="padding:15px;font-size:16px" onclick="placeOrder(${sub*1.14})">Place your order</button><button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="closeModal()">Cancel</button>`;$('modal').classList.add('open')}
+function placeOrder(total){const o={id:'SS-'+Date.now().toString().slice(-8),total,status:'Processing',date:new Date().toLocaleDateString()};orders.unshift(o);localStorage.setItem('ss_orders',JSON.stringify(orders));cart={};save();
+$('sheet').innerHTML=`<div style="text-align:center"><div style="font-size:70px">✅</div><h2>Order placed, thanks!</h2><p>Order <b>${o.id}</b> · ${money(total)}<br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p><button class="add" onclick="closeModal();showOrders()">Track your order</button></div>`}
+function showOrders(){$('sheet').innerHTML='<h2>Your Orders</h2>'+(orders.map(o=>`<div class="line"><div><b>${o.id}</b><br>${o.date} · ${o.status}</div><b>${money(o.total)}</b></div>`).join('')||'<p>No orders yet.</p>')+'<button class="add" onclick="closeModal()">Close</button>';$('modal').classList.add('open')}
+function showAdmin(){$('sheet').innerHTML=`<h2>📊 Seller & Admin Central</h2><div class="cards" style="grid-template-columns:1fr 1fr"><div class="card"><h3>1,500</h3>Products</div><div class="card"><h3>250</h3>Sellers</div><div class="card"><h3>220</h3>Orders seeded</div><div class="card"><h3>36</h3>Domain services</div></div><p>Payments run on a double-entry ledger; inventory, fraud, pricing, tax and recommendations are separate services backed by Postgres.</p><button class="add" onclick="closeModal()">Close</button>`;$('modal').classList.add('open')}
+function closeModal(){$('modal').classList.remove('open')}$('modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
+let toastT;function toast(m){$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('show'),2600)}
+let sec=28799;setInterval(()=>{sec--;const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec%3600/60)).padStart(2,'0'),s=String(sec%60).padStart(2,'0');$('count').textContent=`${h}:${m}:${s}`},1000);
+render();
+</script></body></html>

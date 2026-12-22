@@ -1,0 +1,1 @@
+"""SouqSphere catalog domain."""

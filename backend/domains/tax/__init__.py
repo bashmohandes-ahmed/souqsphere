@@ -1,0 +1,1 @@
+"""SouqSphere tax domain."""
