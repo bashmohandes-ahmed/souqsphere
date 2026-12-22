@@ -1,0 +1,29 @@
+{
+ "id": "p1362",
+ "sku": "SS-PHO-01362",
+ "name": "Lagoon Screen Protector Elite J561",
+ "brand": "Lagoon",
+ "category": "phones",
+ "price": 232.01,
+ "list_price": 436.83,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 18703,
+ "stock": 147,
+ "seller_id": "s112",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Lagoon Screen Protector Elite J561: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J561",
+  "weight_kg": 3.37,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "lagoon",
+  "elite"
+ ]
+}

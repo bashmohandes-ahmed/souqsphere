@@ -1,0 +1,29 @@
+{
+ "id": "p0917",
+ "sku": "SS-LUX-00917",
+ "name": "Sierra Leather Wallet Sport G116",
+ "brand": "Sierra",
+ "category": "luxury",
+ "price": 333.63,
+ "list_price": 535.34,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 44832,
+ "stock": 819,
+ "seller_id": "s167",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Sierra Leather Wallet Sport G116: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G116",
+  "weight_kg": 3.72,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "sierra",
+  "sport"
+ ]
+}

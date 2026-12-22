@@ -1,0 +1,29 @@
+{
+ "id": "p0980",
+ "sku": "SS-MOV-00980",
+ "name": "Delta Soundbar Flex R179",
+ "brand": "Delta",
+ "category": "movies",
+ "price": 783.48,
+ "list_price": 1416.78,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 12621,
+ "stock": 293,
+ "seller_id": "s230",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Delta Soundbar Flex R179: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R179",
+  "weight_kg": 5.05,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "delta",
+  "flex"
+ ]
+}

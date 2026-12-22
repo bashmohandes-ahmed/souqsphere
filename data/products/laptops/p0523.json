@@ -1,0 +1,29 @@
+{
+ "id": "p0523",
+ "sku": "SS-LAP-00523",
+ "name": "Haven USB-C Hub Plus C622",
+ "brand": "Haven",
+ "category": "laptops",
+ "price": 1291.34,
+ "list_price": 1406.32,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 30483,
+ "stock": 886,
+ "seller_id": "s023",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Haven USB-C Hub Plus C622: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C622",
+  "weight_kg": 5.15,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "haven",
+  "plus"
+ ]
+}

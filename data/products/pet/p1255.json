@@ -1,0 +1,29 @@
+{
+ "id": "p1255",
+ "sku": "SS-PET-01255",
+ "name": "TerraHome Cat Tree Max G454",
+ "brand": "TerraHome",
+ "category": "pet",
+ "price": 2194.47,
+ "list_price": 2550.26,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 34764,
+ "stock": 443,
+ "seller_id": "s005",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "TerraHome Cat Tree Max G454: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G454",
+  "weight_kg": 2.64,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "terrahome",
+  "max"
+ ]
+}

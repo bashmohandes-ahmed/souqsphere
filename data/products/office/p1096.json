@@ -1,0 +1,29 @@
+{
+ "id": "p1096",
+ "sku": "SS-OFF-01096",
+ "name": "OrbitX Notebook Pack Air D295",
+ "brand": "OrbitX",
+ "category": "office",
+ "price": 988.43,
+ "list_price": 1718.15,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 6425,
+ "stock": 463,
+ "seller_id": "s096",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "OrbitX Notebook Pack Air D295: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D295",
+  "weight_kg": 8.97,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "orbitx",
+  "air"
+ ]
+}

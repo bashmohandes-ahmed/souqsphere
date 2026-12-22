@@ -1,0 +1,29 @@
+{
+ "id": "p0963",
+ "sku": "SS-LAP-00963",
+ "name": "Summit Mechanical Keyboard Plus A162",
+ "brand": "Summit",
+ "category": "laptops",
+ "price": 812.86,
+ "list_price": 857.74,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 22374,
+ "stock": 405,
+ "seller_id": "s213",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Summit Mechanical Keyboard Plus A162: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A162",
+  "weight_kg": 13.07,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "summit",
+  "plus"
+ ]
+}

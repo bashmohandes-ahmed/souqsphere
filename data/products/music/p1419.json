@@ -1,0 +1,29 @@
+{
+ "id": "p1419",
+ "sku": "SS-MUS-01419",
+ "name": "BluePeak Acoustic Guitar Mini O618",
+ "brand": "BluePeak",
+ "category": "music",
+ "price": 1598.08,
+ "list_price": 2619.63,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 13971,
+ "stock": 244,
+ "seller_id": "s169",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "BluePeak Acoustic Guitar Mini O618: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O618",
+  "weight_kg": 8.71,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "bluepeak",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0192",
+ "sku": "SS-OUT-00192",
+ "name": "Ridge Trekking Poles Turbo J291",
+ "brand": "Ridge",
+ "category": "outdoors",
+ "price": 1110.79,
+ "list_price": 2063.82,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 6514,
+ "stock": 702,
+ "seller_id": "s192",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Ridge Trekking Poles Turbo J291: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J291",
+  "weight_kg": 6.68,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "ridge",
+  "turbo"
+ ]
+}

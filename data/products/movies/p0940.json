@@ -1,0 +1,29 @@
+{
+ "id": "p0940",
+ "sku": "SS-MOV-00940",
+ "name": "GoldenGate Streaming Stick Flex D139",
+ "brand": "GoldenGate",
+ "category": "movies",
+ "price": 1586.37,
+ "list_price": 1780.72,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 47639,
+ "stock": 810,
+ "seller_id": "s190",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "GoldenGate Streaming Stick Flex D139: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D139",
+  "weight_kg": 17.56,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "goldengate",
+  "flex"
+ ]
+}

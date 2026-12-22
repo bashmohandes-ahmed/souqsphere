@@ -1,0 +1,29 @@
+{
+ "id": "p1402",
+ "sku": "SS-PHO-01402",
+ "name": "UrbanNest Smartphone Elite X601",
+ "brand": "UrbanNest",
+ "category": "phones",
+ "price": 1098.69,
+ "list_price": 1242.97,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 8183,
+ "stock": 87,
+ "seller_id": "s152",
+ "prime": false,
+ "emoji": "📲",
+ "description": "UrbanNest Smartphone Elite X601: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X601",
+  "weight_kg": 17.54,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "urbannest",
+  "elite"
+ ]
+}

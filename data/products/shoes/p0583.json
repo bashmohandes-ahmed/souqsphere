@@ -1,0 +1,29 @@
+{
+ "id": "p0583",
+ "sku": "SS-SHO-00583",
+ "name": "Vertex Hiking Shoes Plus K682",
+ "brand": "Vertex",
+ "category": "shoes",
+ "price": 739.6,
+ "list_price": 1192.77,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 13088,
+ "stock": 99,
+ "seller_id": "s083",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Vertex Hiking Shoes Plus K682: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K682",
+  "weight_kg": 0.56,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "vertex",
+  "plus"
+ ]
+}

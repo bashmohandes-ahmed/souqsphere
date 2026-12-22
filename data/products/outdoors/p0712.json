@@ -1,0 +1,29 @@
+{
+ "id": "p0712",
+ "sku": "SS-OUT-00712",
+ "name": "Topaz Sleeping Bag Turbo J811",
+ "brand": "Topaz",
+ "category": "outdoors",
+ "price": 867.94,
+ "list_price": 1088.65,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 40709,
+ "stock": 249,
+ "seller_id": "s212",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Topaz Sleeping Bag Turbo J811: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J811",
+  "weight_kg": 17.26,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "topaz",
+  "turbo"
+ ]
+}

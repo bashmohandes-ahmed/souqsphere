@@ -1,0 +1,29 @@
+{
+ "id": "p0710",
+ "sku": "SS-SMA-00710",
+ "name": "Flora Smart Thermostat Studio H809",
+ "brand": "Flora",
+ "category": "smart-home",
+ "price": 2208.19,
+ "list_price": 3563.65,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 19242,
+ "stock": 223,
+ "seller_id": "s210",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Flora Smart Thermostat Studio H809: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H809",
+  "weight_kg": 17.11,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "flora",
+  "studio"
+ ]
+}

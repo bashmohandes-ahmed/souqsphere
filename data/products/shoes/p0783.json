@@ -1,0 +1,29 @@
+{
+ "id": "p0783",
+ "sku": "SS-SHO-00783",
+ "name": "Amber Hiking Shoes Plus C882",
+ "brand": "Amber",
+ "category": "shoes",
+ "price": 1779.74,
+ "list_price": 2772.57,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 11489,
+ "stock": 655,
+ "seller_id": "s033",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Amber Hiking Shoes Plus C882: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C882",
+  "weight_kg": 8.95,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "amber",
+  "plus"
+ ]
+}

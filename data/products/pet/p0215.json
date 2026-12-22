@@ -1,0 +1,29 @@
+{
+ "id": "p0215",
+ "sku": "SS-PET-00215",
+ "name": "BluePeak Dog Food Max G314",
+ "brand": "BluePeak",
+ "category": "pet",
+ "price": 291.52,
+ "list_price": 375.12,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 28125,
+ "stock": 865,
+ "seller_id": "s215",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "BluePeak Dog Food Max G314: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G314",
+  "weight_kg": 10.14,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "bluepeak",
+  "max"
+ ]
+}

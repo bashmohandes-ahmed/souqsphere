@@ -1,0 +1,29 @@
+{
+ "id": "p0819",
+ "sku": "SS-MUS-00819",
+ "name": "Umbra Acoustic Guitar Mini M918",
+ "brand": "Umbra",
+ "category": "music",
+ "price": 1161.59,
+ "list_price": 2164.16,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 41984,
+ "stock": 827,
+ "seller_id": "s069",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Umbra Acoustic Guitar Mini M918: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M918",
+  "weight_kg": 16.72,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "umbra",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0432",
+ "sku": "SS-OUT-00432",
+ "name": "VoltEdge Camping Tent Turbo P531",
+ "brand": "VoltEdge",
+ "category": "outdoors",
+ "price": 422.01,
+ "list_price": 542.1,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 5044,
+ "stock": 369,
+ "seller_id": "s182",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "VoltEdge Camping Tent Turbo P531: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P531",
+  "weight_kg": 4.61,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "voltedge",
+  "turbo"
+ ]
+}

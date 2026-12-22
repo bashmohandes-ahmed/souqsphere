@@ -1,0 +1,29 @@
+{
+ "id": "p1357",
+ "sku": "SS-LUX-01357",
+ "name": "Vertex Crystal Vase Sport E556",
+ "brand": "Vertex",
+ "category": "luxury",
+ "price": 1548.04,
+ "list_price": 2384.49,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 37374,
+ "stock": 534,
+ "seller_id": "s107",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Vertex Crystal Vase Sport E556: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E556",
+  "weight_kg": 3.49,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "vertex",
+  "sport"
+ ]
+}

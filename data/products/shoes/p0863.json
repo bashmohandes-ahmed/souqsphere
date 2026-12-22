@@ -1,0 +1,29 @@
+{
+ "id": "p0863",
+ "sku": "SS-SHO-00863",
+ "name": "TitanGear Leather Boots Plus E962",
+ "brand": "TitanGear",
+ "category": "shoes",
+ "price": 913.0,
+ "list_price": 1439.95,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 4154,
+ "stock": 674,
+ "seller_id": "s113",
+ "prime": true,
+ "emoji": "👟",
+ "description": "TitanGear Leather Boots Plus E962: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E962",
+  "weight_kg": 17.41,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "titangear",
+  "plus"
+ ]
+}

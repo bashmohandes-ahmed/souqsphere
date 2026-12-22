@@ -1,0 +1,29 @@
+{
+ "id": "p1099",
+ "sku": "SS-MUS-01099",
+ "name": "Vertex Studio Headphones Mini G298",
+ "brand": "Vertex",
+ "category": "music",
+ "price": 1759.04,
+ "list_price": 3129.74,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 1602,
+ "stock": 465,
+ "seller_id": "s099",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Vertex Studio Headphones Mini G298: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G298",
+  "weight_kg": 8.4,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "vertex",
+  "mini"
+ ]
+}

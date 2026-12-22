@@ -1,0 +1,29 @@
+{
+ "id": "p1237",
+ "sku": "SS-LUX-01237",
+ "name": "Wave Designer Watch Sport O436",
+ "brand": "Wave",
+ "category": "luxury",
+ "price": 281.4,
+ "list_price": 355.17,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 42547,
+ "stock": 781,
+ "seller_id": "s237",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Wave Designer Watch Sport O436: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O436",
+  "weight_kg": 2.43,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "wave",
+  "sport"
+ ]
+}

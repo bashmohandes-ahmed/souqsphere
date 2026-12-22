@@ -1,0 +1,29 @@
+{
+ "id": "p1162",
+ "sku": "SS-PHO-01162",
+ "name": "Lotus Screen Protector Elite R361",
+ "brand": "Lotus",
+ "category": "phones",
+ "price": 86.78,
+ "list_price": 139.79,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 30744,
+ "stock": 121,
+ "seller_id": "s162",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Lotus Screen Protector Elite R361: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R361",
+  "weight_kg": 16.36,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "lotus",
+  "elite"
+ ]
+}

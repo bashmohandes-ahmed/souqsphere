@@ -1,0 +1,29 @@
+{
+ "id": "p0912",
+ "sku": "SS-OUT-00912",
+ "name": "PureLeaf Sleeping Bag Turbo B111",
+ "brand": "PureLeaf",
+ "category": "outdoors",
+ "price": 882.66,
+ "list_price": 1395.88,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 32853,
+ "stock": 282,
+ "seller_id": "s162",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "PureLeaf Sleeping Bag Turbo B111: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B111",
+  "weight_kg": 14.63,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "pureleaf",
+  "turbo"
+ ]
+}

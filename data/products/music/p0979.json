@@ -1,0 +1,29 @@
+{
+ "id": "p0979",
+ "sku": "SS-MUS-00979",
+ "name": "Wave Drum Pad Mini Q178",
+ "brand": "Wave",
+ "category": "music",
+ "price": 120.06,
+ "list_price": 179.19,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 20481,
+ "stock": 23,
+ "seller_id": "s229",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Wave Drum Pad Mini Q178: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q178",
+  "weight_kg": 10.44,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "wave",
+  "mini"
+ ]
+}

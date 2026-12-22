@@ -1,0 +1,29 @@
+{
+ "id": "p0820",
+ "sku": "SS-MOV-00820",
+ "name": "Birch 4K Blu-ray Box Flex N919",
+ "brand": "Birch",
+ "category": "movies",
+ "price": 1057.0,
+ "list_price": 1659.98,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 4678,
+ "stock": 81,
+ "seller_id": "s070",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Birch 4K Blu-ray Box Flex N919: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N919",
+  "weight_kg": 3.0,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "birch",
+  "flex"
+ ]
+}

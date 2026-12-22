@@ -1,0 +1,29 @@
+{
+ "id": "p0335",
+ "sku": "SS-PET-00335",
+ "name": "EchoWave Aquarium Filter Max W434",
+ "brand": "EchoWave",
+ "category": "pet",
+ "price": 1181.18,
+ "list_price": 2092.01,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 46256,
+ "stock": 141,
+ "seller_id": "s085",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "EchoWave Aquarium Filter Max W434: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W434",
+  "weight_kg": 9.38,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "echowave",
+  "max"
+ ]
+}

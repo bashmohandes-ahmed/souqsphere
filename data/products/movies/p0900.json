@@ -1,0 +1,29 @@
+{
+ "id": "p0900",
+ "sku": "SS-MOV-00900",
+ "name": "Lumina Projector Screen Flex P999",
+ "brand": "Lumina",
+ "category": "movies",
+ "price": 116.92,
+ "list_price": 204.08,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 24501,
+ "stock": 159,
+ "seller_id": "s150",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Lumina Projector Screen Flex P999: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P999",
+  "weight_kg": 13.66,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "lumina",
+  "flex"
+ ]
+}

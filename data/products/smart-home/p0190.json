@@ -1,0 +1,29 @@
+{
+ "id": "p0190",
+ "sku": "SS-SMA-00190",
+ "name": "Aroma Smart Bulbs Studio H289",
+ "brand": "Aroma",
+ "category": "smart-home",
+ "price": 1352.24,
+ "list_price": 2094.94,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 27192,
+ "stock": 670,
+ "seller_id": "s190",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Aroma Smart Bulbs Studio H289: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H289",
+  "weight_kg": 1.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "aroma",
+  "studio"
+ ]
+}

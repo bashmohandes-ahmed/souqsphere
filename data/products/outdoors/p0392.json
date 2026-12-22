@@ -1,0 +1,29 @@
+{
+ "id": "p0392",
+ "sku": "SS-OUT-00392",
+ "name": "Pioneer Trekking Poles Turbo B491",
+ "brand": "Pioneer",
+ "category": "outdoors",
+ "price": 103.62,
+ "list_price": 115.21,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 38510,
+ "stock": 741,
+ "seller_id": "s142",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Pioneer Trekking Poles Turbo B491: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B491",
+  "weight_kg": 12.12,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "pioneer",
+  "turbo"
+ ]
+}

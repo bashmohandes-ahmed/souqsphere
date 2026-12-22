@@ -1,0 +1,29 @@
+{
+ "id": "p0957",
+ "sku": "SS-LUX-00957",
+ "name": "Opal Crystal Vase Sport U156",
+ "brand": "Opal",
+ "category": "luxury",
+ "price": 2119.41,
+ "list_price": 2693.16,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 40847,
+ "stock": 362,
+ "seller_id": "s207",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Opal Crystal Vase Sport U156: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U156",
+  "weight_kg": 16.7,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "luxury",
+  "opal",
+  "sport"
+ ]
+}

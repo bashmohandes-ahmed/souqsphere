@@ -1,0 +1,29 @@
+{
+ "id": "p1175",
+ "sku": "SS-PET-01175",
+ "name": "Sierra Leash Set Max E374",
+ "brand": "Sierra",
+ "category": "pet",
+ "price": 2141.79,
+ "list_price": 3877.8,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 44510,
+ "stock": 376,
+ "seller_id": "s175",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Sierra Leash Set Max E374: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E374",
+  "weight_kg": 3.31,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "sierra",
+  "max"
+ ]
+}

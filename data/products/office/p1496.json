@@ -1,0 +1,29 @@
+{
+ "id": "p1496",
+ "sku": "SS-OFF-01496",
+ "name": "Delta Notebook Pack Air N695",
+ "brand": "Delta",
+ "category": "office",
+ "price": 314.39,
+ "list_price": 393.28,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 15964,
+ "stock": 634,
+ "seller_id": "s246",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Delta Notebook Pack Air N695: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N695",
+  "weight_kg": 1.52,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "delta",
+  "air"
+ ]
+}

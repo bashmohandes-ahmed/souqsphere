@@ -1,0 +1,29 @@
+{
+ "id": "p1322",
+ "sku": "SS-PHO-01322",
+ "name": "Prism Fast Charger Elite V521",
+ "brand": "Prism",
+ "category": "phones",
+ "price": 1108.79,
+ "list_price": 1890.08,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 33907,
+ "stock": 71,
+ "seller_id": "s072",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Prism Fast Charger Elite V521: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V521",
+  "weight_kg": 1.62,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "prism",
+  "elite"
+ ]
+}

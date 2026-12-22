@@ -1,0 +1,29 @@
+{
+ "id": "p1075",
+ "sku": "SS-SOF-01075",
+ "name": "BluePeak Office Suite Max I274",
+ "brand": "BluePeak",
+ "category": "software",
+ "price": 1980.85,
+ "list_price": 2881.37,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 9380,
+ "stock": 655,
+ "seller_id": "s075",
+ "prime": false,
+ "emoji": "💿",
+ "description": "BluePeak Office Suite Max I274: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I274",
+  "weight_kg": 4.95,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "bluepeak",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0663",
+ "sku": "SS-SHO-00663",
+ "name": "Unity Leather Boots Plus M762",
+ "brand": "Unity",
+ "category": "shoes",
+ "price": 1097.77,
+ "list_price": 1723.09,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 40068,
+ "stock": 29,
+ "seller_id": "s163",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Unity Leather Boots Plus M762: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M762",
+  "weight_kg": 15.54,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "unity",
+  "plus"
+ ]
+}

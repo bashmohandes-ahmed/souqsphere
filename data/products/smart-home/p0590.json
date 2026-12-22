@@ -1,0 +1,29 @@
+{
+ "id": "p0590",
+ "sku": "SS-SMA-00590",
+ "name": "Zinc Smart Bulbs Studio R689",
+ "brand": "Zinc",
+ "category": "smart-home",
+ "price": 2340.28,
+ "list_price": 3596.56,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 19588,
+ "stock": 80,
+ "seller_id": "s090",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Zinc Smart Bulbs Studio R689: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R689",
+  "weight_kg": 7.17,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "zinc",
+  "studio"
+ ]
+}

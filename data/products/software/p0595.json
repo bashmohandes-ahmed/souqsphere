@@ -1,0 +1,29 @@
+{
+ "id": "p0595",
+ "sku": "SS-SOF-00595",
+ "name": "Solaris Design Tool Max W694",
+ "brand": "Solaris",
+ "category": "software",
+ "price": 802.45,
+ "list_price": 1338.52,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 5706,
+ "stock": 397,
+ "seller_id": "s095",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Solaris Design Tool Max W694: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W694",
+  "weight_kg": 10.06,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "solaris",
+  "max"
+ ]
+}

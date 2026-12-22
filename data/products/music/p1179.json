@@ -1,0 +1,29 @@
+{
+ "id": "p1179",
+ "sku": "SS-MUS-01179",
+ "name": "Unity Drum Pad Mini I378",
+ "brand": "Unity",
+ "category": "music",
+ "price": 2110.01,
+ "list_price": 2940.61,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 27836,
+ "stock": 742,
+ "seller_id": "s179",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Unity Drum Pad Mini I378: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I378",
+  "weight_kg": 9.03,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "unity",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1242",
+ "sku": "SS-PHO-01242",
+ "name": "AeroSound Foldable Phone Elite T441",
+ "brand": "AeroSound",
+ "category": "phones",
+ "price": 2266.67,
+ "list_price": 4256.83,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 45960,
+ "stock": 872,
+ "seller_id": "s242",
+ "prime": true,
+ "emoji": "📲",
+ "description": "AeroSound Foldable Phone Elite T441: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T441",
+  "weight_kg": 3.12,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "aerosound",
+  "elite"
+ ]
+}

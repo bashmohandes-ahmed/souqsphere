@@ -1,0 +1,29 @@
+{
+ "id": "p0135",
+ "sku": "SS-PET-00135",
+ "name": "Walnut Aquarium Filter Max E234",
+ "brand": "Walnut",
+ "category": "pet",
+ "price": 376.57,
+ "list_price": 480.42,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 3911,
+ "stock": 169,
+ "seller_id": "s135",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Walnut Aquarium Filter Max E234: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E234",
+  "weight_kg": 14.29,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "walnut",
+  "max"
+ ]
+}

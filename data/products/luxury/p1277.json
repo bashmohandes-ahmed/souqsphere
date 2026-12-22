@@ -1,0 +1,29 @@
+{
+ "id": "p1277",
+ "sku": "SS-LUX-01277",
+ "name": "Sable Silk Scarf Sport C476",
+ "brand": "Sable",
+ "category": "luxury",
+ "price": 923.37,
+ "list_price": 1115.8,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 6094,
+ "stock": 41,
+ "seller_id": "s027",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Sable Silk Scarf Sport C476: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C476",
+  "weight_kg": 9.29,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "sable",
+  "sport"
+ ]
+}

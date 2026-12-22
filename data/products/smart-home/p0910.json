@@ -1,0 +1,29 @@
+{
+ "id": "p0910",
+ "sku": "SS-SMA-00910",
+ "name": "Dune Smart Thermostat Studio Z109",
+ "brand": "Dune",
+ "category": "smart-home",
+ "price": 500.99,
+ "list_price": 937.74,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 46695,
+ "stock": 22,
+ "seller_id": "s160",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Dune Smart Thermostat Studio Z109: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z109",
+  "weight_kg": 0.81,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "dune",
+  "studio"
+ ]
+}

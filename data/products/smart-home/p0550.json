@@ -1,0 +1,29 @@
+{
+ "id": "p0550",
+ "sku": "SS-SMA-00550",
+ "name": "Delta Security Camera Studio D649",
+ "brand": "Delta",
+ "category": "smart-home",
+ "price": 502.44,
+ "list_price": 905.37,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 41340,
+ "stock": 821,
+ "seller_id": "s050",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Delta Security Camera Studio D649: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D649",
+  "weight_kg": 9.83,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "delta",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0072",
+ "sku": "SS-OUT-00072",
+ "name": "Lagoon Hiking Backpack Turbo T171",
+ "brand": "Lagoon",
+ "category": "outdoors",
+ "price": 1855.42,
+ "list_price": 3005.84,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 4588,
+ "stock": 680,
+ "seller_id": "s072",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Lagoon Hiking Backpack Turbo T171: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T171",
+  "weight_kg": 16.58,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "lagoon",
+  "turbo"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0403",
+ "sku": "SS-LAP-00403",
+ "name": "Granite Ultrabook Plus M502",
+ "brand": "Granite",
+ "category": "laptops",
+ "price": 1357.08,
+ "list_price": 2165.27,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 2219,
+ "stock": 859,
+ "seller_id": "s153",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Granite Ultrabook Plus M502: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M502",
+  "weight_kg": 15.26,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "granite",
+  "plus"
+ ]
+}

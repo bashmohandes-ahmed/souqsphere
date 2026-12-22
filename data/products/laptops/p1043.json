@@ -1,0 +1,29 @@
+{
+ "id": "p1043",
+ "sku": "SS-LAP-01043",
+ "name": "Opal Gaming Laptop Plus C242",
+ "brand": "Opal",
+ "category": "laptops",
+ "price": 1620.87,
+ "list_price": 2808.51,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 7267,
+ "stock": 712,
+ "seller_id": "s043",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Opal Gaming Laptop Plus C242: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C242",
+  "weight_kg": 3.4,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "opal",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0296",
+ "sku": "SS-OFF-00296",
+ "name": "AeroSound Notebook Pack Air J395",
+ "brand": "AeroSound",
+ "category": "office",
+ "price": 2418.1,
+ "list_price": 4566.8,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 46503,
+ "stock": 66,
+ "seller_id": "s046",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "AeroSound Notebook Pack Air J395: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J395",
+  "weight_kg": 9.94,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "aerosound",
+  "air"
+ ]
+}

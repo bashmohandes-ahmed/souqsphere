@@ -1,0 +1,29 @@
+{
+ "id": "p1223",
+ "sku": "SS-SHO-01223",
+ "name": "Echo Running Shoes Plus A422",
+ "brand": "Echo",
+ "category": "shoes",
+ "price": 271.39,
+ "list_price": 334.35,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 26766,
+ "stock": 260,
+ "seller_id": "s223",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Echo Running Shoes Plus A422: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A422",
+  "weight_kg": 15.55,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "echo",
+  "plus"
+ ]
+}

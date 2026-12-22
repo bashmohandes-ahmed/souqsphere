@@ -1,0 +1,29 @@
+{
+ "id": "p1270",
+ "sku": "SS-SMA-01270",
+ "name": "Harbor Video Doorbell Studio V469",
+ "brand": "Harbor",
+ "category": "smart-home",
+ "price": 2498.55,
+ "list_price": 4549.48,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 8478,
+ "stock": 216,
+ "seller_id": "s020",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Harbor Video Doorbell Studio V469: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V469",
+  "weight_kg": 15.55,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "harbor",
+  "studio"
+ ]
+}

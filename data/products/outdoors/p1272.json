@@ -1,0 +1,29 @@
+{
+ "id": "p1272",
+ "sku": "SS-OUT-01272",
+ "name": "Pulse Hiking Backpack Turbo X471",
+ "brand": "Pulse",
+ "category": "outdoors",
+ "price": 956.18,
+ "list_price": 1328.16,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 26146,
+ "stock": 91,
+ "seller_id": "s022",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Pulse Hiking Backpack Turbo X471: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X471",
+  "weight_kg": 0.47,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "pulse",
+  "turbo"
+ ]
+}

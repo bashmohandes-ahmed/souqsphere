@@ -1,0 +1,29 @@
+{
+ "id": "p0555",
+ "sku": "SS-SOF-00555",
+ "name": "AquaPure VPN Subscription Max I654",
+ "brand": "AquaPure",
+ "category": "software",
+ "price": 1643.22,
+ "list_price": 2097.65,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 3667,
+ "stock": 782,
+ "seller_id": "s055",
+ "prime": true,
+ "emoji": "💿",
+ "description": "AquaPure VPN Subscription Max I654: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I654",
+  "weight_kg": 17.94,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "aquapure",
+  "max"
+ ]
+}

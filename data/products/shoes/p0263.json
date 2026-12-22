@@ -1,0 +1,29 @@
+{
+ "id": "p0263",
+ "sku": "SS-SHO-00263",
+ "name": "Ember Leather Boots Plus C362",
+ "brand": "Ember",
+ "category": "shoes",
+ "price": 372.48,
+ "list_price": 529.61,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 14554,
+ "stock": 836,
+ "seller_id": "s013",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Ember Leather Boots Plus C362: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C362",
+  "weight_kg": 8.18,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "ember",
+  "plus"
+ ]
+}

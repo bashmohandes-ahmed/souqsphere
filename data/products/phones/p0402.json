@@ -1,0 +1,29 @@
+{
+ "id": "p0402",
+ "sku": "SS-PHO-00402",
+ "name": "Zephyr Smartphone Elite L501",
+ "brand": "Zephyr",
+ "category": "phones",
+ "price": 1987.67,
+ "list_price": 2373.03,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 32005,
+ "stock": 188,
+ "seller_id": "s152",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Zephyr Smartphone Elite L501: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L501",
+  "weight_kg": 16.51,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "zephyr",
+  "elite"
+ ]
+}

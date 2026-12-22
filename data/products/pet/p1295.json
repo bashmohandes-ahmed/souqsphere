@@ -1,0 +1,29 @@
+{
+ "id": "p1295",
+ "sku": "SS-PET-01295",
+ "name": "Ember Pet Carrier Max U494",
+ "brand": "Ember",
+ "category": "pet",
+ "price": 1115.49,
+ "list_price": 1631.17,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 29462,
+ "stock": 599,
+ "seller_id": "s045",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Ember Pet Carrier Max U494: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U494",
+  "weight_kg": 4.44,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "ember",
+  "max"
+ ]
+}

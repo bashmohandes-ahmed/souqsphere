@@ -1,0 +1,29 @@
+{
+ "id": "p0872",
+ "sku": "SS-OUT-00872",
+ "name": "Vapor Hiking Backpack Turbo N971",
+ "brand": "Vapor",
+ "category": "outdoors",
+ "price": 762.93,
+ "list_price": 1413.64,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 6367,
+ "stock": 103,
+ "seller_id": "s122",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Vapor Hiking Backpack Turbo N971: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N971",
+  "weight_kg": 13.08,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "vapor",
+  "turbo"
+ ]
+}

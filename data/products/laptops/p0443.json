@@ -1,0 +1,29 @@
+{
+ "id": "p0443",
+ "sku": "SS-LAP-00443",
+ "name": "Cedar Gaming Laptop Plus A542",
+ "brand": "Cedar",
+ "category": "laptops",
+ "price": 1496.24,
+ "list_price": 2311.55,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 45334,
+ "stock": 428,
+ "seller_id": "s193",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Cedar Gaming Laptop Plus A542: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A542",
+  "weight_kg": 9.83,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "cedar",
+  "plus"
+ ]
+}

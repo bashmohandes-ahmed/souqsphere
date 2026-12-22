@@ -1,0 +1,29 @@
+{
+ "id": "p1470",
+ "sku": "SS-SMA-01470",
+ "name": "Tundra Video Doorbell Studio N669",
+ "brand": "Tundra",
+ "category": "smart-home",
+ "price": 1346.11,
+ "list_price": 2176.2,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 47617,
+ "stock": 739,
+ "seller_id": "s220",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Tundra Video Doorbell Studio N669: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N669",
+  "weight_kg": 16.25,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "tundra",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1383",
+ "sku": "SS-SHO-01383",
+ "name": "Haven Hiking Shoes Plus E582",
+ "brand": "Haven",
+ "category": "shoes",
+ "price": 885.36,
+ "list_price": 1541.29,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 23462,
+ "stock": 396,
+ "seller_id": "s133",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Haven Hiking Shoes Plus E582: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E582",
+  "weight_kg": 3.27,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "haven",
+  "plus"
+ ]
+}

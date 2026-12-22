@@ -1,0 +1,29 @@
+{
+ "id": "p0715",
+ "sku": "SS-SOF-00715",
+ "name": "Zenith Video Editor Max M814",
+ "brand": "Zenith",
+ "category": "software",
+ "price": 1116.21,
+ "list_price": 1213.63,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 12619,
+ "stock": 328,
+ "seller_id": "s215",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Zenith Video Editor Max M814: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M814",
+  "weight_kg": 9.3,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "zenith",
+  "max"
+ ]
+}

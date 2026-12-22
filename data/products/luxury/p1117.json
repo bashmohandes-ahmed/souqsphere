@@ -1,0 +1,29 @@
+{
+ "id": "p1117",
+ "sku": "SS-LUX-01117",
+ "name": "Quest Leather Wallet Sport Y316",
+ "brand": "Quest",
+ "category": "luxury",
+ "price": 1616.25,
+ "list_price": 2145.35,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 45672,
+ "stock": 542,
+ "seller_id": "s117",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Quest Leather Wallet Sport Y316: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y316",
+  "weight_kg": 15.17,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "quest",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0635",
+ "sku": "SS-SOF-00635",
+ "name": "Wave Antivirus License Max K734",
+ "brand": "Wave",
+ "category": "software",
+ "price": 149.68,
+ "list_price": 214.68,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 11052,
+ "stock": 590,
+ "seller_id": "s135",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Wave Antivirus License Max K734: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K734",
+  "weight_kg": 13.78,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "wave",
+  "max"
+ ]
+}

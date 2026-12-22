@@ -1,0 +1,29 @@
+{
+ "id": "p1176",
+ "sku": "SS-OFF-01176",
+ "name": "Zephyr Monitor Arm Air F375",
+ "brand": "Zephyr",
+ "category": "office",
+ "price": 2495.82,
+ "list_price": 3663.62,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 28711,
+ "stock": 535,
+ "seller_id": "s176",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Zephyr Monitor Arm Air F375: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F375",
+  "weight_kg": 11.89,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "zephyr",
+  "air"
+ ]
+}

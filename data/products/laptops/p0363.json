@@ -1,0 +1,29 @@
+{
+ "id": "p0363",
+ "sku": "SS-LAP-00363",
+ "name": "Echo Mechanical Keyboard Plus Y462",
+ "brand": "Echo",
+ "category": "laptops",
+ "price": 338.11,
+ "list_price": 399.04,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 39700,
+ "stock": 382,
+ "seller_id": "s113",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Echo Mechanical Keyboard Plus Y462: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y462",
+  "weight_kg": 7.54,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "echo",
+  "plus"
+ ]
+}

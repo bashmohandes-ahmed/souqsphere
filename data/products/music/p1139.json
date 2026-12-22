@@ -1,0 +1,29 @@
+{
+ "id": "p1139",
+ "sku": "SS-MUS-01139",
+ "name": "Yield Violin Mini U338",
+ "brand": "Yield",
+ "category": "music",
+ "price": 2399.48,
+ "list_price": 4061.59,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 26837,
+ "stock": 654,
+ "seller_id": "s139",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Yield Violin Mini U338: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U338",
+  "weight_kg": 16.47,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "yield",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0830",
+ "sku": "SS-SMA-00830",
+ "name": "Drift Smart Lock Studio X929",
+ "brand": "Drift",
+ "category": "smart-home",
+ "price": 341.97,
+ "list_price": 634.77,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 38723,
+ "stock": 611,
+ "seller_id": "s080",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Drift Smart Lock Studio X929: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X929",
+  "weight_kg": 8.27,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "drift",
+  "studio"
+ ]
+}

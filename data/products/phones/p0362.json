@@ -1,0 +1,29 @@
+{
+ "id": "p0362",
+ "sku": "SS-PHO-00362",
+ "name": "Aroma Screen Protector Elite X461",
+ "brand": "Aroma",
+ "category": "phones",
+ "price": 297.83,
+ "list_price": 544.64,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 40283,
+ "stock": 226,
+ "seller_id": "s112",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Aroma Screen Protector Elite X461: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X461",
+  "weight_kg": 4.02,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "aroma",
+  "elite"
+ ]
+}

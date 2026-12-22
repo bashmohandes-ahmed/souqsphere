@@ -1,0 +1,29 @@
+{
+ "id": "p1002",
+ "sku": "SS-PHO-01002",
+ "name": "Drift Smartphone Elite N201",
+ "brand": "Drift",
+ "category": "phones",
+ "price": 370.92,
+ "list_price": 436.51,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 25560,
+ "stock": 630,
+ "seller_id": "s002",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Drift Smartphone Elite N201: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N201",
+  "weight_kg": 10.44,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "drift",
+  "elite"
+ ]
+}

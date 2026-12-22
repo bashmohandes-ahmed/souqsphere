@@ -1,0 +1,29 @@
+{
+ "id": "p1220",
+ "sku": "SS-MOV-01220",
+ "name": "MotionLab 4K Blu-ray Box Flex X419",
+ "brand": "MotionLab",
+ "category": "movies",
+ "price": 1836.79,
+ "list_price": 3385.2,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 38041,
+ "stock": 793,
+ "seller_id": "s220",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "MotionLab 4K Blu-ray Box Flex X419: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X419",
+  "weight_kg": 16.77,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "motionlab",
+  "flex"
+ ]
+}

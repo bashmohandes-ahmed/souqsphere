@@ -1,0 +1,29 @@
+{
+ "id": "p1335",
+ "sku": "SS-PET-01335",
+ "name": "Umbra Aquarium Filter Max I534",
+ "brand": "Umbra",
+ "category": "pet",
+ "price": 316.12,
+ "list_price": 411.99,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 29700,
+ "stock": 347,
+ "seller_id": "s085",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Umbra Aquarium Filter Max I534: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I534",
+  "weight_kg": 17.69,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "umbra",
+  "max"
+ ]
+}

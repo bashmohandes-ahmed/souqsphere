@@ -1,0 +1,29 @@
+{
+ "id": "p0496",
+ "sku": "SS-OFF-00496",
+ "name": "Harbor Notebook Pack Air B595",
+ "brand": "Harbor",
+ "category": "office",
+ "price": 361.27,
+ "list_price": 542.24,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 42602,
+ "stock": 168,
+ "seller_id": "s246",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Harbor Notebook Pack Air B595: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B595",
+  "weight_kg": 7.98,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "harbor",
+  "air"
+ ]
+}

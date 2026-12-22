@@ -1,0 +1,29 @@
+{
+ "id": "p0950",
+ "sku": "SS-SMA-00950",
+ "name": "Velvet Security Camera Studio N149",
+ "brand": "Velvet",
+ "category": "smart-home",
+ "price": 223.72,
+ "list_price": 255.61,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 10576,
+ "stock": 688,
+ "seller_id": "s200",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Velvet Security Camera Studio N149: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N149",
+  "weight_kg": 5.19,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "velvet",
+  "studio"
+ ]
+}

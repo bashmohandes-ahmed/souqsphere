@@ -1,0 +1,29 @@
+{
+ "id": "p1103",
+ "sku": "SS-SHO-01103",
+ "name": "Everest Sneakers Plus K302",
+ "brand": "Everest",
+ "category": "shoes",
+ "price": 521.62,
+ "list_price": 851.27,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 22003,
+ "stock": 753,
+ "seller_id": "s103",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Everest Sneakers Plus K302: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K302",
+  "weight_kg": 16.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "everest",
+  "plus"
+ ]
+}

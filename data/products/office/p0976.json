@@ -1,0 +1,29 @@
+{
+ "id": "p0976",
+ "sku": "SS-OFF-00976",
+ "name": "Nebula Monitor Arm Air N175",
+ "brand": "Nebula",
+ "category": "office",
+ "price": 362.37,
+ "list_price": 649.02,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 33829,
+ "stock": 692,
+ "seller_id": "s226",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Nebula Monitor Arm Air N175: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N175",
+  "weight_kg": 17.87,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "nebula",
+  "air"
+ ]
+}

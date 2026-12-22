@@ -1,0 +1,29 @@
+{
+ "id": "p0317",
+ "sku": "SS-LUX-00317",
+ "name": "Granite Leather Wallet Sport E416",
+ "brand": "Granite",
+ "category": "luxury",
+ "price": 478.44,
+ "list_price": 567.16,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 30596,
+ "stock": 510,
+ "seller_id": "s067",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Granite Leather Wallet Sport E416: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E416",
+  "weight_kg": 15.84,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "granite",
+  "sport"
+ ]
+}

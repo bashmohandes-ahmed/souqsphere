@@ -1,0 +1,29 @@
+{
+ "id": "p0955",
+ "sku": "SS-SOF-00955",
+ "name": "Amber VPN Subscription Max S154",
+ "brand": "Amber",
+ "category": "software",
+ "price": 1740.4,
+ "list_price": 2732.86,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 47826,
+ "stock": 644,
+ "seller_id": "s205",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Amber VPN Subscription Max S154: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S154",
+  "weight_kg": 9.57,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "amber",
+  "max"
+ ]
+}

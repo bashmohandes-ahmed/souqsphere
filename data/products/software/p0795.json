@@ -1,0 +1,29 @@
+{
+ "id": "p0795",
+ "sku": "SS-SOF-00795",
+ "name": "Yield Design Tool Max O894",
+ "brand": "Yield",
+ "category": "software",
+ "price": 554.63,
+ "list_price": 912.92,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27031,
+ "stock": 361,
+ "seller_id": "s045",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Yield Design Tool Max O894: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O894",
+  "weight_kg": 9.35,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "yield",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0670",
+ "sku": "SS-SMA-00670",
+ "name": "Pulse Video Doorbell Studio T769",
+ "brand": "Pulse",
+ "category": "smart-home",
+ "price": 396.37,
+ "list_price": 702.18,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 10842,
+ "stock": 76,
+ "seller_id": "s170",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Pulse Video Doorbell Studio T769: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T769",
+  "weight_kg": 13.55,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "pulse",
+  "studio"
+ ]
+}

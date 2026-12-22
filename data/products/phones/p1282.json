@@ -1,0 +1,29 @@
+{
+ "id": "p1282",
+ "sku": "SS-PHO-01282",
+ "name": "Oasis Phone Case Elite H481",
+ "brand": "Oasis",
+ "category": "phones",
+ "price": 1278.56,
+ "list_price": 1791.35,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 47209,
+ "stock": 582,
+ "seller_id": "s032",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Oasis Phone Case Elite H481: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H481",
+  "weight_kg": 14.65,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "oasis",
+  "elite"
+ ]
+}

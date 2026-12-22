@@ -1,0 +1,29 @@
+{
+ "id": "p0776",
+ "sku": "SS-OFF-00776",
+ "name": "VoltEdge Monitor Arm Air V875",
+ "brand": "VoltEdge",
+ "category": "office",
+ "price": 1395.56,
+ "list_price": 1677.34,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 31706,
+ "stock": 259,
+ "seller_id": "s026",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "VoltEdge Monitor Arm Air V875: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V875",
+  "weight_kg": 17.79,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "voltedge",
+  "air"
+ ]
+}

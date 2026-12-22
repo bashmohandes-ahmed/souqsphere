@@ -1,0 +1,29 @@
+{
+ "id": "p1432",
+ "sku": "SS-OUT-01432",
+ "name": "Drift Camping Tent Turbo B631",
+ "brand": "Drift",
+ "category": "outdoors",
+ "price": 1461.7,
+ "list_price": 2142.33,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 30848,
+ "stock": 809,
+ "seller_id": "s182",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Drift Camping Tent Turbo B631: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B631",
+  "weight_kg": 11.98,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "drift",
+  "turbo"
+ ]
+}

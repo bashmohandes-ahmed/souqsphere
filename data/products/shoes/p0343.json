@@ -1,0 +1,29 @@
+{
+ "id": "p0343",
+ "sku": "SS-SHO-00343",
+ "name": "Quest Sandals Plus E442",
+ "brand": "Quest",
+ "category": "shoes",
+ "price": 2387.55,
+ "list_price": 2667.31,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 42992,
+ "stock": 262,
+ "seller_id": "s093",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Quest Sandals Plus E442: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E442",
+  "weight_kg": 13.48,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "quest",
+  "plus"
+ ]
+}

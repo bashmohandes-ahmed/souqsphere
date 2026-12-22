@@ -1,0 +1,29 @@
+{
+ "id": "p1442",
+ "sku": "SS-PHO-01442",
+ "name": "Harbor Foldable Phone Elite L641",
+ "brand": "Harbor",
+ "category": "phones",
+ "price": 1256.4,
+ "list_price": 1903.01,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 18118,
+ "stock": 233,
+ "seller_id": "s192",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Harbor Foldable Phone Elite L641: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L641",
+  "weight_kg": 1.86,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "harbor",
+  "elite"
+ ]
+}

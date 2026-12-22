@@ -1,0 +1,29 @@
+{
+ "id": "p0463",
+ "sku": "SS-SHO-00463",
+ "name": "Wave Leather Boots Plus U562",
+ "brand": "Wave",
+ "category": "shoes",
+ "price": 1492.48,
+ "list_price": 2296.31,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 31897,
+ "stock": 650,
+ "seller_id": "s213",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Wave Leather Boots Plus U562: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U562",
+  "weight_kg": 9.72,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "wave",
+  "plus"
+ ]
+}

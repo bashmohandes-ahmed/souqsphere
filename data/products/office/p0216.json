@@ -1,0 +1,29 @@
+{
+ "id": "p0216",
+ "sku": "SS-OFF-00216",
+ "name": "Lotus Ergonomic Chair Air H315",
+ "brand": "Lotus",
+ "category": "office",
+ "price": 1918.97,
+ "list_price": 3029.03,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 36489,
+ "stock": 26,
+ "seller_id": "s216",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Lotus Ergonomic Chair Air H315: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H315",
+  "weight_kg": 11.0,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "lotus",
+  "air"
+ ]
+}

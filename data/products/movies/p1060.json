@@ -1,0 +1,29 @@
+{
+ "id": "p1060",
+ "sku": "SS-MOV-01060",
+ "name": "Skyline Home Theater Flex T259",
+ "brand": "Skyline",
+ "category": "movies",
+ "price": 1483.8,
+ "list_price": 2175.02,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 35428,
+ "stock": 658,
+ "seller_id": "s060",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Skyline Home Theater Flex T259: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T259",
+  "weight_kg": 5.61,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "skyline",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0312",
+ "sku": "SS-OUT-00312",
+ "name": "Willow Sleeping Bag Turbo Z411",
+ "brand": "Willow",
+ "category": "outdoors",
+ "price": 186.99,
+ "list_price": 205.86,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 31738,
+ "stock": 475,
+ "seller_id": "s062",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Willow Sleeping Bag Turbo Z411: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z411",
+  "weight_kg": 3.75,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "willow",
+  "turbo"
+ ]
+}

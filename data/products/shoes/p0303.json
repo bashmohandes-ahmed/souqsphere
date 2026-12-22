@@ -1,0 +1,29 @@
+{
+ "id": "p0303",
+ "sku": "SS-SHO-00303",
+ "name": "Umbra Sneakers Plus Q402",
+ "brand": "Umbra",
+ "category": "shoes",
+ "price": 2072.66,
+ "list_price": 3147.56,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 8459,
+ "stock": 443,
+ "seller_id": "s053",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Umbra Sneakers Plus Q402: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q402",
+  "weight_kg": 9.1,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "umbra",
+  "plus"
+ ]
+}

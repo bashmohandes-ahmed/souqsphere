@@ -1,0 +1,29 @@
+{
+ "id": "p0339",
+ "sku": "SS-MUS-00339",
+ "name": "Onyx Violin Mini A438",
+ "brand": "Onyx",
+ "category": "music",
+ "price": 700.83,
+ "list_price": 913.69,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 19507,
+ "stock": 789,
+ "seller_id": "s089",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Onyx Violin Mini A438: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A438",
+  "weight_kg": 5.27,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "onyx",
+  "mini"
+ ]
+}

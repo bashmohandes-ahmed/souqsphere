@@ -1,0 +1,29 @@
+{
+ "id": "p0423",
+ "sku": "SS-SHO-00423",
+ "name": "Solaris Running Shoes Plus G522",
+ "brand": "Solaris",
+ "category": "shoes",
+ "price": 1959.17,
+ "list_price": 2807.43,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 36246,
+ "stock": 384,
+ "seller_id": "s173",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Solaris Running Shoes Plus G522: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G522",
+  "weight_kg": 7.83,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "solaris",
+  "plus"
+ ]
+}

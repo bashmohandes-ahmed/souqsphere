@@ -1,0 +1,29 @@
+{
+ "id": "p0419",
+ "sku": "SS-MUS-00419",
+ "name": "PixelPro Acoustic Guitar Mini C518",
+ "brand": "PixelPro",
+ "category": "music",
+ "price": 1418.34,
+ "list_price": 2513.34,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 35429,
+ "stock": 339,
+ "seller_id": "s169",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "PixelPro Acoustic Guitar Mini C518: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C518",
+  "weight_kg": 6.97,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "pixelpro",
+  "mini"
+ ]
+}

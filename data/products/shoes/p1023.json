@@ -1,0 +1,29 @@
+{
+ "id": "p1023",
+ "sku": "SS-SHO-01023",
+ "name": "EchoWave Running Shoes Plus I222",
+ "brand": "EchoWave",
+ "category": "shoes",
+ "price": 1185.06,
+ "list_price": 1414.63,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 19123,
+ "stock": 828,
+ "seller_id": "s023",
+ "prime": true,
+ "emoji": "👟",
+ "description": "EchoWave Running Shoes Plus I222: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I222",
+  "weight_kg": 13.3,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "echowave",
+  "plus"
+ ]
+}

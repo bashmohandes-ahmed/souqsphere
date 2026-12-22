@@ -1,0 +1,29 @@
+{
+ "id": "p0322",
+ "sku": "SS-PHO-00322",
+ "name": "OrbitX Fast Charger Elite J421",
+ "brand": "OrbitX",
+ "category": "phones",
+ "price": 724.77,
+ "list_price": 999.02,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 36038,
+ "stock": 286,
+ "seller_id": "s072",
+ "prime": false,
+ "emoji": "📲",
+ "description": "OrbitX Fast Charger Elite J421: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J421",
+  "weight_kg": 14.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "orbitx",
+  "elite"
+ ]
+}

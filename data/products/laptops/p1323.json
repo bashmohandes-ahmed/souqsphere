@@ -1,0 +1,29 @@
+{
+ "id": "p1323",
+ "sku": "SS-LAP-01323",
+ "name": "Wave USB-C Hub Plus W522",
+ "brand": "Wave",
+ "category": "laptops",
+ "price": 790.12,
+ "list_price": 1489.1,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 4031,
+ "stock": 402,
+ "seller_id": "s073",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Wave USB-C Hub Plus W522: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W522",
+  "weight_kg": 13.69,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "wave",
+  "plus"
+ ]
+}

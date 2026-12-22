@@ -1,0 +1,29 @@
+{
+ "id": "p0037",
+ "sku": "SS-LUX-00037",
+ "name": "Yonder Designer Watch Sport K136",
+ "brand": "Yonder",
+ "category": "luxury",
+ "price": 1342.49,
+ "list_price": 1569.58,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 30321,
+ "stock": 255,
+ "seller_id": "s037",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Yonder Designer Watch Sport K136: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K136",
+  "weight_kg": 15.75,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "yonder",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0677",
+ "sku": "SS-LUX-00677",
+ "name": "PixelPro Silk Scarf Sport A776",
+ "brand": "PixelPro",
+ "category": "luxury",
+ "price": 1138.42,
+ "list_price": 1737.37,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 31010,
+ "stock": 733,
+ "seller_id": "s177",
+ "prime": true,
+ "emoji": "✨",
+ "description": "PixelPro Silk Scarf Sport A776: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A776",
+  "weight_kg": 11.86,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "pixelpro",
+  "sport"
+ ]
+}

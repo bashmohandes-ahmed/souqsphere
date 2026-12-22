@@ -1,0 +1,29 @@
+{
+ "id": "p0672",
+ "sku": "SS-OUT-00672",
+ "name": "Xenon Hiking Backpack Turbo V771",
+ "brand": "Xenon",
+ "category": "outdoors",
+ "price": 949.32,
+ "list_price": 1656.12,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 29113,
+ "stock": 820,
+ "seller_id": "s172",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Xenon Hiking Backpack Turbo V771: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V771",
+  "weight_kg": 10.36,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "xenon",
+  "turbo"
+ ]
+}

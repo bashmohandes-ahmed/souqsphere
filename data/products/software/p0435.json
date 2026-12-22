@@ -1,0 +1,29 @@
+{
+ "id": "p0435",
+ "sku": "SS-SOF-00435",
+ "name": "Ember Antivirus License Max S534",
+ "brand": "Ember",
+ "category": "software",
+ "price": 826.87,
+ "list_price": 1103.48,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 42669,
+ "stock": 608,
+ "seller_id": "s185",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Ember Antivirus License Max S534: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S534",
+  "weight_kg": 2.54,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "ember",
+  "max"
+ ]
+}

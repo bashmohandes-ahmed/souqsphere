@@ -1,0 +1,29 @@
+{
+ "id": "p0002",
+ "sku": "SS-PHO-00002",
+ "name": "VoltEdge Smartphone Elite B101",
+ "brand": "VoltEdge",
+ "category": "phones",
+ "price": 1692.69,
+ "list_price": 3060.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 27654,
+ "stock": 32,
+ "seller_id": "s002",
+ "prime": true,
+ "emoji": "📲",
+ "description": "VoltEdge Smartphone Elite B101: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B101",
+  "weight_kg": 0.63,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "voltedge",
+  "elite"
+ ]
+}

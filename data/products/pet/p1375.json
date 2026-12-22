@@ -1,0 +1,29 @@
+{
+ "id": "p1375",
+ "sku": "SS-PET-01375",
+ "name": "Quest Leash Set Max W574",
+ "brand": "Quest",
+ "category": "pet",
+ "price": 1337.01,
+ "list_price": 1483.34,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 45775,
+ "stock": 125,
+ "seller_id": "s125",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Quest Leash Set Max W574: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W574",
+  "weight_kg": 14.97,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "quest",
+  "max"
+ ]
+}

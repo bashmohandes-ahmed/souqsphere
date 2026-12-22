@@ -1,0 +1,29 @@
+{
+ "id": "p1463",
+ "sku": "SS-SHO-01463",
+ "name": "NovaTech Leather Boots Plus G662",
+ "brand": "NovaTech",
+ "category": "shoes",
+ "price": 1189.1,
+ "list_price": 1858.75,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 38504,
+ "stock": 207,
+ "seller_id": "s213",
+ "prime": true,
+ "emoji": "👟",
+ "description": "NovaTech Leather Boots Plus G662: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G662",
+  "weight_kg": 9.09,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "novatech",
+  "plus"
+ ]
+}

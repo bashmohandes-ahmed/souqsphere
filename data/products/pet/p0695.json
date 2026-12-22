@@ -1,0 +1,29 @@
+{
+ "id": "p0695",
+ "sku": "SS-PET-00695",
+ "name": "Haven Pet Carrier Max S794",
+ "brand": "Haven",
+ "category": "pet",
+ "price": 270.53,
+ "list_price": 371.64,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 3712,
+ "stock": 204,
+ "seller_id": "s195",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Haven Pet Carrier Max S794: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S794",
+  "weight_kg": 4.88,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "haven",
+  "max"
+ ]
+}

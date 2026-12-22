@@ -1,0 +1,29 @@
+{
+ "id": "p1500",
+ "sku": "SS-MOV-01500",
+ "name": "AeroSound Projector Screen Flex R699",
+ "brand": "AeroSound",
+ "category": "movies",
+ "price": 1039.74,
+ "list_price": 1809.98,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 15011,
+ "stock": 867,
+ "seller_id": "s250",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "AeroSound Projector Screen Flex R699: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R699",
+  "weight_kg": 13.22,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "aerosound",
+  "flex"
+ ]
+}

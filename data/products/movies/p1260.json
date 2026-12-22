@@ -1,0 +1,29 @@
+{
+ "id": "p1260",
+ "sku": "SS-MOV-01260",
+ "name": "Drift Home Theater Flex L459",
+ "brand": "Drift",
+ "category": "movies",
+ "price": 94.43,
+ "list_price": 120.04,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 28604,
+ "stock": 118,
+ "seller_id": "s010",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Drift Home Theater Flex L459: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L459",
+  "weight_kg": 17.91,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "drift",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0416",
+ "sku": "SS-OFF-00416",
+ "name": "Lagoon Ergonomic Chair Air Z515",
+ "brand": "Lagoon",
+ "category": "office",
+ "price": 2309.85,
+ "list_price": 3769.13,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 35591,
+ "stock": 577,
+ "seller_id": "s166",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Lagoon Ergonomic Chair Air Z515: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z515",
+  "weight_kg": 11.88,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "lagoon",
+  "air"
+ ]
+}

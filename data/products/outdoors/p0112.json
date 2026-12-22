@@ -1,0 +1,29 @@
+{
+ "id": "p0112",
+ "sku": "SS-OUT-00112",
+ "name": "UrbanNest Sleeping Bag Turbo H211",
+ "brand": "UrbanNest",
+ "category": "outdoors",
+ "price": 617.26,
+ "list_price": 1138.49,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 29546,
+ "stock": 249,
+ "seller_id": "s112",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "UrbanNest Sleeping Bag Turbo H211: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H211",
+  "weight_kg": 13.53,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "urbannest",
+  "turbo"
+ ]
+}

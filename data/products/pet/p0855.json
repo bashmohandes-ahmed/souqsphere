@@ -1,0 +1,29 @@
+{
+ "id": "p0855",
+ "sku": "SS-PET-00855",
+ "name": "Onyx Cat Tree Max W954",
+ "brand": "Onyx",
+ "category": "pet",
+ "price": 849.02,
+ "list_price": 1591.24,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 3938,
+ "stock": 61,
+ "seller_id": "s105",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Onyx Cat Tree Max W954: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W954",
+  "weight_kg": 6.46,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "onyx",
+  "max"
+ ]
+}

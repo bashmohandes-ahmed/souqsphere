@@ -1,0 +1,29 @@
+{
+ "id": "p1219",
+ "sku": "SS-MUS-01219",
+ "name": "CraftHouse Acoustic Guitar Mini W418",
+ "brand": "CraftHouse",
+ "category": "music",
+ "price": 2213.98,
+ "list_price": 3071.59,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 9214,
+ "stock": 241,
+ "seller_id": "s219",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "CraftHouse Acoustic Guitar Mini W418: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W418",
+  "weight_kg": 2.1,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "crafthouse",
+  "mini"
+ ]
+}

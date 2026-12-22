@@ -1,0 +1,29 @@
+{
+ "id": "p0576",
+ "sku": "SS-OFF-00576",
+ "name": "Nomad Monitor Arm Air D675",
+ "brand": "Nomad",
+ "category": "office",
+ "price": 410.66,
+ "list_price": 456.92,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 19330,
+ "stock": 20,
+ "seller_id": "s076",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Nomad Monitor Arm Air D675: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D675",
+  "weight_kg": 5.81,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "nomad",
+  "air"
+ ]
+}

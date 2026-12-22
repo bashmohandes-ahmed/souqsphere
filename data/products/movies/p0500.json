@@ -1,0 +1,29 @@
+{
+ "id": "p0500",
+ "sku": "SS-MOV-00500",
+ "name": "Xenon Projector Screen Flex F599",
+ "brand": "Xenon",
+ "category": "movies",
+ "price": 623.92,
+ "list_price": 973.85,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 18675,
+ "stock": 797,
+ "seller_id": "s250",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Xenon Projector Screen Flex F599: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F599",
+  "weight_kg": 16.95,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "xenon",
+  "flex"
+ ]
+}

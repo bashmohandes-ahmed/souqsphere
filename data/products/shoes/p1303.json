@@ -1,0 +1,29 @@
+{
+ "id": "p1303",
+ "sku": "SS-SHO-01303",
+ "name": "Cedar Sneakers Plus C502",
+ "brand": "Cedar",
+ "category": "shoes",
+ "price": 1271.04,
+ "list_price": 1969.49,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 39462,
+ "stock": 873,
+ "seller_id": "s053",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Cedar Sneakers Plus C502: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C502",
+  "weight_kg": 15.18,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "cedar",
+  "plus"
+ ]
+}

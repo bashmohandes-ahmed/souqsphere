@@ -1,0 +1,29 @@
+{
+ "id": "p1397",
+ "sku": "SS-LUX-01397",
+ "name": "Yield Cashmere Sweater Sport S596",
+ "brand": "Yield",
+ "category": "luxury",
+ "price": 209.02,
+ "list_price": 321.06,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 14789,
+ "stock": 706,
+ "seller_id": "s147",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Yield Cashmere Sweater Sport S596: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S596",
+  "weight_kg": 7.69,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "yield",
+  "sport"
+ ]
+}

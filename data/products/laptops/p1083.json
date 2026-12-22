@@ -1,0 +1,29 @@
+{
+ "id": "p1083",
+ "sku": "SS-LAP-01083",
+ "name": "TerraHome Laptop Stand Plus Q282",
+ "brand": "TerraHome",
+ "category": "laptops",
+ "price": 2311.6,
+ "list_price": 2772.77,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 31791,
+ "stock": 527,
+ "seller_id": "s083",
+ "prime": true,
+ "emoji": "💻",
+ "description": "TerraHome Laptop Stand Plus Q282: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q282",
+  "weight_kg": 2.18,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "terrahome",
+  "plus"
+ ]
+}

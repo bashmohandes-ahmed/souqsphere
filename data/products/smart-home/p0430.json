@@ -1,0 +1,29 @@
+{
+ "id": "p0430",
+ "sku": "SS-SMA-00430",
+ "name": "Xylem Smart Lock Studio N529",
+ "brand": "Xylem",
+ "category": "smart-home",
+ "price": 1812.76,
+ "list_price": 2765.56,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 15911,
+ "stock": 585,
+ "seller_id": "s180",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Xylem Smart Lock Studio N529: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N529",
+  "weight_kg": 9.43,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "xylem",
+  "studio"
+ ]
+}

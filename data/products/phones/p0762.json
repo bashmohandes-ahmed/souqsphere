@@ -1,0 +1,29 @@
+{
+ "id": "p0762",
+ "sku": "SS-PHO-00762",
+ "name": "Zinc Screen Protector Elite H861",
+ "brand": "Zinc",
+ "category": "phones",
+ "price": 2480.98,
+ "list_price": 4434.02,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 26923,
+ "stock": 615,
+ "seller_id": "s012",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Zinc Screen Protector Elite H861: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H861",
+  "weight_kg": 2.65,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "zinc",
+  "elite"
+ ]
+}

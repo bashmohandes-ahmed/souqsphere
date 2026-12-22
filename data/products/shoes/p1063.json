@@ -1,0 +1,29 @@
+{
+ "id": "p1063",
+ "sku": "SS-SHO-01063",
+ "name": "Mirage Leather Boots Plus W262",
+ "brand": "Mirage",
+ "category": "shoes",
+ "price": 1309.66,
+ "list_price": 2421.66,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 35167,
+ "stock": 152,
+ "seller_id": "s063",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Mirage Leather Boots Plus W262: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W262",
+  "weight_kg": 13.36,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "mirage",
+  "plus"
+ ]
+}

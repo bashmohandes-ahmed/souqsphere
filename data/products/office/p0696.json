@@ -1,0 +1,29 @@
+{
+ "id": "p0696",
+ "sku": "SS-OFF-00696",
+ "name": "Tundra Notebook Pack Air T795",
+ "brand": "Tundra",
+ "category": "office",
+ "price": 1964.12,
+ "list_price": 3704.34,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 9599,
+ "stock": 859,
+ "seller_id": "s196",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Tundra Notebook Pack Air T795: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T795",
+  "weight_kg": 1.21,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "tundra",
+  "air"
+ ]
+}

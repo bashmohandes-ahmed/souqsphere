@@ -1,0 +1,29 @@
+{
+ "id": "p0077",
+ "sku": "SS-LUX-00077",
+ "name": "EchoWave Silk Scarf Sport Y176",
+ "brand": "EchoWave",
+ "category": "luxury",
+ "price": 1637.83,
+ "list_price": 2367.06,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 14008,
+ "stock": 523,
+ "seller_id": "s077",
+ "prime": true,
+ "emoji": "✨",
+ "description": "EchoWave Silk Scarf Sport Y176: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y176",
+  "weight_kg": 8.57,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "echowave",
+  "sport"
+ ]
+}

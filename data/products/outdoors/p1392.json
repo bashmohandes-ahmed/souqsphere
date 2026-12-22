@@ -1,0 +1,29 @@
+{
+ "id": "p1392",
+ "sku": "SS-OUT-01392",
+ "name": "MotionLab Trekking Poles Turbo N591",
+ "brand": "MotionLab",
+ "category": "outdoors",
+ "price": 483.47,
+ "list_price": 786.26,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 45418,
+ "stock": 694,
+ "seller_id": "s142",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "MotionLab Trekking Poles Turbo N591: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N591",
+  "weight_kg": 9.64,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "motionlab",
+  "turbo"
+ ]
+}

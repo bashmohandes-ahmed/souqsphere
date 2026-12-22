@@ -1,0 +1,29 @@
+{
+ "id": "p0376",
+ "sku": "SS-OFF-00376",
+ "name": "Prism Monitor Arm Air L475",
+ "brand": "Prism",
+ "category": "office",
+ "price": 1344.92,
+ "list_price": 2016.73,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 14597,
+ "stock": 854,
+ "seller_id": "s126",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Prism Monitor Arm Air L475: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L475",
+  "weight_kg": 0.16,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "prism",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0535",
+ "sku": "SS-PET-00535",
+ "name": "Echo Aquarium Filter Max O634",
+ "brand": "Echo",
+ "category": "pet",
+ "price": 587.62,
+ "list_price": 1088.28,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 38322,
+ "stock": 111,
+ "seller_id": "s035",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Echo Aquarium Filter Max O634: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O634",
+  "weight_kg": 2.88,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "echo",
+  "max"
+ ]
+}

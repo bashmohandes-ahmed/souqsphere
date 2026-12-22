@@ -1,0 +1,29 @@
+{
+ "id": "p1030",
+ "sku": "SS-SMA-01030",
+ "name": "Jade Smart Lock Studio P229",
+ "brand": "Jade",
+ "category": "smart-home",
+ "price": 1595.11,
+ "list_price": 1960.75,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 22617,
+ "stock": 55,
+ "seller_id": "s030",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Jade Smart Lock Studio P229: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P229",
+  "weight_kg": 11.6,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "jade",
+  "studio"
+ ]
+}

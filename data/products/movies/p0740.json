@@ -1,0 +1,29 @@
+{
+ "id": "p0740",
+ "sku": "SS-MOV-00740",
+ "name": "PureLeaf Streaming Stick Flex L839",
+ "brand": "PureLeaf",
+ "category": "movies",
+ "price": 2146.63,
+ "list_price": 2509.41,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 17254,
+ "stock": 751,
+ "seller_id": "s240",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "PureLeaf Streaming Stick Flex L839: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L839",
+  "weight_kg": 15.97,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "pureleaf",
+  "flex"
+ ]
+}

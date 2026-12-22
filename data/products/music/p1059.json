@@ -1,0 +1,29 @@
+{
+ "id": "p1059",
+ "sku": "SS-MUS-01059",
+ "name": "Zenith MIDI Keyboard Mini S258",
+ "brand": "Zenith",
+ "category": "music",
+ "price": 1583.18,
+ "list_price": 2651.87,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 12657,
+ "stock": 25,
+ "seller_id": "s059",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Zenith MIDI Keyboard Mini S258: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S258",
+  "weight_kg": 12.98,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "zenith",
+  "mini"
+ ]
+}

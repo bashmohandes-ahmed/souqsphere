@@ -1,0 +1,29 @@
+{
+ "id": "p0616",
+ "sku": "SS-OFF-00616",
+ "name": "GlowLab Ergonomic Chair Air R715",
+ "brand": "GlowLab",
+ "category": "office",
+ "price": 2002.35,
+ "list_price": 2483.32,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 20021,
+ "stock": 729,
+ "seller_id": "s116",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "GlowLab Ergonomic Chair Air R715: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R715",
+  "weight_kg": 17.41,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "glowlab",
+  "air"
+ ]
+}

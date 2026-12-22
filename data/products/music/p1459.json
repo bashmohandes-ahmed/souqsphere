@@ -1,0 +1,29 @@
+{
+ "id": "p1459",
+ "sku": "SS-MUS-01459",
+ "name": "Cobalt MIDI Keyboard Mini C658",
+ "brand": "Cobalt",
+ "category": "music",
+ "price": 967.41,
+ "list_price": 1185.09,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 34369,
+ "stock": 71,
+ "seller_id": "s209",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Cobalt MIDI Keyboard Mini C658: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C658",
+  "weight_kg": 8.24,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "cobalt",
+  "mini"
+ ]
+}

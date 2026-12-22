@@ -1,0 +1,29 @@
+{
+ "id": "p0075",
+ "sku": "SS-SOF-00075",
+ "name": "PixelPro Office Suite Max W174",
+ "brand": "PixelPro",
+ "category": "software",
+ "price": 2350.27,
+ "list_price": 3820.88,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 40341,
+ "stock": 582,
+ "seller_id": "s075",
+ "prime": true,
+ "emoji": "💿",
+ "description": "PixelPro Office Suite Max W174: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W174",
+  "weight_kg": 5.49,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "pixelpro",
+  "max"
+ ]
+}

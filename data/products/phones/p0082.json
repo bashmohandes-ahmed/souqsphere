@@ -1,0 +1,29 @@
+{
+ "id": "p0082",
+ "sku": "SS-PHO-00082",
+ "name": "Vista Phone Case Elite D181",
+ "brand": "Vista",
+ "category": "phones",
+ "price": 1237.97,
+ "list_price": 1556.61,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 366,
+ "stock": 768,
+ "seller_id": "s082",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Vista Phone Case Elite D181: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D181",
+  "weight_kg": 15.5,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "vista",
+  "elite"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0683",
+ "sku": "SS-LAP-00683",
+ "name": "Onyx Laptop Stand Plus G782",
+ "brand": "Onyx",
+ "category": "laptops",
+ "price": 2093.64,
+ "list_price": 3246.17,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 29527,
+ "stock": 468,
+ "seller_id": "s183",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Onyx Laptop Stand Plus G782: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G782",
+  "weight_kg": 11.89,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "onyx",
+  "plus"
+ ]
+}

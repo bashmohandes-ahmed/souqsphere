@@ -1,0 +1,29 @@
+{
+ "id": "p1163",
+ "sku": "SS-LAP-01163",
+ "name": "Umbra Mechanical Keyboard Plus S362",
+ "brand": "Umbra",
+ "category": "laptops",
+ "price": 112.93,
+ "list_price": 147.53,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 6327,
+ "stock": 801,
+ "seller_id": "s163",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Umbra Mechanical Keyboard Plus S362: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S362",
+  "weight_kg": 2.32,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "umbra",
+  "plus"
+ ]
+}

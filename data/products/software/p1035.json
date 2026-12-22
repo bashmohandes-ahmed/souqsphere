@@ -1,0 +1,29 @@
+{
+ "id": "p1035",
+ "sku": "SS-SOF-01035",
+ "name": "TitanGear Antivirus License Max U234",
+ "brand": "TitanGear",
+ "category": "software",
+ "price": 1330.04,
+ "list_price": 1796.56,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 40011,
+ "stock": 667,
+ "seller_id": "s035",
+ "prime": true,
+ "emoji": "💿",
+ "description": "TitanGear Antivirus License Max U234: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U234",
+  "weight_kg": 15.46,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "titangear",
+  "max"
+ ]
+}

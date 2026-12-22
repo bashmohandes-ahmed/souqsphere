@@ -1,0 +1,29 @@
+{
+ "id": "p0259",
+ "sku": "SS-MUS-00259",
+ "name": "NovaTech MIDI Keyboard Mini Y358",
+ "brand": "NovaTech",
+ "category": "music",
+ "price": 1427.62,
+ "list_price": 2033.66,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 25029,
+ "stock": 514,
+ "seller_id": "s009",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "NovaTech MIDI Keyboard Mini Y358: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y358",
+  "weight_kg": 9.54,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "novatech",
+  "mini"
+ ]
+}

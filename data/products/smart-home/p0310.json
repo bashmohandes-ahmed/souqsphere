@@ -1,0 +1,29 @@
+{
+ "id": "p0310",
+ "sku": "SS-SMA-00310",
+ "name": "PureLeaf Smart Thermostat Studio X409",
+ "brand": "PureLeaf",
+ "category": "smart-home",
+ "price": 1917.79,
+ "list_price": 2692.77,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 32642,
+ "stock": 642,
+ "seller_id": "s060",
+ "prime": false,
+ "emoji": "💡",
+ "description": "PureLeaf Smart Thermostat Studio X409: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X409",
+  "weight_kg": 9.87,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "pureleaf",
+  "studio"
+ ]
+}

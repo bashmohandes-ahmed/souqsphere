@@ -1,0 +1,29 @@
+{
+ "id": "p0620",
+ "sku": "SS-MOV-00620",
+ "name": "Aroma 4K Blu-ray Box Flex V719",
+ "brand": "Aroma",
+ "category": "movies",
+ "price": 1523.97,
+ "list_price": 1986.81,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 4186,
+ "stock": 344,
+ "seller_id": "s120",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Aroma 4K Blu-ray Box Flex V719: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V719",
+  "weight_kg": 17.79,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "aroma",
+  "flex"
+ ]
+}

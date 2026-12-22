@@ -1,0 +1,29 @@
+{
+ "id": "p0136",
+ "sku": "SS-OFF-00136",
+ "name": "Dune Desk Organizer Air F235",
+ "brand": "Dune",
+ "category": "office",
+ "price": 1489.04,
+ "list_price": 2606.72,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 28783,
+ "stock": 127,
+ "seller_id": "s136",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Dune Desk Organizer Air F235: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F235",
+  "weight_kg": 8.49,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "dune",
+  "air"
+ ]
+}

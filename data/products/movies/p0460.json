@@ -1,0 +1,29 @@
+{
+ "id": "p0460",
+ "sku": "SS-MOV-00460",
+ "name": "Nebula Home Theater Flex R559",
+ "brand": "Nebula",
+ "category": "movies",
+ "price": 289.89,
+ "list_price": 391.12,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 11309,
+ "stock": 833,
+ "seller_id": "s210",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Nebula Home Theater Flex R559: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R559",
+  "weight_kg": 12.16,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "nebula",
+  "flex"
+ ]
+}

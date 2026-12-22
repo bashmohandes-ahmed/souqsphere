@@ -1,0 +1,29 @@
+{
+ "id": "p1095",
+ "sku": "SS-PET-01095",
+ "name": "FlexFit Pet Carrier Max C294",
+ "brand": "FlexFit",
+ "category": "pet",
+ "price": 1046.92,
+ "list_price": 1138.62,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 33047,
+ "stock": 34,
+ "seller_id": "s095",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "FlexFit Pet Carrier Max C294: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C294",
+  "weight_kg": 7.72,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "flexfit",
+  "max"
+ ]
+}

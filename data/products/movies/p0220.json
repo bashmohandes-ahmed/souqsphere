@@ -1,0 +1,29 @@
+{
+ "id": "p0220",
+ "sku": "SS-MOV-00220",
+ "name": "Pioneer 4K Blu-ray Box Flex L319",
+ "brand": "Pioneer",
+ "category": "movies",
+ "price": 943.22,
+ "list_price": 1354.09,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 20426,
+ "stock": 738,
+ "seller_id": "s220",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Pioneer 4K Blu-ray Box Flex L319: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L319",
+  "weight_kg": 5.91,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "pioneer",
+  "flex"
+ ]
+}

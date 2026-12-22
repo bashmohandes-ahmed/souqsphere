@@ -1,0 +1,29 @@
+{
+ "id": "p0755",
+ "sku": "SS-SOF-00755",
+ "name": "Vertex VPN Subscription Max A854",
+ "brand": "Vertex",
+ "category": "software",
+ "price": 1102.1,
+ "list_price": 1372.66,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 18406,
+ "stock": 216,
+ "seller_id": "s005",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Vertex VPN Subscription Max A854: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A854",
+  "weight_kg": 2.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "vertex",
+  "max"
+ ]
+}

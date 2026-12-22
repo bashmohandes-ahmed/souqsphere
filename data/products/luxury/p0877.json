@@ -1,0 +1,29 @@
+{
+ "id": "p0877",
+ "sku": "SS-LUX-00877",
+ "name": "Summit Silk Scarf Sport S976",
+ "brand": "Summit",
+ "category": "luxury",
+ "price": 883.69,
+ "list_price": 1164.6,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 21279,
+ "stock": 865,
+ "seller_id": "s127",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Summit Silk Scarf Sport S976: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S976",
+  "weight_kg": 6.75,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "summit",
+  "sport"
+ ]
+}

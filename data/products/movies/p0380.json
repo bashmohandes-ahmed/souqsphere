@@ -1,0 +1,29 @@
+{
+ "id": "p0380",
+ "sku": "SS-MOV-00380",
+ "name": "Raven Soundbar Flex P479",
+ "brand": "Raven",
+ "category": "movies",
+ "price": 2209.09,
+ "list_price": 2348.92,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 6615,
+ "stock": 608,
+ "seller_id": "s130",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Raven Soundbar Flex P479: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P479",
+  "weight_kg": 0.7,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "raven",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0300",
+ "sku": "SS-MOV-00300",
+ "name": "Frost Projector Screen Flex N399",
+ "brand": "Frost",
+ "category": "movies",
+ "price": 1380.8,
+ "list_price": 2168.07,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 20272,
+ "stock": 407,
+ "seller_id": "s050",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Frost Projector Screen Flex N399: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N399",
+  "weight_kg": 17.99,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "frost",
+  "flex"
+ ]
+}

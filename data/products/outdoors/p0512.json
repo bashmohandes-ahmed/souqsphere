@@ -1,0 +1,29 @@
+{
+ "id": "p0512",
+ "sku": "SS-OUT-00512",
+ "name": "Vista Sleeping Bag Turbo R611",
+ "brand": "Vista",
+ "category": "outdoors",
+ "price": 142.23,
+ "list_price": 229.87,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 11514,
+ "stock": 122,
+ "seller_id": "s012",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Vista Sleeping Bag Turbo R611: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R611",
+  "weight_kg": 0.33,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "vista",
+  "turbo"
+ ]
+}

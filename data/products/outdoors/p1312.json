@@ -1,0 +1,29 @@
+{
+ "id": "p1312",
+ "sku": "SS-OUT-01312",
+ "name": "Flora Sleeping Bag Turbo L511",
+ "brand": "Flora",
+ "category": "outdoors",
+ "price": 1290.37,
+ "list_price": 2089.19,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 28696,
+ "stock": 818,
+ "seller_id": "s062",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Flora Sleeping Bag Turbo L511: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L511",
+  "weight_kg": 8.28,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "flora",
+  "turbo"
+ ]
+}

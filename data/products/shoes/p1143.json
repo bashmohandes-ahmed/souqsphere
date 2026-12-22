@@ -1,0 +1,29 @@
+{
+ "id": "p1143",
+ "sku": "SS-SHO-01143",
+ "name": "Alpine Sandals Plus Y342",
+ "brand": "Alpine",
+ "category": "shoes",
+ "price": 2389.33,
+ "list_price": 4203.09,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 42851,
+ "stock": 681,
+ "seller_id": "s143",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Alpine Sandals Plus Y342: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y342",
+  "weight_kg": 16.08,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "alpine",
+  "plus"
+ ]
+}

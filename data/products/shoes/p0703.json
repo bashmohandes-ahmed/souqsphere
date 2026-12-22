@@ -1,0 +1,29 @@
+{
+ "id": "p0703",
+ "sku": "SS-SHO-00703",
+ "name": "CraftHouse Sneakers Plus A802",
+ "brand": "CraftHouse",
+ "category": "shoes",
+ "price": 494.99,
+ "list_price": 824.74,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 29416,
+ "stock": 181,
+ "seller_id": "s203",
+ "prime": false,
+ "emoji": "👟",
+ "description": "CraftHouse Sneakers Plus A802: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A802",
+  "weight_kg": 17.7,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "crafthouse",
+  "plus"
+ ]
+}

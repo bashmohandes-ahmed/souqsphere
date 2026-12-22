@@ -1,0 +1,29 @@
+{
+ "id": "p1299",
+ "sku": "SS-MUS-01299",
+ "name": "Amber Studio Headphones Mini Y498",
+ "brand": "Amber",
+ "category": "music",
+ "price": 1812.19,
+ "list_price": 3343.47,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 31978,
+ "stock": 237,
+ "seller_id": "s049",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Amber Studio Headphones Mini Y498: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y498",
+  "weight_kg": 12.89,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "amber",
+  "mini"
+ ]
+}

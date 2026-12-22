@@ -1,0 +1,29 @@
+{
+ "id": "p1203",
+ "sku": "SS-LAP-01203",
+ "name": "Quest Ultrabook Plus G402",
+ "brand": "Quest",
+ "category": "laptops",
+ "price": 123.53,
+ "list_price": 234.31,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 14806,
+ "stock": 639,
+ "seller_id": "s203",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Quest Ultrabook Plus G402: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G402",
+  "weight_kg": 13.4,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "quest",
+  "plus"
+ ]
+}

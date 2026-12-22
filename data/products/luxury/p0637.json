@@ -1,0 +1,29 @@
+{
+ "id": "p0637",
+ "sku": "SS-LUX-00637",
+ "name": "Kite Designer Watch Sport M736",
+ "brand": "Kite",
+ "category": "luxury",
+ "price": 1011.06,
+ "list_price": 1891.22,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 2475,
+ "stock": 546,
+ "seller_id": "s137",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Kite Designer Watch Sport M736: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M736",
+  "weight_kg": 3.67,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "kite",
+  "sport"
+ ]
+}

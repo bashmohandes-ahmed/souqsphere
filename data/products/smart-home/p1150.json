@@ -1,0 +1,29 @@
+{
+ "id": "p1150",
+ "sku": "SS-SMA-01150",
+ "name": "Prism Security Camera Studio F349",
+ "brand": "Prism",
+ "category": "smart-home",
+ "price": 2340.17,
+ "list_price": 3479.33,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 12012,
+ "stock": 783,
+ "seller_id": "s150",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Prism Security Camera Studio F349: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F349",
+  "weight_kg": 1.79,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "prism",
+  "studio"
+ ]
+}

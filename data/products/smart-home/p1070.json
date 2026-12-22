@@ -1,0 +1,29 @@
+{
+ "id": "p1070",
+ "sku": "SS-SMA-01070",
+ "name": "AeroSound Video Doorbell Studio D269",
+ "brand": "AeroSound",
+ "category": "smart-home",
+ "price": 807.04,
+ "list_price": 1509.16,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 2990,
+ "stock": 607,
+ "seller_id": "s070",
+ "prime": true,
+ "emoji": "💡",
+ "description": "AeroSound Video Doorbell Studio D269: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D269",
+  "weight_kg": 3.2,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "aerosound",
+  "studio"
+ ]
+}

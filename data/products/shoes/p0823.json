@@ -1,0 +1,29 @@
+{
+ "id": "p0823",
+ "sku": "SS-SHO-00823",
+ "name": "Walnut Running Shoes Plus Q922",
+ "brand": "Walnut",
+ "category": "shoes",
+ "price": 2413.02,
+ "list_price": 3382.79,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 1516,
+ "stock": 128,
+ "seller_id": "s073",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Walnut Running Shoes Plus Q922: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q922",
+  "weight_kg": 13.13,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "walnut",
+  "plus"
+ ]
+}

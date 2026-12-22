@@ -1,0 +1,29 @@
+{
+ "id": "p1152",
+ "sku": "SS-OUT-01152",
+ "name": "Delta Camp Stove Turbo H351",
+ "brand": "Delta",
+ "category": "outdoors",
+ "price": 1714.49,
+ "list_price": 2803.35,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 38016,
+ "stock": 360,
+ "seller_id": "s152",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Delta Camp Stove Turbo H351: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H351",
+  "weight_kg": 14.84,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "delta",
+  "turbo"
+ ]
+}

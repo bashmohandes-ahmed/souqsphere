@@ -1,0 +1,29 @@
+{
+ "id": "p0597",
+ "sku": "SS-LUX-00597",
+ "name": "Onyx Cashmere Sweater Sport Y696",
+ "brand": "Onyx",
+ "category": "luxury",
+ "price": 1470.41,
+ "list_price": 2520.92,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 9809,
+ "stock": 151,
+ "seller_id": "s097",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Onyx Cashmere Sweater Sport Y696: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y696",
+  "weight_kg": 10.24,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "luxury",
+  "onyx",
+  "sport"
+ ]
+}

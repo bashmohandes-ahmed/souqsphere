@@ -1,0 +1,29 @@
+{
+ "id": "p0230",
+ "sku": "SS-SMA-00230",
+ "name": "Zephyr Smart Lock Studio V329",
+ "brand": "Zephyr",
+ "category": "smart-home",
+ "price": 57.01,
+ "list_price": 75.6,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 40512,
+ "stock": 471,
+ "seller_id": "s230",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Zephyr Smart Lock Studio V329: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V329",
+  "weight_kg": 14.99,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "zephyr",
+  "studio"
+ ]
+}

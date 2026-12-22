@@ -1,0 +1,29 @@
+{
+ "id": "p1183",
+ "sku": "SS-SHO-01183",
+ "name": "Heritage Hiking Shoes Plus M382",
+ "brand": "Heritage",
+ "category": "shoes",
+ "price": 79.12,
+ "list_price": 132.69,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 32648,
+ "stock": 694,
+ "seller_id": "s183",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Heritage Hiking Shoes Plus M382: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M382",
+  "weight_kg": 0.58,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "heritage",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0232",
+ "sku": "SS-OUT-00232",
+ "name": "Nomad Camping Tent Turbo X331",
+ "brand": "Nomad",
+ "category": "outdoors",
+ "price": 1311.76,
+ "list_price": 1818.63,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 22253,
+ "stock": 226,
+ "seller_id": "s232",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Nomad Camping Tent Turbo X331: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X331",
+  "weight_kg": 6.06,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "nomad",
+  "turbo"
+ ]
+}

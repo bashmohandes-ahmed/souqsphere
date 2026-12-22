@@ -1,0 +1,29 @@
+{
+ "id": "p0579",
+ "sku": "SS-MUS-00579",
+ "name": "FlexFit Drum Pad Mini G678",
+ "brand": "FlexFit",
+ "category": "music",
+ "price": 1762.03,
+ "list_price": 2496.14,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 39804,
+ "stock": 444,
+ "seller_id": "s079",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "FlexFit Drum Pad Mini G678: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G678",
+  "weight_kg": 2.91,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "flexfit",
+  "mini"
+ ]
+}

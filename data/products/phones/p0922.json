@@ -1,0 +1,29 @@
+{
+ "id": "p0922",
+ "sku": "SS-PHO-00922",
+ "name": "Breeze Fast Charger Elite L121",
+ "brand": "Breeze",
+ "category": "phones",
+ "price": 2054.31,
+ "list_price": 3269.07,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 9961,
+ "stock": 797,
+ "seller_id": "s172",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Breeze Fast Charger Elite L121: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L121",
+  "weight_kg": 3.46,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "breeze",
+  "elite"
+ ]
+}

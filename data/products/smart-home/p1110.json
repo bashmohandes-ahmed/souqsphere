@@ -1,0 +1,29 @@
+{
+ "id": "p1110",
+ "sku": "SS-SMA-01110",
+ "name": "Oasis Smart Thermostat Studio R309",
+ "brand": "Oasis",
+ "category": "smart-home",
+ "price": 1177.58,
+ "list_price": 1768.87,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 19156,
+ "stock": 462,
+ "seller_id": "s110",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Oasis Smart Thermostat Studio R309: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R309",
+  "weight_kg": 11.22,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "oasis",
+  "studio"
+ ]
+}

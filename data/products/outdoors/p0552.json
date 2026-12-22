@@ -1,0 +1,29 @@
+{
+ "id": "p0552",
+ "sku": "SS-OUT-00552",
+ "name": "Raven Camp Stove Turbo F651",
+ "brand": "Raven",
+ "category": "outdoors",
+ "price": 863.01,
+ "list_price": 1321.1,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 17726,
+ "stock": 184,
+ "seller_id": "s052",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Raven Camp Stove Turbo F651: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F651",
+  "weight_kg": 0.57,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "raven",
+  "turbo"
+ ]
+}

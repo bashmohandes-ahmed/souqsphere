@@ -1,0 +1,29 @@
+{
+ "id": "p0095",
+ "sku": "SS-PET-00095",
+ "name": "Amber Pet Carrier Max Q194",
+ "brand": "Amber",
+ "category": "pet",
+ "price": 1698.78,
+ "list_price": 2367.54,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 30633,
+ "stock": 130,
+ "seller_id": "s095",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Amber Pet Carrier Max Q194: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q194",
+  "weight_kg": 17.65,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "amber",
+  "max"
+ ]
+}

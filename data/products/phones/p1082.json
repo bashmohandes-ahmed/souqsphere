@@ -1,0 +1,29 @@
+{
+ "id": "p1082",
+ "sku": "SS-PHO-01082",
+ "name": "Dune Phone Case Elite P281",
+ "brand": "Dune",
+ "category": "phones",
+ "price": 838.72,
+ "list_price": 1454.66,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 2841,
+ "stock": 106,
+ "seller_id": "s082",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Dune Phone Case Elite P281: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P281",
+  "weight_kg": 13.35,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "dune",
+  "elite"
+ ]
+}

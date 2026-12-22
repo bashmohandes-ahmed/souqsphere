@@ -1,0 +1,29 @@
+{
+ "id": "p0882",
+ "sku": "SS-PHO-00882",
+ "name": "Flora Phone Case Elite X981",
+ "brand": "Flora",
+ "category": "phones",
+ "price": 59.11,
+ "list_price": 103.36,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 18088,
+ "stock": 566,
+ "seller_id": "s132",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Flora Phone Case Elite X981: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X981",
+  "weight_kg": 9.25,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "flora",
+  "elite"
+ ]
+}

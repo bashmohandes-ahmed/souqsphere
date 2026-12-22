@@ -1,0 +1,29 @@
+{
+ "id": "p1423",
+ "sku": "SS-SHO-01423",
+ "name": "Indigo Running Shoes Plus S622",
+ "brand": "Indigo",
+ "category": "shoes",
+ "price": 501.6,
+ "list_price": 647.81,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 17173,
+ "stock": 736,
+ "seller_id": "s173",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Indigo Running Shoes Plus S622: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S622",
+  "weight_kg": 3.22,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "indigo",
+  "plus"
+ ]
+}

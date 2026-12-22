@@ -1,0 +1,29 @@
+{
+ "id": "p0395",
+ "sku": "SS-SOF-00395",
+ "name": "TerraHome Design Tool Max E494",
+ "brand": "TerraHome",
+ "category": "software",
+ "price": 1760.2,
+ "list_price": 2441.64,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 21080,
+ "stock": 794,
+ "seller_id": "s145",
+ "prime": true,
+ "emoji": "💿",
+ "description": "TerraHome Design Tool Max E494: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E494",
+  "weight_kg": 5.17,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "terrahome",
+  "max"
+ ]
+}

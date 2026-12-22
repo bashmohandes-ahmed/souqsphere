@@ -1,0 +1,29 @@
+{
+ "id": "p0176",
+ "sku": "SS-OFF-00176",
+ "name": "Velvet Monitor Arm Air T275",
+ "brand": "Velvet",
+ "category": "office",
+ "price": 1519.02,
+ "list_price": 2049.88,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 40693,
+ "stock": 256,
+ "seller_id": "s176",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Velvet Monitor Arm Air T275: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T275",
+  "weight_kg": 12.23,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "velvet",
+  "air"
+ ]
+}

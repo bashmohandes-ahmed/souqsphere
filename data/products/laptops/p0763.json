@@ -1,0 +1,29 @@
+{
+ "id": "p0763",
+ "sku": "SS-LAP-00763",
+ "name": "PixelPro Mechanical Keyboard Plus I862",
+ "brand": "PixelPro",
+ "category": "laptops",
+ "price": 1458.12,
+ "list_price": 2482.25,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 33479,
+ "stock": 270,
+ "seller_id": "s013",
+ "prime": false,
+ "emoji": "💻",
+ "description": "PixelPro Mechanical Keyboard Plus I862: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I862",
+  "weight_kg": 3.1,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "pixelpro",
+  "plus"
+ ]
+}

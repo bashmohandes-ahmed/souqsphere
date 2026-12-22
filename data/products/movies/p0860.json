@@ -1,0 +1,29 @@
+{
+ "id": "p0860",
+ "sku": "SS-MOV-00860",
+ "name": "Xylem Home Theater Flex B959",
+ "brand": "Xylem",
+ "category": "movies",
+ "price": 812.25,
+ "list_price": 1176.25,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 39238,
+ "stock": 881,
+ "seller_id": "s110",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Xylem Home Theater Flex B959: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B959",
+  "weight_kg": 10.03,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "xylem",
+  "flex"
+ ]
+}

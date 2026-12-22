@@ -1,0 +1,29 @@
+{
+ "id": "p0295",
+ "sku": "SS-PET-00295",
+ "name": "Yonder Pet Carrier Max I394",
+ "brand": "Yonder",
+ "category": "pet",
+ "price": 2131.95,
+ "list_price": 3057.72,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 29173,
+ "stock": 89,
+ "seller_id": "s045",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Yonder Pet Carrier Max I394: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I394",
+  "weight_kg": 14.61,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "yonder",
+  "max"
+ ]
+}

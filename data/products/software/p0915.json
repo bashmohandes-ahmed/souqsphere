@@ -1,0 +1,29 @@
+{
+ "id": "p0915",
+ "sku": "SS-SOF-00915",
+ "name": "SilkRoad Video Editor Max E114",
+ "brand": "SilkRoad",
+ "category": "software",
+ "price": 1303.67,
+ "list_price": 2120.15,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 44994,
+ "stock": 232,
+ "seller_id": "s165",
+ "prime": true,
+ "emoji": "💿",
+ "description": "SilkRoad Video Editor Max E114: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E114",
+  "weight_kg": 7.57,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "silkroad",
+  "max"
+ ]
+}

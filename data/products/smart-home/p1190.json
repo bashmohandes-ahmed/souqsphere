@@ -1,0 +1,29 @@
+{
+ "id": "p1190",
+ "sku": "SS-SMA-01190",
+ "name": "Lagoon Smart Bulbs Studio T389",
+ "brand": "Lagoon",
+ "category": "smart-home",
+ "price": 1790.01,
+ "list_price": 2621.18,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44241,
+ "stock": 502,
+ "seller_id": "s190",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Lagoon Smart Bulbs Studio T389: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T389",
+  "weight_kg": 11.92,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "lagoon",
+  "studio"
+ ]
+}

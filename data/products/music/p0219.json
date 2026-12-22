@@ -1,0 +1,29 @@
+{
+ "id": "p0219",
+ "sku": "SS-MUS-00219",
+ "name": "Indigo Acoustic Guitar Mini K318",
+ "brand": "Indigo",
+ "category": "music",
+ "price": 178.54,
+ "list_price": 299.92,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 6016,
+ "stock": 764,
+ "seller_id": "s219",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Indigo Acoustic Guitar Mini K318: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K318",
+  "weight_kg": 9.6,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "indigo",
+  "mini"
+ ]
+}

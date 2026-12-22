@@ -1,0 +1,29 @@
+{
+ "id": "p0060",
+ "sku": "SS-MOV-00060",
+ "name": "Nomad Home Theater Flex H159",
+ "brand": "Nomad",
+ "category": "movies",
+ "price": 2247.06,
+ "list_price": 3880.01,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 23452,
+ "stock": 215,
+ "seller_id": "s060",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Nomad Home Theater Flex H159: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H159",
+  "weight_kg": 12.31,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "nomad",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0415",
+ "sku": "SS-PET-00415",
+ "name": "Everest Dog Food Max Y514",
+ "brand": "Everest",
+ "category": "pet",
+ "price": 578.03,
+ "list_price": 1049.75,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 37147,
+ "stock": 486,
+ "seller_id": "s165",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Everest Dog Food Max Y514: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y514",
+  "weight_kg": 4.95,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "everest",
+  "max"
+ ]
+}

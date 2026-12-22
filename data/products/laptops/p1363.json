@@ -1,0 +1,29 @@
+{
+ "id": "p1363",
+ "sku": "SS-LAP-01363",
+ "name": "Sable Mechanical Keyboard Plus K562",
+ "brand": "Sable",
+ "category": "laptops",
+ "price": 1921.15,
+ "list_price": 2269.06,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 44476,
+ "stock": 173,
+ "seller_id": "s113",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Sable Mechanical Keyboard Plus K562: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K562",
+  "weight_kg": 1.15,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "sable",
+  "plus"
+ ]
+}

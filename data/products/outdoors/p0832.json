@@ -1,0 +1,29 @@
+{
+ "id": "p0832",
+ "sku": "SS-OUT-00832",
+ "name": "Zephyr Camping Tent Turbo Z931",
+ "brand": "Zephyr",
+ "category": "outdoors",
+ "price": 2271.85,
+ "list_price": 3315.55,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 5872,
+ "stock": 452,
+ "seller_id": "s082",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Zephyr Camping Tent Turbo Z931: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z931",
+  "weight_kg": 5.61,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "zephyr",
+  "turbo"
+ ]
+}

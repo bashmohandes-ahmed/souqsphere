@@ -1,0 +1,29 @@
+{
+ "id": "p0099",
+ "sku": "SS-MUS-00099",
+ "name": "Cedar Studio Headphones Mini U198",
+ "brand": "Cedar",
+ "category": "music",
+ "price": 1056.38,
+ "list_price": 1858.88,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 35354,
+ "stock": 53,
+ "seller_id": "s099",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Cedar Studio Headphones Mini U198: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U198",
+  "weight_kg": 18.0,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "cedar",
+  "mini"
+ ]
+}

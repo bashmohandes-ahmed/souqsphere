@@ -1,0 +1,29 @@
+{
+ "id": "p0975",
+ "sku": "SS-PET-00975",
+ "name": "Quantum Leash Set Max M174",
+ "brand": "Quantum",
+ "category": "pet",
+ "price": 1252.13,
+ "list_price": 1517.18,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 34319,
+ "stock": 317,
+ "seller_id": "s225",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Quantum Leash Set Max M174: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M174",
+  "weight_kg": 13.98,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "quantum",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0643",
+ "sku": "SS-LAP-00643",
+ "name": "Atlas Gaming Laptop Plus S742",
+ "brand": "Atlas",
+ "category": "laptops",
+ "price": 2295.0,
+ "list_price": 3196.67,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 47658,
+ "stock": 134,
+ "seller_id": "s143",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Atlas Gaming Laptop Plus S742: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S742",
+  "weight_kg": 3.88,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "atlas",
+  "plus"
+ ]
+}

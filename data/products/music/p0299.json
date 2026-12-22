@@ -1,0 +1,29 @@
+{
+ "id": "p0299",
+ "sku": "SS-MUS-00299",
+ "name": "Atlas Studio Headphones Mini M398",
+ "brand": "Atlas",
+ "category": "music",
+ "price": 1976.19,
+ "list_price": 2119.15,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 24179,
+ "stock": 478,
+ "seller_id": "s049",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Atlas Studio Headphones Mini M398: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M398",
+  "weight_kg": 14.49,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "atlas",
+  "mini"
+ ]
+}

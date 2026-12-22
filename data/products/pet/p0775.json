@@ -1,0 +1,29 @@
+{
+ "id": "p0775",
+ "sku": "SS-PET-00775",
+ "name": "NovaTech Leash Set Max U874",
+ "brand": "NovaTech",
+ "category": "pet",
+ "price": 1531.03,
+ "list_price": 2898.28,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 13352,
+ "stock": 423,
+ "seller_id": "s025",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "NovaTech Leash Set Max U874: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U874",
+  "weight_kg": 9.98,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "novatech",
+  "max"
+ ]
+}

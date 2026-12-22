@@ -1,0 +1,29 @@
+{
+ "id": "p0455",
+ "sku": "SS-PET-00455",
+ "name": "Alpine Cat Tree Max M554",
+ "brand": "Alpine",
+ "category": "pet",
+ "price": 1575.62,
+ "list_price": 1904.02,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 25927,
+ "stock": 29,
+ "seller_id": "s205",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Alpine Cat Tree Max M554: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M554",
+  "weight_kg": 13.3,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "alpine",
+  "max"
+ ]
+}

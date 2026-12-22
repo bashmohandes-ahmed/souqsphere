@@ -1,0 +1,29 @@
+{
+ "id": "p1430",
+ "sku": "SS-SMA-01430",
+ "name": "Willow Smart Lock Studio Z629",
+ "brand": "Willow",
+ "category": "smart-home",
+ "price": 1908.13,
+ "list_price": 2956.13,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 19282,
+ "stock": 808,
+ "seller_id": "s180",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Willow Smart Lock Studio Z629: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z629",
+  "weight_kg": 2.76,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "willow",
+  "studio"
+ ]
+}

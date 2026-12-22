@@ -1,0 +1,29 @@
+{
+ "id": "p1192",
+ "sku": "SS-OUT-01192",
+ "name": "Zinc Trekking Poles Turbo V391",
+ "brand": "Zinc",
+ "category": "outdoors",
+ "price": 661.89,
+ "list_price": 1027.51,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 44337,
+ "stock": 361,
+ "seller_id": "s192",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Zinc Trekking Poles Turbo V391: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V391",
+  "weight_kg": 13.82,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "zinc",
+  "turbo"
+ ]
+}

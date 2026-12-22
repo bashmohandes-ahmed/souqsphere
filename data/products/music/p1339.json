@@ -1,0 +1,29 @@
+{
+ "id": "p1339",
+ "sku": "SS-MUS-01339",
+ "name": "Walnut Violin Mini M538",
+ "brand": "Walnut",
+ "category": "music",
+ "price": 2057.17,
+ "list_price": 2791.74,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 46641,
+ "stock": 435,
+ "seller_id": "s089",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Walnut Violin Mini M538: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M538",
+  "weight_kg": 14.93,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "walnut",
+  "mini"
+ ]
+}

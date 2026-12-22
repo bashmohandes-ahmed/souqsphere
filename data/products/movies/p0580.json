@@ -1,0 +1,29 @@
+{
+ "id": "p0580",
+ "sku": "SS-MOV-00580",
+ "name": "OrbitX Soundbar Flex H679",
+ "brand": "OrbitX",
+ "category": "movies",
+ "price": 257.53,
+ "list_price": 315.4,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 45694,
+ "stock": 567,
+ "seller_id": "s080",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "OrbitX Soundbar Flex H679: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H679",
+  "weight_kg": 13.02,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "orbitx",
+  "flex"
+ ]
+}

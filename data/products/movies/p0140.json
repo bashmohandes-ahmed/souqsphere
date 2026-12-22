@@ -1,0 +1,29 @@
+{
+ "id": "p0140",
+ "sku": "SS-MOV-00140",
+ "name": "Willow Streaming Stick Flex J239",
+ "brand": "Willow",
+ "category": "movies",
+ "price": 1681.67,
+ "list_price": 2151.0,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 11484,
+ "stock": 481,
+ "seller_id": "s140",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Willow Streaming Stick Flex J239: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J239",
+  "weight_kg": 9.39,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "willow",
+  "flex"
+ ]
+}

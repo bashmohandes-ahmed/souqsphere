@@ -1,0 +1,29 @@
+{
+ "id": "p0355",
+ "sku": "SS-SOF-00355",
+ "name": "Opal VPN Subscription Max Q454",
+ "brand": "Opal",
+ "category": "software",
+ "price": 829.72,
+ "list_price": 1386.84,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 47097,
+ "stock": 190,
+ "seller_id": "s105",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Opal VPN Subscription Max Q454: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q454",
+  "weight_kg": 0.35,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "opal",
+  "max"
+ ]
+}

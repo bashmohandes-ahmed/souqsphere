@@ -1,0 +1,29 @@
+{
+ "id": "p0536",
+ "sku": "SS-OFF-00536",
+ "name": "Ridge Desk Organizer Air P635",
+ "brand": "Ridge",
+ "category": "office",
+ "price": 414.94,
+ "list_price": 600.06,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 35125,
+ "stock": 366,
+ "seller_id": "s036",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Ridge Desk Organizer Air P635: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P635",
+  "weight_kg": 17.37,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "ridge",
+  "air"
+ ]
+}

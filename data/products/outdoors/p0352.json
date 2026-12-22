@@ -1,0 +1,29 @@
+{
+ "id": "p0352",
+ "sku": "SS-OUT-00352",
+ "name": "Tundra Camp Stove Turbo N451",
+ "brand": "Tundra",
+ "category": "outdoors",
+ "price": 2404.56,
+ "list_price": 4417.5,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 610,
+ "stock": 305,
+ "seller_id": "s102",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Tundra Camp Stove Turbo N451: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N451",
+  "weight_kg": 10.27,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "tundra",
+  "turbo"
+ ]
+}

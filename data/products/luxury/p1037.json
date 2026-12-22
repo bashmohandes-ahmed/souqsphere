@@ -1,0 +1,29 @@
+{
+ "id": "p1037",
+ "sku": "SS-LUX-01037",
+ "name": "Ember Designer Watch Sport W236",
+ "brand": "Ember",
+ "category": "luxury",
+ "price": 1933.24,
+ "list_price": 3260.85,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 38585,
+ "stock": 788,
+ "seller_id": "s037",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Ember Designer Watch Sport W236: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W236",
+  "weight_kg": 3.59,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "ember",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0056",
+ "sku": "SS-OFF-00056",
+ "name": "Drift Standing Desk Air D155",
+ "brand": "Drift",
+ "category": "office",
+ "price": 2115.18,
+ "list_price": 2386.88,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 18135,
+ "stock": 45,
+ "seller_id": "s056",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Drift Standing Desk Air D155: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D155",
+  "weight_kg": 0.16,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "drift",
+  "air"
+ ]
+}

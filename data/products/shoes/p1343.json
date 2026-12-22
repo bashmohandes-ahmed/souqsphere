@@ -1,0 +1,29 @@
+{
+ "id": "p1343",
+ "sku": "SS-SHO-01343",
+ "name": "Crystal Sandals Plus Q542",
+ "brand": "Crystal",
+ "category": "shoes",
+ "price": 1225.91,
+ "list_price": 2301.38,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 9462,
+ "stock": 517,
+ "seller_id": "s093",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Crystal Sandals Plus Q542: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q542",
+  "weight_kg": 2.38,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "crystal",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1477",
+ "sku": "SS-LUX-01477",
+ "name": "CraftHouse Silk Scarf Sport U676",
+ "brand": "CraftHouse",
+ "category": "luxury",
+ "price": 701.17,
+ "list_price": 832.4,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 39782,
+ "stock": 102,
+ "seller_id": "s227",
+ "prime": false,
+ "emoji": "✨",
+ "description": "CraftHouse Silk Scarf Sport U676: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U676",
+  "weight_kg": 3.27,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "crafthouse",
+  "sport"
+ ]
+}

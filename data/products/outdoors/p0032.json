@@ -1,0 +1,29 @@
+{
+ "id": "p0032",
+ "sku": "SS-OUT-00032",
+ "name": "Prism Camping Tent Turbo F131",
+ "brand": "Prism",
+ "category": "outdoors",
+ "price": 2263.12,
+ "list_price": 4029.92,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 15600,
+ "stock": 285,
+ "seller_id": "s032",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Prism Camping Tent Turbo F131: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F131",
+  "weight_kg": 12.07,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "prism",
+  "turbo"
+ ]
+}

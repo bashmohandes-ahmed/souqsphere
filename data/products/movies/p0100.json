@@ -1,0 +1,29 @@
+{
+ "id": "p0100",
+ "sku": "SS-MOV-00100",
+ "name": "GlowLab Projector Screen Flex V199",
+ "brand": "GlowLab",
+ "category": "movies",
+ "price": 877.79,
+ "list_price": 1406.77,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 42716,
+ "stock": 41,
+ "seller_id": "s100",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "GlowLab Projector Screen Flex V199: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V199",
+  "weight_kg": 13.6,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "glowlab",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0055",
+ "sku": "SS-PET-00055",
+ "name": "SilkRoad Cat Tree Max C154",
+ "brand": "SilkRoad",
+ "category": "pet",
+ "price": 512.76,
+ "list_price": 814.83,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 32019,
+ "stock": 257,
+ "seller_id": "s055",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "SilkRoad Cat Tree Max C154: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C154",
+  "weight_kg": 16.31,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "silkroad",
+  "max"
+ ]
+}

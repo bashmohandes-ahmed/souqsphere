@@ -1,0 +1,29 @@
+{
+ "id": "p0383",
+ "sku": "SS-SHO-00383",
+ "name": "AquaPure Hiking Shoes Plus S482",
+ "brand": "AquaPure",
+ "category": "shoes",
+ "price": 588.99,
+ "list_price": 1077.23,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 37848,
+ "stock": 612,
+ "seller_id": "s133",
+ "prime": true,
+ "emoji": "👟",
+ "description": "AquaPure Hiking Shoes Plus S482: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S482",
+  "weight_kg": 13.93,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "aquapure",
+  "plus"
+ ]
+}

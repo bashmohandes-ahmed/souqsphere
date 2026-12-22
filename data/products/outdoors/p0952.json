@@ -1,0 +1,29 @@
+{
+ "id": "p0952",
+ "sku": "SS-OUT-00952",
+ "name": "IronWorks Camp Stove Turbo P151",
+ "brand": "IronWorks",
+ "category": "outdoors",
+ "price": 1873.84,
+ "list_price": 2541.23,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 19617,
+ "stock": 330,
+ "seller_id": "s202",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "IronWorks Camp Stove Turbo P151: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P151",
+  "weight_kg": 6.7,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "ironworks",
+  "turbo"
+ ]
+}

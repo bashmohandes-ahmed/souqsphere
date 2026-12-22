@@ -1,0 +1,29 @@
+{
+ "id": "p1483",
+ "sku": "SS-LAP-01483",
+ "name": "Yield Laptop Stand Plus A682",
+ "brand": "Yield",
+ "category": "laptops",
+ "price": 599.91,
+ "list_price": 676.51,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 957,
+ "stock": 345,
+ "seller_id": "s233",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Yield Laptop Stand Plus A682: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A682",
+  "weight_kg": 14.79,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "yield",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0163",
+ "sku": "SS-LAP-00163",
+ "name": "EchoWave Mechanical Keyboard Plus G262",
+ "brand": "EchoWave",
+ "category": "laptops",
+ "price": 2384.62,
+ "list_price": 3774.33,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 31981,
+ "stock": 893,
+ "seller_id": "s163",
+ "prime": false,
+ "emoji": "💻",
+ "description": "EchoWave Mechanical Keyboard Plus G262: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G262",
+  "weight_kg": 9.78,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "echowave",
+  "plus"
+ ]
+}

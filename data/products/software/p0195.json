@@ -1,0 +1,29 @@
+{
+ "id": "p0195",
+ "sku": "SS-SOF-00195",
+ "name": "Marble Design Tool Max M294",
+ "brand": "Marble",
+ "category": "software",
+ "price": 2426.91,
+ "list_price": 2652.59,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 8255,
+ "stock": 805,
+ "seller_id": "s195",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Marble Design Tool Max M294: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M294",
+  "weight_kg": 10.21,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "marble",
+  "max"
+ ]
+}

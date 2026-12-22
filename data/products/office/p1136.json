@@ -1,0 +1,29 @@
+{
+ "id": "p1136",
+ "sku": "SS-OFF-01136",
+ "name": "Aroma Desk Organizer Air R335",
+ "brand": "Aroma",
+ "category": "office",
+ "price": 1112.88,
+ "list_price": 2107.47,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 18918,
+ "stock": 167,
+ "seller_id": "s136",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Aroma Desk Organizer Air R335: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R335",
+  "weight_kg": 14.52,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "aroma",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0315",
+ "sku": "SS-SOF-00315",
+ "name": "Sierra Video Editor Max C414",
+ "brand": "Sierra",
+ "category": "software",
+ "price": 623.3,
+ "list_price": 705.76,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 25178,
+ "stock": 884,
+ "seller_id": "s065",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Sierra Video Editor Max C414: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C414",
+  "weight_kg": 11.12,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "software",
+  "sierra",
+  "max"
+ ]
+}

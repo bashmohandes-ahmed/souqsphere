@@ -1,0 +1,29 @@
+{
+ "id": "p0350",
+ "sku": "SS-SMA-00350",
+ "name": "IronWorks Security Camera Studio L449",
+ "brand": "IronWorks",
+ "category": "smart-home",
+ "price": 2125.73,
+ "list_price": 2299.41,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 27389,
+ "stock": 857,
+ "seller_id": "s100",
+ "prime": true,
+ "emoji": "💡",
+ "description": "IronWorks Security Camera Studio L449: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L449",
+  "weight_kg": 3.25,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "ironworks",
+  "studio"
+ ]
+}

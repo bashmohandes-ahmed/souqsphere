@@ -1,0 +1,29 @@
+{
+ "id": "p1379",
+ "sku": "SS-MUS-01379",
+ "name": "TitanGear Drum Pad Mini A578",
+ "brand": "TitanGear",
+ "category": "music",
+ "price": 2396.73,
+ "list_price": 3185.71,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 8766,
+ "stock": 661,
+ "seller_id": "s129",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "TitanGear Drum Pad Mini A578: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A578",
+  "weight_kg": 16.61,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "titangear",
+  "mini"
+ ]
+}

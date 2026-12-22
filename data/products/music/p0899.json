@@ -1,0 +1,29 @@
+{
+ "id": "p0899",
+ "sku": "SS-MUS-00899",
+ "name": "AquaPure Studio Headphones Mini O998",
+ "brand": "AquaPure",
+ "category": "music",
+ "price": 427.11,
+ "list_price": 575.43,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 28983,
+ "stock": 638,
+ "seller_id": "s149",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "AquaPure Studio Headphones Mini O998: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O998",
+  "weight_kg": 2.71,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "aquapure",
+  "mini"
+ ]
+}

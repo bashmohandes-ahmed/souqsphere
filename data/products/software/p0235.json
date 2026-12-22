@@ -1,0 +1,29 @@
+{
+ "id": "p0235",
+ "sku": "SS-SOF-00235",
+ "name": "FlexFit Antivirus License Max A334",
+ "brand": "FlexFit",
+ "category": "software",
+ "price": 643.38,
+ "list_price": 770.43,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 42962,
+ "stock": 77,
+ "seller_id": "s235",
+ "prime": false,
+ "emoji": "💿",
+ "description": "FlexFit Antivirus License Max A334: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A334",
+  "weight_kg": 3.27,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "flexfit",
+  "max"
+ ]
+}

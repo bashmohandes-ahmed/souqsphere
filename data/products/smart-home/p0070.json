@@ -1,0 +1,29 @@
+{
+ "id": "p0070",
+ "sku": "SS-SMA-00070",
+ "name": "Xenon Video Doorbell Studio R169",
+ "brand": "Xenon",
+ "category": "smart-home",
+ "price": 1093.36,
+ "list_price": 2062.73,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 37790,
+ "stock": 194,
+ "seller_id": "s070",
+ "prime": false,
+ "emoji": "💡",
+ "description": "Xenon Video Doorbell Studio R169: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R169",
+  "weight_kg": 4.66,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "xenon",
+  "studio"
+ ]
+}

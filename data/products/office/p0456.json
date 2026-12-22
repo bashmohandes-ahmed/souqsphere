@@ -1,0 +1,29 @@
+{
+ "id": "p0456",
+ "sku": "SS-OFF-00456",
+ "name": "UrbanNest Standing Desk Air N555",
+ "brand": "UrbanNest",
+ "category": "office",
+ "price": 2207.44,
+ "list_price": 3161.36,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 294,
+ "stock": 721,
+ "seller_id": "s206",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "UrbanNest Standing Desk Air N555: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "N555",
+  "weight_kg": 3.94,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "urbannest",
+  "air"
+ ]
+}

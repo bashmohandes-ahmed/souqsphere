@@ -1,0 +1,29 @@
+{
+ "id": "p0655",
+ "sku": "SS-PET-00655",
+ "name": "Crystal Cat Tree Max E754",
+ "brand": "Crystal",
+ "category": "pet",
+ "price": 1611.97,
+ "list_price": 2318.4,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 17312,
+ "stock": 475,
+ "seller_id": "s155",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Crystal Cat Tree Max E754: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E754",
+  "weight_kg": 1.0,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "crystal",
+  "max"
+ ]
+}

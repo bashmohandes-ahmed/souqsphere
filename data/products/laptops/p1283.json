@@ -1,0 +1,29 @@
+{
+ "id": "p1283",
+ "sku": "SS-LAP-01283",
+ "name": "Solaris Laptop Stand Plus I482",
+ "brand": "Solaris",
+ "category": "laptops",
+ "price": 891.5,
+ "list_price": 1379.8,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 1069,
+ "stock": 116,
+ "seller_id": "s033",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Solaris Laptop Stand Plus I482: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I482",
+  "weight_kg": 13.36,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "solaris",
+  "plus"
+ ]
+}

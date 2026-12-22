@@ -1,0 +1,29 @@
+{
+ "id": "p1122",
+ "sku": "SS-PHO-01122",
+ "name": "Velvet Fast Charger Elite D321",
+ "brand": "Velvet",
+ "category": "phones",
+ "price": 598.33,
+ "list_price": 649.18,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 8291,
+ "stock": 451,
+ "seller_id": "s122",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Velvet Fast Charger Elite D321: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D321",
+  "weight_kg": 4.76,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "velvet",
+  "elite"
+ ]
+}

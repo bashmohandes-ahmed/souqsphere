@@ -1,0 +1,29 @@
+{
+ "id": "p0539",
+ "sku": "SS-MUS-00539",
+ "name": "Marble Violin Mini S638",
+ "brand": "Marble",
+ "category": "music",
+ "price": 822.51,
+ "list_price": 927.41,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 23316,
+ "stock": 405,
+ "seller_id": "s039",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Marble Violin Mini S638: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S638",
+  "weight_kg": 9.29,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "marble",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0042",
+ "sku": "SS-PHO-00042",
+ "name": "Frost Foldable Phone Elite P141",
+ "brand": "Frost",
+ "category": "phones",
+ "price": 1826.88,
+ "list_price": 3134.67,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 31897,
+ "stock": 158,
+ "seller_id": "s042",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Frost Foldable Phone Elite P141: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P141",
+  "weight_kg": 3.5,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "frost",
+  "elite"
+ ]
+}

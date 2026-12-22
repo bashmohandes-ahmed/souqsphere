@@ -1,0 +1,29 @@
+{
+ "id": "p1230",
+ "sku": "SS-SMA-01230",
+ "name": "UrbanNest Smart Lock Studio H429",
+ "brand": "UrbanNest",
+ "category": "smart-home",
+ "price": 2340.19,
+ "list_price": 3962.33,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 10503,
+ "stock": 449,
+ "seller_id": "s230",
+ "prime": true,
+ "emoji": "💡",
+ "description": "UrbanNest Smart Lock Studio H429: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H429",
+  "weight_kg": 11.4,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "urbannest",
+  "studio"
+ ]
+}

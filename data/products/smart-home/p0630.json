@@ -1,0 +1,29 @@
+{
+ "id": "p0630",
+ "sku": "SS-SMA-00630",
+ "name": "Skyline Smart Lock Studio F729",
+ "brand": "Skyline",
+ "category": "smart-home",
+ "price": 1161.61,
+ "list_price": 1335.98,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 41578,
+ "stock": 597,
+ "seller_id": "s130",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Skyline Smart Lock Studio F729: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F729",
+  "weight_kg": 10.49,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "skyline",
+  "studio"
+ ]
+}

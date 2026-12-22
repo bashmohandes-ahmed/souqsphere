@@ -1,0 +1,29 @@
+{
+ "id": "p0175",
+ "sku": "SS-PET-00175",
+ "name": "TitanGear Leash Set Max S274",
+ "brand": "TitanGear",
+ "category": "pet",
+ "price": 127.31,
+ "list_price": 199.3,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 18759,
+ "stock": 794,
+ "seller_id": "s175",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "TitanGear Leash Set Max S274: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S274",
+  "weight_kg": 14.4,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "titangear",
+  "max"
+ ]
+}

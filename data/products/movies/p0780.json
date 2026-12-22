@@ -1,0 +1,29 @@
+{
+ "id": "p0780",
+ "sku": "SS-MOV-00780",
+ "name": "IronWorks Soundbar Flex Z879",
+ "brand": "IronWorks",
+ "category": "movies",
+ "price": 405.87,
+ "list_price": 758.93,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 5972,
+ "stock": 843,
+ "seller_id": "s030",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "IronWorks Soundbar Flex Z879: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z879",
+  "weight_kg": 2.7,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "ironworks",
+  "flex"
+ ]
+}

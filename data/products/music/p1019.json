@@ -1,0 +1,29 @@
+{
+ "id": "p1019",
+ "sku": "SS-MUS-01019",
+ "name": "Sable Acoustic Guitar Mini E218",
+ "brand": "Sable",
+ "category": "music",
+ "price": 1672.78,
+ "list_price": 2729.08,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 37989,
+ "stock": 319,
+ "seller_id": "s019",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Sable Acoustic Guitar Mini E218: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E218",
+  "weight_kg": 11.07,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "sable",
+  "mini"
+ ]
+}

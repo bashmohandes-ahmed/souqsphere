@@ -1,0 +1,29 @@
+{
+ "id": "p0203",
+ "sku": "SS-LAP-00203",
+ "name": "Mirage Ultrabook Plus U302",
+ "brand": "Mirage",
+ "category": "laptops",
+ "price": 1609.49,
+ "list_price": 1732.58,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 26323,
+ "stock": 436,
+ "seller_id": "s203",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Mirage Ultrabook Plus U302: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U302",
+  "weight_kg": 12.38,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "mirage",
+  "plus"
+ ]
+}

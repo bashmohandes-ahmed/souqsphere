@@ -1,0 +1,29 @@
+{
+ "id": "p1390",
+ "sku": "SS-SMA-01390",
+ "name": "GlowLab Smart Bulbs Studio L589",
+ "brand": "GlowLab",
+ "category": "smart-home",
+ "price": 1681.4,
+ "list_price": 2627.23,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 38548,
+ "stock": 131,
+ "seller_id": "s140",
+ "prime": false,
+ "emoji": "💡",
+ "description": "GlowLab Smart Bulbs Studio L589: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L589",
+  "weight_kg": 13.45,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "glowlab",
+  "studio"
+ ]
+}

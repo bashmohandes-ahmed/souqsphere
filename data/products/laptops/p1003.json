@@ -1,0 +1,29 @@
+{
+ "id": "p1003",
+ "sku": "SS-LAP-01003",
+ "name": "Sierra Ultrabook Plus O202",
+ "brand": "Sierra",
+ "category": "laptops",
+ "price": 492.98,
+ "list_price": 803.21,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 37376,
+ "stock": 813,
+ "seller_id": "s003",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Sierra Ultrabook Plus O202: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O202",
+  "weight_kg": 16.45,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "sierra",
+  "plus"
+ ]
+}

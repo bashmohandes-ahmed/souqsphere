@@ -1,0 +1,29 @@
+{
+ "id": "p0510",
+ "sku": "SS-SMA-00510",
+ "name": "GoldenGate Smart Thermostat Studio P609",
+ "brand": "GoldenGate",
+ "category": "smart-home",
+ "price": 1625.7,
+ "list_price": 2595.72,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 28674,
+ "stock": 747,
+ "seller_id": "s010",
+ "prime": true,
+ "emoji": "💡",
+ "description": "GoldenGate Smart Thermostat Studio P609: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P609",
+  "weight_kg": 17.17,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "goldengate",
+  "studio"
+ ]
+}

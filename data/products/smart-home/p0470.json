@@ -1,0 +1,29 @@
+{
+ "id": "p0470",
+ "sku": "SS-SMA-00470",
+ "name": "Lumina Video Doorbell Studio B569",
+ "brand": "Lumina",
+ "category": "smart-home",
+ "price": 1433.34,
+ "list_price": 1831.39,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 24045,
+ "stock": 555,
+ "seller_id": "s220",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Lumina Video Doorbell Studio B569: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B569",
+  "weight_kg": 14.82,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "lumina",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1256",
+ "sku": "SS-OFF-01256",
+ "name": "PureLeaf Standing Desk Air H455",
+ "brand": "PureLeaf",
+ "category": "office",
+ "price": 296.4,
+ "list_price": 322.35,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 18418,
+ "stock": 765,
+ "seller_id": "s006",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "PureLeaf Standing Desk Air H455: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H455",
+  "weight_kg": 6.55,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "pureleaf",
+  "air"
+ ]
+}

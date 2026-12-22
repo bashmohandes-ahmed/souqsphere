@@ -1,0 +1,29 @@
+{
+ "id": "p0223",
+ "sku": "SS-SHO-00223",
+ "name": "TerraHome Running Shoes Plus O322",
+ "brand": "TerraHome",
+ "category": "shoes",
+ "price": 1037.97,
+ "list_price": 1280.06,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 22624,
+ "stock": 440,
+ "seller_id": "s223",
+ "prime": false,
+ "emoji": "👟",
+ "description": "TerraHome Running Shoes Plus O322: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O322",
+  "weight_kg": 2.08,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "terrahome",
+  "plus"
+ ]
+}

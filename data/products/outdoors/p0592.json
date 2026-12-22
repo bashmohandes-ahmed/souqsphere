@@ -1,0 +1,29 @@
+{
+ "id": "p0592",
+ "sku": "SS-OUT-00592",
+ "name": "NordicStyle Trekking Poles Turbo T691",
+ "brand": "NordicStyle",
+ "category": "outdoors",
+ "price": 2455.99,
+ "list_price": 2886.6,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 29431,
+ "stock": 177,
+ "seller_id": "s092",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "NordicStyle Trekking Poles Turbo T691: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T691",
+  "weight_kg": 17.09,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "nordicstyle",
+  "turbo"
+ ]
+}

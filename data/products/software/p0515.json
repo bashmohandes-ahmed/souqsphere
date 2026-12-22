@@ -1,0 +1,29 @@
+{
+ "id": "p0515",
+ "sku": "SS-SOF-00515",
+ "name": "Quest Video Editor Max U614",
+ "brand": "Quest",
+ "category": "software",
+ "price": 1928.94,
+ "list_price": 2073.52,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 17827,
+ "stock": 536,
+ "seller_id": "s015",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Quest Video Editor Max U614: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U614",
+  "weight_kg": 1.24,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "quest",
+  "max"
+ ]
+}

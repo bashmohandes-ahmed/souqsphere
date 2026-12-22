@@ -1,0 +1,29 @@
+{
+ "id": "p0563",
+ "sku": "SS-LAP-00563",
+ "name": "Indigo Mechanical Keyboard Plus Q662",
+ "brand": "Indigo",
+ "category": "laptops",
+ "price": 2292.56,
+ "list_price": 3916.18,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 23916,
+ "stock": 74,
+ "seller_id": "s063",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Indigo Mechanical Keyboard Plus Q662: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q662",
+  "weight_kg": 6.79,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "indigo",
+  "plus"
+ ]
+}

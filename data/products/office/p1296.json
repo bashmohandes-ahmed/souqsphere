@@ -1,0 +1,29 @@
+{
+ "id": "p1296",
+ "sku": "SS-OFF-01296",
+ "name": "IronWorks Notebook Pack Air V495",
+ "brand": "IronWorks",
+ "category": "office",
+ "price": 740.3,
+ "list_price": 1299.25,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 21882,
+ "stock": 8,
+ "seller_id": "s046",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "IronWorks Notebook Pack Air V495: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V495",
+  "weight_kg": 1.94,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "ironworks",
+  "air"
+ ]
+}

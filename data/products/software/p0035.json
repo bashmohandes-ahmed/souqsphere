@@ -1,0 +1,29 @@
+{
+ "id": "p0035",
+ "sku": "SS-SOF-00035",
+ "name": "Kite Antivirus License Max I134",
+ "brand": "Kite",
+ "category": "software",
+ "price": 1061.4,
+ "list_price": 1535.81,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 44132,
+ "stock": 669,
+ "seller_id": "s035",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Kite Antivirus License Max I134: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I134",
+  "weight_kg": 17.72,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "kite",
+  "max"
+ ]
+}

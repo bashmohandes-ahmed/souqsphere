@@ -1,0 +1,29 @@
+{
+ "id": "p1020",
+ "sku": "SS-MOV-01020",
+ "name": "Zinc 4K Blu-ray Box Flex F219",
+ "brand": "Zinc",
+ "category": "movies",
+ "price": 2258.54,
+ "list_price": 3398.6,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 29758,
+ "stock": 524,
+ "seller_id": "s020",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Zinc 4K Blu-ray Box Flex F219: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F219",
+  "weight_kg": 16.32,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "zinc",
+  "flex"
+ ]
+}

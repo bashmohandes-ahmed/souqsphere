@@ -1,0 +1,29 @@
+{
+ "id": "p1015",
+ "sku": "SS-PET-01015",
+ "name": "Quartz Dog Food Max A214",
+ "brand": "Quartz",
+ "category": "pet",
+ "price": 676.5,
+ "list_price": 1243.12,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2195,
+ "stock": 38,
+ "seller_id": "s015",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Quartz Dog Food Max A214: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A214",
+  "weight_kg": 10.27,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "quartz",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0197",
+ "sku": "SS-LUX-00197",
+ "name": "Alpine Cashmere Sweater Sport O296",
+ "brand": "Alpine",
+ "category": "luxury",
+ "price": 824.42,
+ "list_price": 969.04,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 188,
+ "stock": 283,
+ "seller_id": "s197",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Alpine Cashmere Sweater Sport O296: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O296",
+  "weight_kg": 15.47,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "alpine",
+  "sport"
+ ]
+}

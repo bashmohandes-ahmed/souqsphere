@@ -1,0 +1,29 @@
+{
+ "id": "p0059",
+ "sku": "SS-MUS-00059",
+ "name": "Granite MIDI Keyboard Mini G158",
+ "brand": "Granite",
+ "category": "music",
+ "price": 2086.48,
+ "list_price": 3223.89,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 8355,
+ "stock": 42,
+ "seller_id": "s059",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Granite MIDI Keyboard Mini G158: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G158",
+  "weight_kg": 5.62,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "granite",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0110",
+ "sku": "SS-SMA-00110",
+ "name": "Topaz Smart Thermostat Studio F209",
+ "brand": "Topaz",
+ "category": "smart-home",
+ "price": 444.28,
+ "list_price": 663.53,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 40367,
+ "stock": 827,
+ "seller_id": "s110",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Topaz Smart Thermostat Studio F209: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F209",
+  "weight_kg": 16.56,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "topaz",
+  "studio"
+ ]
+}

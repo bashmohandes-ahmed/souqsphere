@@ -1,0 +1,29 @@
+{
+ "id": "p0870",
+ "sku": "SS-SMA-00870",
+ "name": "Horizon Video Doorbell Studio L969",
+ "brand": "Horizon",
+ "category": "smart-home",
+ "price": 156.38,
+ "list_price": 238.37,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 27262,
+ "stock": 841,
+ "seller_id": "s120",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Horizon Video Doorbell Studio L969: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L969",
+  "weight_kg": 6.71,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "horizon",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0923",
+ "sku": "SS-LAP-00923",
+ "name": "FlexFit USB-C Hub Plus M122",
+ "brand": "FlexFit",
+ "category": "laptops",
+ "price": 333.07,
+ "list_price": 357.14,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 40435,
+ "stock": 273,
+ "seller_id": "s173",
+ "prime": true,
+ "emoji": "💻",
+ "description": "FlexFit USB-C Hub Plus M122: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M122",
+  "weight_kg": 10.94,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "flexfit",
+  "plus"
+ ]
+}

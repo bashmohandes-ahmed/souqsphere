@@ -1,0 +1,29 @@
+{
+ "id": "p0790",
+ "sku": "SS-SMA-00790",
+ "name": "MotionLab Smart Bulbs Studio J889",
+ "brand": "MotionLab",
+ "category": "smart-home",
+ "price": 1438.81,
+ "list_price": 1830.08,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 6980,
+ "stock": 572,
+ "seller_id": "s040",
+ "prime": false,
+ "emoji": "💡",
+ "description": "MotionLab Smart Bulbs Studio J889: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J889",
+  "weight_kg": 1.4,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "smart-home",
+  "motionlab",
+  "studio"
+ ]
+}

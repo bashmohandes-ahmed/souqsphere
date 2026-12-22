@@ -1,0 +1,29 @@
+{
+ "id": "p0995",
+ "sku": "SS-SOF-00995",
+ "name": "Walnut Design Tool Max G194",
+ "brand": "Walnut",
+ "category": "software",
+ "price": 600.0,
+ "list_price": 754.28,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31615,
+ "stock": 393,
+ "seller_id": "s245",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Walnut Design Tool Max G194: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G194",
+  "weight_kg": 1.28,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "walnut",
+  "max"
+ ]
+}

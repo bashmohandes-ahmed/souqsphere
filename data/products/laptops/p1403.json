@@ -1,0 +1,29 @@
+{
+ "id": "p1403",
+ "sku": "SS-LAP-01403",
+ "name": "Zenith Ultrabook Plus Y602",
+ "brand": "Zenith",
+ "category": "laptops",
+ "price": 2291.28,
+ "list_price": 3140.85,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 45443,
+ "stock": 66,
+ "seller_id": "s153",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Zenith Ultrabook Plus Y602: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y602",
+  "weight_kg": 14.11,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "zenith",
+  "plus"
+ ]
+}

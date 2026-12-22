@@ -1,0 +1,29 @@
+{
+ "id": "p1300",
+ "sku": "SS-MOV-01300",
+ "name": "Horizon Projector Screen Flex Z499",
+ "brand": "Horizon",
+ "category": "movies",
+ "price": 1322.6,
+ "list_price": 1863.15,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 4165,
+ "stock": 274,
+ "seller_id": "s050",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Horizon Projector Screen Flex Z499: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z499",
+  "weight_kg": 16.08,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "horizon",
+  "flex"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0632",
+ "sku": "SS-OUT-00632",
+ "name": "Nebula Camping Tent Turbo H731",
+ "brand": "Nebula",
+ "category": "outdoors",
+ "price": 1326.41,
+ "list_price": 1858.49,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 9884,
+ "stock": 140,
+ "seller_id": "s132",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Nebula Camping Tent Turbo H731: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H731",
+  "weight_kg": 17.86,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "nebula",
+  "turbo"
+ ]
+}

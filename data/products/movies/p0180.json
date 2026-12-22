@@ -1,0 +1,29 @@
+{
+ "id": "p0180",
+ "sku": "SS-MOV-00180",
+ "name": "Tundra Soundbar Flex X279",
+ "brand": "Tundra",
+ "category": "movies",
+ "price": 1350.28,
+ "list_price": 2532.81,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 17863,
+ "stock": 850,
+ "seller_id": "s180",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Tundra Soundbar Flex X279: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X279",
+  "weight_kg": 3.05,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "tundra",
+  "flex"
+ ]
+}

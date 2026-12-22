@@ -1,0 +1,29 @@
+{
+ "id": "p0015",
+ "sku": "SS-PET-00015",
+ "name": "CraftHouse Dog Food Max O114",
+ "brand": "CraftHouse",
+ "category": "pet",
+ "price": 535.28,
+ "list_price": 789.19,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 42132,
+ "stock": 469,
+ "seller_id": "s015",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "CraftHouse Dog Food Max O114: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O114",
+  "weight_kg": 2.66,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "crafthouse",
+  "max"
+ ]
+}

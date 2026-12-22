@@ -1,0 +1,29 @@
+{
+ "id": "p0030",
+ "sku": "SS-SMA-00030",
+ "name": "Nebula Smart Lock Studio D129",
+ "brand": "Nebula",
+ "category": "smart-home",
+ "price": 1295.83,
+ "list_price": 1493.9,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 22159,
+ "stock": 21,
+ "seller_id": "s030",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Nebula Smart Lock Studio D129: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D129",
+  "weight_kg": 10.63,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "nebula",
+  "studio"
+ ]
+}

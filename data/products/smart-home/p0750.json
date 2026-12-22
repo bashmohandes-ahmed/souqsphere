@@ -1,0 +1,29 @@
+{
+ "id": "p0750",
+ "sku": "SS-SMA-00750",
+ "name": "Breeze Security Camera Studio V849",
+ "brand": "Breeze",
+ "category": "smart-home",
+ "price": 1138.88,
+ "list_price": 1240.78,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 21241,
+ "stock": 105,
+ "seller_id": "s250",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Breeze Security Camera Studio V849: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V849",
+  "weight_kg": 12.7,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "breeze",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0139",
+ "sku": "SS-MUS-00139",
+ "name": "Crystal Violin Mini I238",
+ "brand": "Crystal",
+ "category": "music",
+ "price": 575.93,
+ "list_price": 934.82,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 38480,
+ "stock": 21,
+ "seller_id": "s139",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Crystal Violin Mini I238: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I238",
+  "weight_kg": 17.99,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "crystal",
+  "mini"
+ ]
+}

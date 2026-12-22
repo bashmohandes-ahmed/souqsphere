@@ -1,0 +1,29 @@
+{
+ "id": "p1140",
+ "sku": "SS-MOV-01140",
+ "name": "Flora Streaming Stick Flex V339",
+ "brand": "Flora",
+ "category": "movies",
+ "price": 1038.79,
+ "list_price": 1581.5,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 8976,
+ "stock": 204,
+ "seller_id": "s140",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Flora Streaming Stick Flex V339: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V339",
+  "weight_kg": 3.43,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "flora",
+  "flex"
+ ]
+}

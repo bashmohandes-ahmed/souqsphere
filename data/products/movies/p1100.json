@@ -1,0 +1,29 @@
+{
+ "id": "p1100",
+ "sku": "SS-MOV-01100",
+ "name": "Pulse Projector Screen Flex H299",
+ "brand": "Pulse",
+ "category": "movies",
+ "price": 350.72,
+ "list_price": 577.87,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 24278,
+ "stock": 641,
+ "seller_id": "s100",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Pulse Projector Screen Flex H299: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "H299",
+  "weight_kg": 8.41,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "pulse",
+  "flex"
+ ]
+}

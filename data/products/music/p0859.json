@@ -1,0 +1,29 @@
+{
+ "id": "p0859",
+ "sku": "SS-MUS-00859",
+ "name": "Quest MIDI Keyboard Mini A958",
+ "brand": "Quest",
+ "category": "music",
+ "price": 1399.2,
+ "list_price": 2114.64,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 37142,
+ "stock": 191,
+ "seller_id": "s109",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Quest MIDI Keyboard Mini A958: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A958",
+  "weight_kg": 9.83,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "quest",
+  "mini"
+ ]
+}

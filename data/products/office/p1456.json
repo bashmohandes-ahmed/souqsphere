@@ -1,0 +1,29 @@
+{
+ "id": "p1456",
+ "sku": "SS-OFF-01456",
+ "name": "GoldenGate Standing Desk Air Z655",
+ "brand": "GoldenGate",
+ "category": "office",
+ "price": 163.88,
+ "list_price": 225.9,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 21553,
+ "stock": 583,
+ "seller_id": "s206",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "GoldenGate Standing Desk Air Z655: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z655",
+  "weight_kg": 17.32,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "goldengate",
+  "air"
+ ]
+}

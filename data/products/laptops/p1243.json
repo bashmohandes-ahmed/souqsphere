@@ -1,0 +1,29 @@
+{
+ "id": "p1243",
+ "sku": "SS-LAP-01243",
+ "name": "AquaPure Gaming Laptop Plus U442",
+ "brand": "AquaPure",
+ "category": "laptops",
+ "price": 1005.18,
+ "list_price": 1421.9,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 5839,
+ "stock": 376,
+ "seller_id": "s243",
+ "prime": false,
+ "emoji": "💻",
+ "description": "AquaPure Gaming Laptop Plus U442: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U442",
+  "weight_kg": 3.15,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "aquapure",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1056",
+ "sku": "SS-OFF-01056",
+ "name": "Topaz Standing Desk Air P255",
+ "brand": "Topaz",
+ "category": "office",
+ "price": 1338.35,
+ "list_price": 2498.41,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 30125,
+ "stock": 778,
+ "seller_id": "s056",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Topaz Standing Desk Air P255: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P255",
+  "weight_kg": 13.82,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "topaz",
+  "air"
+ ]
+}

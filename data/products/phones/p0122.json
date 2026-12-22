@@ -1,0 +1,29 @@
+{
+ "id": "p0122",
+ "sku": "SS-PHO-00122",
+ "name": "Raven Fast Charger Elite R221",
+ "brand": "Raven",
+ "category": "phones",
+ "price": 255.7,
+ "list_price": 310.68,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 11762,
+ "stock": 309,
+ "seller_id": "s122",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Raven Fast Charger Elite R221: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R221",
+  "weight_kg": 0.35,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "raven",
+  "elite"
+ ]
+}

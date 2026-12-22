@@ -1,0 +1,29 @@
+{
+ "id": "p0495",
+ "sku": "SS-PET-00495",
+ "name": "Heritage Pet Carrier Max A594",
+ "brand": "Heritage",
+ "category": "pet",
+ "price": 751.34,
+ "list_price": 1033.33,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 8728,
+ "stock": 656,
+ "seller_id": "s245",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Heritage Pet Carrier Max A594: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A594",
+  "weight_kg": 17.87,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "heritage",
+  "max"
+ ]
+}

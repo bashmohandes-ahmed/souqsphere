@@ -1,0 +1,29 @@
+{
+ "id": "p0420",
+ "sku": "SS-MOV-00420",
+ "name": "NordicStyle 4K Blu-ray Box Flex D519",
+ "brand": "NordicStyle",
+ "category": "movies",
+ "price": 1849.92,
+ "list_price": 3185.42,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 5142,
+ "stock": 512,
+ "seller_id": "s170",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "NordicStyle 4K Blu-ray Box Flex D519: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D519",
+  "weight_kg": 13.44,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "nordicstyle",
+  "flex"
+ ]
+}

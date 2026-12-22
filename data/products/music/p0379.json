@@ -1,0 +1,29 @@
+{
+ "id": "p0379",
+ "sku": "SS-MUS-00379",
+ "name": "Kite Drum Pad Mini O478",
+ "brand": "Kite",
+ "category": "music",
+ "price": 1813.21,
+ "list_price": 2077.79,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 27478,
+ "stock": 629,
+ "seller_id": "s129",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Kite Drum Pad Mini O478: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O478",
+  "weight_kg": 13.81,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "kite",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0939",
+ "sku": "SS-MUS-00939",
+ "name": "Solaris Violin Mini C138",
+ "brand": "Solaris",
+ "category": "music",
+ "price": 1779.4,
+ "list_price": 2116.41,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 5979,
+ "stock": 116,
+ "seller_id": "s189",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Solaris Violin Mini C138: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C138",
+  "weight_kg": 12.74,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "solaris",
+  "mini"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1032",
+ "sku": "SS-OUT-01032",
+ "name": "Xylem Camping Tent Turbo R231",
+ "brand": "Xylem",
+ "category": "outdoors",
+ "price": 1865.9,
+ "list_price": 3152.56,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 24893,
+ "stock": 699,
+ "seller_id": "s032",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Xylem Camping Tent Turbo R231: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "R231",
+  "weight_kg": 12.73,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "outdoors",
+  "xylem",
+  "turbo"
+ ]
+}

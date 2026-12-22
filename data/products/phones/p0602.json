@@ -1,0 +1,29 @@
+{
+ "id": "p0602",
+ "sku": "SS-PHO-00602",
+ "name": "Xylem Smartphone Elite D701",
+ "brand": "Xylem",
+ "category": "phones",
+ "price": 1864.9,
+ "list_price": 3417.82,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 1328,
+ "stock": 345,
+ "seller_id": "s102",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Xylem Smartphone Elite D701: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D701",
+  "weight_kg": 14.73,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "xylem",
+  "elite"
+ ]
+}

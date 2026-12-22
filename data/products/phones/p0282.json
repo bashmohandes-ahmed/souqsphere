@@ -1,0 +1,29 @@
+{
+ "id": "p0282",
+ "sku": "SS-PHO-00282",
+ "name": "Topaz Phone Case Elite V381",
+ "brand": "Topaz",
+ "category": "phones",
+ "price": 1094.75,
+ "list_price": 1521.72,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 25342,
+ "stock": 347,
+ "seller_id": "s032",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Topaz Phone Case Elite V381: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "V381",
+  "weight_kg": 17.53,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "topaz",
+  "elite"
+ ]
+}

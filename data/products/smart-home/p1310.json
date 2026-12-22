@@ -1,0 +1,29 @@
+{
+ "id": "p1310",
+ "sku": "SS-SMA-01310",
+ "name": "Ridge Smart Thermostat Studio J509",
+ "brand": "Ridge",
+ "category": "smart-home",
+ "price": 1545.2,
+ "list_price": 1780.97,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 16899,
+ "stock": 348,
+ "seller_id": "s060",
+ "prime": true,
+ "emoji": "💡",
+ "description": "Ridge Smart Thermostat Studio J509: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J509",
+  "weight_kg": 14.15,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "smart-home",
+  "ridge",
+  "studio"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1415",
+ "sku": "SS-PET-01415",
+ "name": "AquaPure Dog Food Max K614",
+ "brand": "AquaPure",
+ "category": "pet",
+ "price": 862.47,
+ "list_price": 1621.47,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 13192,
+ "stock": 804,
+ "seller_id": "s165",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "AquaPure Dog Food Max K614: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K614",
+  "weight_kg": 1.32,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "aquapure",
+  "max"
+ ]
+}

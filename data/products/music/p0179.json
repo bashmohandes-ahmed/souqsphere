@@ -1,0 +1,29 @@
+{
+ "id": "p0179",
+ "sku": "SS-MUS-00179",
+ "name": "Haven Drum Pad Mini W278",
+ "brand": "Haven",
+ "category": "music",
+ "price": 229.78,
+ "list_price": 298.91,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 11513,
+ "stock": 205,
+ "seller_id": "s179",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Haven Drum Pad Mini W278: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W278",
+  "weight_kg": 2.47,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "haven",
+  "mini"
+ ]
+}

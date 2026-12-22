@@ -1,0 +1,29 @@
+{
+ "id": "p0472",
+ "sku": "SS-OUT-00472",
+ "name": "Frost Hiking Backpack Turbo D571",
+ "brand": "Frost",
+ "category": "outdoors",
+ "price": 1635.25,
+ "list_price": 2061.07,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 2115,
+ "stock": 460,
+ "seller_id": "s222",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Frost Hiking Backpack Turbo D571: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D571",
+  "weight_kg": 4.8,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "frost",
+  "turbo"
+ ]
+}

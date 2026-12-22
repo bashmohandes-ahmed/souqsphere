@@ -1,0 +1,29 @@
+{
+ "id": "p1215",
+ "sku": "SS-PET-01215",
+ "name": "Opal Dog Food Max S414",
+ "brand": "Opal",
+ "category": "pet",
+ "price": 1162.61,
+ "list_price": 1773.97,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 42399,
+ "stock": 37,
+ "seller_id": "s215",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Opal Dog Food Max S414: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S414",
+  "weight_kg": 3.72,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "opal",
+  "max"
+ ]
+}

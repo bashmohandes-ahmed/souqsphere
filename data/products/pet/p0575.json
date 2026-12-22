@@ -1,0 +1,29 @@
+{
+ "id": "p0575",
+ "sku": "SS-PET-00575",
+ "name": "Granite Leash Set Max C674",
+ "brand": "Granite",
+ "category": "pet",
+ "price": 257.95,
+ "list_price": 375.98,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 42664,
+ "stock": 776,
+ "seller_id": "s075",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Granite Leash Set Max C674: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C674",
+  "weight_kg": 12.4,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "granite",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0816",
+ "sku": "SS-OFF-00816",
+ "name": "Frost Ergonomic Chair Air J915",
+ "brand": "Frost",
+ "category": "office",
+ "price": 647.73,
+ "list_price": 691.04,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 44540,
+ "stock": 620,
+ "seller_id": "s066",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Frost Ergonomic Chair Air J915: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J915",
+  "weight_kg": 3.66,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "frost",
+  "air"
+ ]
+}

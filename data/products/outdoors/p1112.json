@@ -1,0 +1,29 @@
+{
+ "id": "p1112",
+ "sku": "SS-OUT-01112",
+ "name": "GoldenGate Sleeping Bag Turbo T311",
+ "brand": "GoldenGate",
+ "category": "outdoors",
+ "price": 1146.93,
+ "list_price": 1282.43,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 18901,
+ "stock": 78,
+ "seller_id": "s112",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "GoldenGate Sleeping Bag Turbo T311: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T311",
+  "weight_kg": 2.06,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "goldengate",
+  "turbo"
+ ]
+}

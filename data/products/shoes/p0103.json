@@ -1,0 +1,29 @@
+{
+ "id": "p0103",
+ "sku": "SS-SHO-00103",
+ "name": "Summit Sneakers Plus Y202",
+ "brand": "Summit",
+ "category": "shoes",
+ "price": 423.46,
+ "list_price": 663.21,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 7509,
+ "stock": 796,
+ "seller_id": "s103",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Summit Sneakers Plus Y202: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y202",
+  "weight_kg": 14.77,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "summit",
+  "plus"
+ ]
+}

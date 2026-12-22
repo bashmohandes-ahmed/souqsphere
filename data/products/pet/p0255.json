@@ -1,0 +1,29 @@
+{
+ "id": "p0255",
+ "sku": "SS-PET-00255",
+ "name": "Cobalt Cat Tree Max U354",
+ "brand": "Cobalt",
+ "category": "pet",
+ "price": 331.83,
+ "list_price": 454.68,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 45409,
+ "stock": 789,
+ "seller_id": "s005",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Cobalt Cat Tree Max U354: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "U354",
+  "weight_kg": 11.28,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "cobalt",
+  "max"
+ ]
+}

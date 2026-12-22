@@ -1,0 +1,29 @@
+{
+ "id": "p0540",
+ "sku": "SS-MOV-00540",
+ "name": "Topaz Streaming Stick Flex T639",
+ "brand": "Topaz",
+ "category": "movies",
+ "price": 1693.89,
+ "list_price": 2153.17,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 2039,
+ "stock": 414,
+ "seller_id": "s040",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Topaz Streaming Stick Flex T639: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T639",
+  "weight_kg": 15.4,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "topaz",
+  "flex"
+ ]
+}

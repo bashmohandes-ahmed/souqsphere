@@ -1,0 +1,29 @@
+{
+ "id": "p0459",
+ "sku": "SS-MUS-00459",
+ "name": "Quantum MIDI Keyboard Mini Q558",
+ "brand": "Quantum",
+ "category": "music",
+ "price": 1225.77,
+ "list_price": 2293.45,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 25472,
+ "stock": 625,
+ "seller_id": "s209",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Quantum MIDI Keyboard Mini Q558: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q558",
+  "weight_kg": 7.13,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "music",
+  "quantum",
+  "mini"
+ ]
+}

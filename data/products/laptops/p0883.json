@@ -1,0 +1,29 @@
+{
+ "id": "p0883",
+ "sku": "SS-LAP-00883",
+ "name": "Marble Laptop Stand Plus Y982",
+ "brand": "Marble",
+ "category": "laptops",
+ "price": 1428.24,
+ "list_price": 2193.59,
+ "currency": "USD",
+ "rating": 3.7,
+ "reviews": 30173,
+ "stock": 364,
+ "seller_id": "s133",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Marble Laptop Stand Plus Y982: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y982",
+  "weight_kg": 2.89,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "marble",
+  "plus"
+ ]
+}

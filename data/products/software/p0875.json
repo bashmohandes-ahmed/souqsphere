@@ -1,0 +1,29 @@
+{
+ "id": "p0875",
+ "sku": "SS-SOF-00875",
+ "name": "CraftHouse Office Suite Max Q974",
+ "brand": "CraftHouse",
+ "category": "software",
+ "price": 897.75,
+ "list_price": 1292.68,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 6825,
+ "stock": 170,
+ "seller_id": "s125",
+ "prime": true,
+ "emoji": "💿",
+ "description": "CraftHouse Office Suite Max Q974: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q974",
+  "weight_kg": 14.29,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "crafthouse",
+  "max"
+ ]
+}

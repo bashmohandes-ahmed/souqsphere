@@ -1,0 +1,29 @@
+{
+ "id": "p1042",
+ "sku": "SS-PHO-01042",
+ "name": "Horizon Foldable Phone Elite B241",
+ "brand": "Horizon",
+ "category": "phones",
+ "price": 2393.74,
+ "list_price": 2689.2,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 24641,
+ "stock": 672,
+ "seller_id": "s042",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Horizon Foldable Phone Elite B241: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B241",
+  "weight_kg": 13.77,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "horizon",
+  "elite"
+ ]
+}

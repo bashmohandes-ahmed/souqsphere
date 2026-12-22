@@ -1,0 +1,29 @@
+{
+ "id": "p1460",
+ "sku": "SS-MOV-01460",
+ "name": "Jade Home Theater Flex D659",
+ "brand": "Jade",
+ "category": "movies",
+ "price": 924.41,
+ "list_price": 979.31,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 26929,
+ "stock": 400,
+ "seller_id": "s210",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Jade Home Theater Flex D659: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "D659",
+  "weight_kg": 2.91,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "jade",
+  "flex"
+ ]
+}

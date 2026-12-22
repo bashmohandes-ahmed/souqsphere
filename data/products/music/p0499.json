@@ -1,0 +1,29 @@
+{
+ "id": "p0499",
+ "sku": "SS-MUS-00499",
+ "name": "Quartz Studio Headphones Mini E598",
+ "brand": "Quartz",
+ "category": "music",
+ "price": 881.72,
+ "list_price": 1247.62,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 16241,
+ "stock": 283,
+ "seller_id": "s249",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Quartz Studio Headphones Mini E598: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E598",
+  "weight_kg": 11.64,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "quartz",
+  "mini"
+ ]
+}

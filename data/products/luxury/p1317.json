@@ -1,0 +1,29 @@
+{
+ "id": "p1317",
+ "sku": "SS-LUX-01317",
+ "name": "Zenith Leather Wallet Sport Q516",
+ "brand": "Zenith",
+ "category": "luxury",
+ "price": 348.6,
+ "list_price": 617.48,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 27249,
+ "stock": 787,
+ "seller_id": "s067",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Zenith Leather Wallet Sport Q516: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q516",
+  "weight_kg": 13.87,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "luxury",
+  "zenith",
+  "sport"
+ ]
+}

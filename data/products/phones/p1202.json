@@ -1,0 +1,29 @@
+{
+ "id": "p1202",
+ "sku": "SS-PHO-01202",
+ "name": "Jade Smartphone Elite F401",
+ "brand": "Jade",
+ "category": "phones",
+ "price": 2118.25,
+ "list_price": 3641.44,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 35119,
+ "stock": 219,
+ "seller_id": "s202",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Jade Smartphone Elite F401: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F401",
+  "weight_kg": 5.24,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "jade",
+  "elite"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0896",
+ "sku": "SS-OFF-00896",
+ "name": "Raven Notebook Pack Air L995",
+ "brand": "Raven",
+ "category": "office",
+ "price": 1404.55,
+ "list_price": 2665.16,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 15883,
+ "stock": 73,
+ "seller_id": "s146",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Raven Notebook Pack Air L995: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "L995",
+  "weight_kg": 4.87,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "raven",
+  "air"
+ ]
+}

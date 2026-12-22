@@ -1,0 +1,29 @@
+{
+ "id": "p0375",
+ "sku": "SS-PET-00375",
+ "name": "Mirage Leash Set Max K474",
+ "brand": "Mirage",
+ "category": "pet",
+ "price": 2409.58,
+ "list_price": 4321.27,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 22794,
+ "stock": 121,
+ "seller_id": "s125",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Mirage Leash Set Max K474: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K474",
+  "weight_kg": 3.29,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "mirage",
+  "max"
+ ]
+}

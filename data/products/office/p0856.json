@@ -1,0 +1,29 @@
+{
+ "id": "p0856",
+ "sku": "SS-OFF-00856",
+ "name": "Vista Standing Desk Air X955",
+ "brand": "Vista",
+ "category": "office",
+ "price": 388.86,
+ "list_price": 585.58,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 31974,
+ "stock": 238,
+ "seller_id": "s106",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Vista Standing Desk Air X955: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X955",
+  "weight_kg": 5.77,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "vista",
+  "air"
+ ]
+}

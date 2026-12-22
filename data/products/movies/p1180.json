@@ -1,0 +1,29 @@
+{
+ "id": "p1180",
+ "sku": "SS-MOV-01180",
+ "name": "Breeze Soundbar Flex J379",
+ "brand": "Breeze",
+ "category": "movies",
+ "price": 1912.45,
+ "list_price": 3253.22,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 42197,
+ "stock": 409,
+ "seller_id": "s180",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Breeze Soundbar Flex J379: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J379",
+  "weight_kg": 6.47,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "breeze",
+  "flex"
+ ]
+}

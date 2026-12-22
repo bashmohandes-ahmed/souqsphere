@@ -1,0 +1,29 @@
+{
+ "id": "p0336",
+ "sku": "SS-OFF-00336",
+ "name": "Oasis Desk Organizer Air X435",
+ "brand": "Oasis",
+ "category": "office",
+ "price": 1403.85,
+ "list_price": 2665.08,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 24698,
+ "stock": 321,
+ "seller_id": "s086",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Oasis Desk Organizer Air X435: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X435",
+  "weight_kg": 17.22,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "oasis",
+  "air"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0016",
+ "sku": "SS-OFF-00016",
+ "name": "MotionLab Ergonomic Chair Air P115",
+ "brand": "MotionLab",
+ "category": "office",
+ "price": 353.23,
+ "list_price": 594.57,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 38314,
+ "stock": 438,
+ "seller_id": "s016",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "MotionLab Ergonomic Chair Air P115: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P115",
+  "weight_kg": 16.17,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "motionlab",
+  "air"
+ ]
+}

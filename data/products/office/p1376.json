@@ -1,0 +1,29 @@
+{
+ "id": "p1376",
+ "sku": "SS-OFF-01376",
+ "name": "Xylem Monitor Arm Air X575",
+ "brand": "Xylem",
+ "category": "office",
+ "price": 1813.33,
+ "list_price": 3443.51,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 13821,
+ "stock": 625,
+ "seller_id": "s126",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Xylem Monitor Arm Air X575: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X575",
+  "weight_kg": 9.14,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "xylem",
+  "air"
+ ]
+}

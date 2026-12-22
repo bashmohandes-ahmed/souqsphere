@@ -1,0 +1,29 @@
+{
+ "id": "p0935",
+ "sku": "SS-PET-00935",
+ "name": "PixelPro Aquarium Filter Max Y134",
+ "brand": "PixelPro",
+ "category": "pet",
+ "price": 739.28,
+ "list_price": 1353.75,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 9324,
+ "stock": 474,
+ "seller_id": "s185",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "PixelPro Aquarium Filter Max Y134: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y134",
+  "weight_kg": 14.96,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "pixelpro",
+  "max"
+ ]
+}

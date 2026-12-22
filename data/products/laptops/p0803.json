@@ -1,0 +1,29 @@
+{
+ "id": "p0803",
+ "sku": "SS-LAP-00803",
+ "name": "Quantum Ultrabook Plus W902",
+ "brand": "Quantum",
+ "category": "laptops",
+ "price": 461.07,
+ "list_price": 783.65,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 26078,
+ "stock": 227,
+ "seller_id": "s053",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Quantum Ultrabook Plus W902: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W902",
+  "weight_kg": 13.53,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "laptops",
+  "quantum",
+  "plus"
+ ]
+}

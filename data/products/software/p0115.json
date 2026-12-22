@@ -1,0 +1,29 @@
+{
+ "id": "p0115",
+ "sku": "SS-SOF-00115",
+ "name": "Quantum Video Editor Max K214",
+ "brand": "Quantum",
+ "category": "software",
+ "price": 694.01,
+ "list_price": 734.7,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 5613,
+ "stock": 247,
+ "seller_id": "s115",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Quantum Video Editor Max K214: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K214",
+  "weight_kg": 12.99,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "quantum",
+  "max"
+ ]
+}

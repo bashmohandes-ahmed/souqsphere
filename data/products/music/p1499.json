@@ -1,0 +1,29 @@
+{
+ "id": "p1499",
+ "sku": "SS-MUS-01499",
+ "name": "Yonder Studio Headphones Mini Q698",
+ "brand": "Yonder",
+ "category": "music",
+ "price": 339.85,
+ "list_price": 448.57,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 2598,
+ "stock": 533,
+ "seller_id": "s249",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Yonder Studio Headphones Mini Q698: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q698",
+  "weight_kg": 14.27,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "yonder",
+  "mini"
+ ]
+}

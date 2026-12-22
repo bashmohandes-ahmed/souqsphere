@@ -1,0 +1,29 @@
+{
+ "id": "p0843",
+ "sku": "SS-LAP-00843",
+ "name": "Quartz Gaming Laptop Plus K942",
+ "brand": "Quartz",
+ "category": "laptops",
+ "price": 25.45,
+ "list_price": 28.67,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 14236,
+ "stock": 350,
+ "seller_id": "s093",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Quartz Gaming Laptop Plus K942: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K942",
+  "weight_kg": 7.62,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "quartz",
+  "plus"
+ ]
+}

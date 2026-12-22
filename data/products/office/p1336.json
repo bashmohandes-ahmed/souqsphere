@@ -1,0 +1,29 @@
+{
+ "id": "p1336",
+ "sku": "SS-OFF-01336",
+ "name": "Birch Desk Organizer Air J535",
+ "brand": "Birch",
+ "category": "office",
+ "price": 2013.63,
+ "list_price": 3807.07,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 41142,
+ "stock": 681,
+ "seller_id": "s086",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Birch Desk Organizer Air J535: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J535",
+  "weight_kg": 9.65,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "birch",
+  "air"
+ ]
+}

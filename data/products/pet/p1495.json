@@ -1,0 +1,29 @@
+{
+ "id": "p1495",
+ "sku": "SS-PET-01495",
+ "name": "Wave Pet Carrier Max M694",
+ "brand": "Wave",
+ "category": "pet",
+ "price": 1260.52,
+ "list_price": 2078.52,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 1393,
+ "stock": 631,
+ "seller_id": "s245",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Wave Pet Carrier Max M694: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M694",
+  "weight_kg": 13.69,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "wave",
+  "max"
+ ]
+}

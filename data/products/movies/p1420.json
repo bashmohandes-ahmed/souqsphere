@@ -1,0 +1,29 @@
+{
+ "id": "p1420",
+ "sku": "SS-MOV-01420",
+ "name": "Lotus 4K Blu-ray Box Flex P619",
+ "brand": "Lotus",
+ "category": "movies",
+ "price": 1921.26,
+ "list_price": 3347.71,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 24638,
+ "stock": 210,
+ "seller_id": "s170",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Lotus 4K Blu-ray Box Flex P619: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "P619",
+  "weight_kg": 7.27,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "lotus",
+  "flex"
+ ]
+}

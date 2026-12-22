@@ -1,0 +1,29 @@
+{
+ "id": "p0903",
+ "sku": "SS-SHO-00903",
+ "name": "BluePeak Sneakers Plus S102",
+ "brand": "BluePeak",
+ "category": "shoes",
+ "price": 61.72,
+ "list_price": 75.77,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 13359,
+ "stock": 559,
+ "seller_id": "s153",
+ "prime": true,
+ "emoji": "👟",
+ "description": "BluePeak Sneakers Plus S102: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S102",
+  "weight_kg": 9.47,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "shoes",
+  "bluepeak",
+  "plus"
+ ]
+}

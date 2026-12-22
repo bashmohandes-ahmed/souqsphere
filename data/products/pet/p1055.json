@@ -1,0 +1,29 @@
+{
+ "id": "p1055",
+ "sku": "SS-PET-01055",
+ "name": "Marble Cat Tree Max O254",
+ "brand": "Marble",
+ "category": "pet",
+ "price": 900.14,
+ "list_price": 1466.83,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 41439,
+ "stock": 662,
+ "seller_id": "s055",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Marble Cat Tree Max O254: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O254",
+  "weight_kg": 1.72,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "pet",
+  "marble",
+  "max"
+ ]
+}

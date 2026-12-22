@@ -1,0 +1,29 @@
+{
+ "id": "p0700",
+ "sku": "SS-MOV-00700",
+ "name": "Vapor Projector Screen Flex X799",
+ "brand": "Vapor",
+ "category": "movies",
+ "price": 122.16,
+ "list_price": 167.89,
+ "currency": "USD",
+ "rating": 4.2,
+ "reviews": 44904,
+ "stock": 320,
+ "seller_id": "s200",
+ "prime": false,
+ "emoji": "🎬",
+ "description": "Vapor Projector Screen Flex X799: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "X799",
+  "weight_kg": 17.39,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "movies",
+  "vapor",
+  "flex"
+ ]
+}

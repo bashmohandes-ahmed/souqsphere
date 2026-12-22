@@ -1,0 +1,29 @@
+{
+ "id": "p1072",
+ "sku": "SS-OUT-01072",
+ "name": "Lumina Hiking Backpack Turbo F271",
+ "brand": "Lumina",
+ "category": "outdoors",
+ "price": 416.52,
+ "list_price": 523.61,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 8743,
+ "stock": 102,
+ "seller_id": "s072",
+ "prime": false,
+ "emoji": "🏕️",
+ "description": "Lumina Hiking Backpack Turbo F271: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F271",
+  "weight_kg": 14.26,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "outdoors",
+  "lumina",
+  "turbo"
+ ]
+}

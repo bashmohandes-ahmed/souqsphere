@@ -1,0 +1,29 @@
+{
+ "id": "p0557",
+ "sku": "SS-LUX-00557",
+ "name": "Atlas Crystal Vase Sport K656",
+ "brand": "Atlas",
+ "category": "luxury",
+ "price": 438.23,
+ "list_price": 548.26,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 45722,
+ "stock": 367,
+ "seller_id": "s057",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Atlas Crystal Vase Sport K656: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K656",
+  "weight_kg": 16.46,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "atlas",
+  "sport"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0260",
+ "sku": "SS-MOV-00260",
+ "name": "VoltEdge Home Theater Flex Z359",
+ "brand": "VoltEdge",
+ "category": "movies",
+ "price": 2414.87,
+ "list_price": 4212.4,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 9073,
+ "stock": 893,
+ "seller_id": "s010",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "VoltEdge Home Theater Flex Z359: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z359",
+  "weight_kg": 4.58,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "voltedge",
+  "flex"
+ ]
+}

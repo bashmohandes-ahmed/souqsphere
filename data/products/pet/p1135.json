@@ -1,0 +1,29 @@
+{
+ "id": "p1135",
+ "sku": "SS-PET-01135",
+ "name": "Summit Aquarium Filter Max Q334",
+ "brand": "Summit",
+ "category": "pet",
+ "price": 881.27,
+ "list_price": 1657.58,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 5743,
+ "stock": 220,
+ "seller_id": "s135",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Summit Aquarium Filter Max Q334: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q334",
+  "weight_kg": 13.13,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "summit",
+  "max"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0150",
+ "sku": "SS-SMA-00150",
+ "name": "OrbitX Security Camera Studio T249",
+ "brand": "OrbitX",
+ "category": "smart-home",
+ "price": 1620.38,
+ "list_price": 1913.47,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 19130,
+ "stock": 521,
+ "seller_id": "s150",
+ "prime": true,
+ "emoji": "💡",
+ "description": "OrbitX Security Camera Studio T249: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T249",
+  "weight_kg": 12.73,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "smart-home",
+  "orbitx",
+  "studio"
+ ]
+}

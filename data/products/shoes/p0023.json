@@ -1,0 +1,29 @@
+{
+ "id": "p0023",
+ "sku": "SS-SHO-00023",
+ "name": "Marble Running Shoes Plus W122",
+ "brand": "Marble",
+ "category": "shoes",
+ "price": 2176.07,
+ "list_price": 2836.89,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 39912,
+ "stock": 203,
+ "seller_id": "s023",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Marble Running Shoes Plus W122: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W122",
+  "weight_kg": 2.84,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "marble",
+  "plus"
+ ]
+}

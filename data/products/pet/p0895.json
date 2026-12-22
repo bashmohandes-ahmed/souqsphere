@@ -1,0 +1,29 @@
+{
+ "id": "p0895",
+ "sku": "SS-PET-00895",
+ "name": "Kite Pet Carrier Max K994",
+ "brand": "Kite",
+ "category": "pet",
+ "price": 1905.51,
+ "list_price": 2779.73,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 25910,
+ "stock": 667,
+ "seller_id": "s145",
+ "prime": false,
+ "emoji": "🐾",
+ "description": "Kite Pet Carrier Max K994: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K994",
+  "weight_kg": 10.33,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "pet",
+  "kite",
+  "max"
+ ]
+}

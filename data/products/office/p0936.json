@@ -1,0 +1,29 @@
+{
+ "id": "p0936",
+ "sku": "SS-OFF-00936",
+ "name": "NordicStyle Desk Organizer Air Z135",
+ "brand": "NordicStyle",
+ "category": "office",
+ "price": 1131.53,
+ "list_price": 1883.15,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 38370,
+ "stock": 712,
+ "seller_id": "s186",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "NordicStyle Desk Organizer Air Z135: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z135",
+  "weight_kg": 9.88,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "office",
+  "nordicstyle",
+  "air"
+ ]
+}

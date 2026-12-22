@@ -1,0 +1,29 @@
+{
+ "id": "p0842",
+ "sku": "SS-PHO-00842",
+ "name": "Pulse Foldable Phone Elite J941",
+ "brand": "Pulse",
+ "category": "phones",
+ "price": 60.18,
+ "list_price": 112.93,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 8197,
+ "stock": 732,
+ "seller_id": "s092",
+ "prime": true,
+ "emoji": "📲",
+ "description": "Pulse Foldable Phone Elite J941: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J941",
+  "weight_kg": 7.95,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "pulse",
+  "elite"
+ ]
+}

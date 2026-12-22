@@ -1,0 +1,29 @@
+{
+ "id": "p0660",
+ "sku": "SS-MOV-00660",
+ "name": "Zephyr Home Theater Flex J759",
+ "brand": "Zephyr",
+ "category": "movies",
+ "price": 1143.6,
+ "list_price": 2013.14,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 31345,
+ "stock": 819,
+ "seller_id": "s160",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Zephyr Home Theater Flex J759: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J759",
+  "weight_kg": 7.65,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "zephyr",
+  "flex"
+ ]
+}

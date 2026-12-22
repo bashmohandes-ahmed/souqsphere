@@ -1,0 +1,29 @@
+{
+ "id": "p1016",
+ "sku": "SS-OFF-01016",
+ "name": "Xenon Ergonomic Chair Air B215",
+ "brand": "Xenon",
+ "category": "office",
+ "price": 1762.97,
+ "list_price": 2020.7,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 45255,
+ "stock": 81,
+ "seller_id": "s016",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Xenon Ergonomic Chair Air B215: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B215",
+  "weight_kg": 2.64,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "xenon",
+  "air"
+ ]
+}

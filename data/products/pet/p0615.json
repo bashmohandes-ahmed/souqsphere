@@ -1,0 +1,29 @@
+{
+ "id": "p0615",
+ "sku": "SS-PET-00615",
+ "name": "Cedar Dog Food Max Q714",
+ "brand": "Cedar",
+ "category": "pet",
+ "price": 2417.04,
+ "list_price": 3939.46,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 8674,
+ "stock": 662,
+ "seller_id": "s115",
+ "prime": true,
+ "emoji": "🐾",
+ "description": "Cedar Dog Food Max Q714: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Q714",
+  "weight_kg": 3.2,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "pet",
+  "cedar",
+  "max"
+ ]
+}

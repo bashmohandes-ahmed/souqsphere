@@ -1,0 +1,29 @@
+{
+ "id": "p0943",
+ "sku": "SS-SHO-00943",
+ "name": "Cobalt Sandals Plus G142",
+ "brand": "Cobalt",
+ "category": "shoes",
+ "price": 1923.27,
+ "list_price": 2103.31,
+ "currency": "USD",
+ "rating": 4.0,
+ "reviews": 47854,
+ "stock": 787,
+ "seller_id": "s193",
+ "prime": false,
+ "emoji": "👟",
+ "description": "Cobalt Sandals Plus G142: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G142",
+  "weight_kg": 17.3,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "shoes",
+  "cobalt",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p0275",
+ "sku": "SS-SOF-00275",
+ "name": "Summit Office Suite Max O374",
+ "brand": "Summit",
+ "category": "software",
+ "price": 895.59,
+ "list_price": 991.8,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 43066,
+ "stock": 643,
+ "seller_id": "s025",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Summit Office Suite Max O374: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O374",
+  "weight_kg": 1.96,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "summit",
+  "max"
+ ]
+}

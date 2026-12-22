@@ -1,0 +1,29 @@
+{
+ "id": "p0155",
+ "sku": "SS-SOF-00155",
+ "name": "Quartz VPN Subscription Max Y254",
+ "brand": "Quartz",
+ "category": "software",
+ "price": 1118.68,
+ "list_price": 1635.16,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 35617,
+ "stock": 386,
+ "seller_id": "s155",
+ "prime": true,
+ "emoji": "💿",
+ "description": "Quartz VPN Subscription Max Y254: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Y254",
+  "weight_kg": 8.25,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "software",
+  "quartz",
+  "max"
+ ]
+}

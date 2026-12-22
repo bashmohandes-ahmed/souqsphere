@@ -1,0 +1,29 @@
+{
+ "id": "p0143",
+ "sku": "SS-SHO-00143",
+ "name": "Sierra Sandals Plus M242",
+ "brand": "Sierra",
+ "category": "shoes",
+ "price": 406.09,
+ "list_price": 568.48,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 43426,
+ "stock": 410,
+ "seller_id": "s143",
+ "prime": true,
+ "emoji": "👟",
+ "description": "Sierra Sandals Plus M242: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M242",
+  "weight_kg": 14.66,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "sierra",
+  "plus"
+ ]
+}

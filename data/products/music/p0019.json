@@ -1,0 +1,29 @@
+{
+ "id": "p0019",
+ "sku": "SS-MUS-00019",
+ "name": "Echo Acoustic Guitar Mini S118",
+ "brand": "Echo",
+ "category": "music",
+ "price": 964.6,
+ "list_price": 1501.4,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 16479,
+ "stock": 566,
+ "seller_id": "s019",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "Echo Acoustic Guitar Mini S118: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S118",
+  "weight_kg": 15.51,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "echo",
+  "mini"
+ ]
+}

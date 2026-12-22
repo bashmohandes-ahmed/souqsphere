@@ -1,0 +1,29 @@
+{
+ "id": "p1123",
+ "sku": "SS-LAP-01123",
+ "name": "Ember USB-C Hub Plus E322",
+ "brand": "Ember",
+ "category": "laptops",
+ "price": 465.13,
+ "list_price": 710.77,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 20774,
+ "stock": 352,
+ "seller_id": "s123",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Ember USB-C Hub Plus E322: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "E322",
+  "weight_kg": 2.75,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "ember",
+  "plus"
+ ]
+}

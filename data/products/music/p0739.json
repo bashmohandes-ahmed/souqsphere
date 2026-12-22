@@ -1,0 +1,29 @@
+{
+ "id": "p0739",
+ "sku": "SS-MUS-00739",
+ "name": "TerraHome Violin Mini K838",
+ "brand": "TerraHome",
+ "category": "music",
+ "price": 766.84,
+ "list_price": 1164.77,
+ "currency": "USD",
+ "rating": 3.8,
+ "reviews": 39758,
+ "stock": 83,
+ "seller_id": "s239",
+ "prime": false,
+ "emoji": "🎸",
+ "description": "TerraHome Violin Mini K838: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "K838",
+  "weight_kg": 15.17,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "music",
+  "terrahome",
+  "mini"
+ ]
+}

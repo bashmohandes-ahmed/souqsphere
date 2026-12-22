@@ -1,0 +1,29 @@
+{
+ "id": "p1443",
+ "sku": "SS-LAP-01443",
+ "name": "Vertex Gaming Laptop Plus M642",
+ "brand": "Vertex",
+ "category": "laptops",
+ "price": 182.93,
+ "list_price": 198.03,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 12890,
+ "stock": 691,
+ "seller_id": "s193",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Vertex Gaming Laptop Plus M642: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M642",
+  "weight_kg": 5.99,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "vertex",
+  "plus"
+ ]
+}

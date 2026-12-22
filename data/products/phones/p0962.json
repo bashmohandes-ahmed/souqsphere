@@ -1,0 +1,29 @@
+{
+ "id": "p0962",
+ "sku": "SS-PHO-00962",
+ "name": "MotionLab Screen Protector Elite Z161",
+ "brand": "MotionLab",
+ "category": "phones",
+ "price": 506.75,
+ "list_price": 653.39,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 20173,
+ "stock": 307,
+ "seller_id": "s212",
+ "prime": true,
+ "emoji": "📲",
+ "description": "MotionLab Screen Protector Elite Z161: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z161",
+  "weight_kg": 9.17,
+  "warranty_years": 3,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "phones",
+  "motionlab",
+  "elite"
+ ]
+}

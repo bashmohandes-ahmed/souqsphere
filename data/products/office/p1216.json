@@ -1,0 +1,29 @@
+{
+ "id": "p1216",
+ "sku": "SS-OFF-01216",
+ "name": "Vapor Ergonomic Chair Air T415",
+ "brand": "Vapor",
+ "category": "office",
+ "price": 685.14,
+ "list_price": 736.37,
+ "currency": "USD",
+ "rating": 4.7,
+ "reviews": 18207,
+ "stock": 674,
+ "seller_id": "s216",
+ "prime": false,
+ "emoji": "🖨️",
+ "description": "Vapor Ergonomic Chair Air T415: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T415",
+  "weight_kg": 9.96,
+  "warranty_years": 5,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "office",
+  "vapor",
+  "air"
+ ]
+}

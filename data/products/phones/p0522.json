@@ -1,0 +1,29 @@
+{
+ "id": "p0522",
+ "sku": "SS-PHO-00522",
+ "name": "IronWorks Fast Charger Elite B621",
+ "brand": "IronWorks",
+ "category": "phones",
+ "price": 1430.41,
+ "list_price": 1647.1,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 3454,
+ "stock": 183,
+ "seller_id": "s022",
+ "prime": true,
+ "emoji": "📲",
+ "description": "IronWorks Fast Charger Elite B621: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B621",
+  "weight_kg": 4.1,
+  "warranty_years": 3,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "phones",
+  "ironworks",
+  "elite"
+ ]
+}

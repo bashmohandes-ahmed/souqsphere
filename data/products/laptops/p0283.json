@@ -1,0 +1,29 @@
+{
+ "id": "p0283",
+ "sku": "SS-LAP-00283",
+ "name": "Alpine Laptop Stand Plus W382",
+ "brand": "Alpine",
+ "category": "laptops",
+ "price": 1242.53,
+ "list_price": 1830.12,
+ "currency": "USD",
+ "rating": 4.9,
+ "reviews": 34034,
+ "stock": 273,
+ "seller_id": "s033",
+ "prime": false,
+ "emoji": "💻",
+ "description": "Alpine Laptop Stand Plus W382: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "W382",
+  "weight_kg": 14.44,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "laptops",
+  "alpine",
+  "plus"
+ ]
+}

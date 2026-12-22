@@ -1,0 +1,29 @@
+{
+ "id": "p0757",
+ "sku": "SS-LUX-00757",
+ "name": "Quartz Crystal Vase Sport C856",
+ "brand": "Quartz",
+ "category": "luxury",
+ "price": 828.57,
+ "list_price": 949.82,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 31396,
+ "stock": 215,
+ "seller_id": "s007",
+ "prime": false,
+ "emoji": "✨",
+ "description": "Quartz Crystal Vase Sport C856: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "C856",
+  "weight_kg": 10.68,
+  "warranty_years": 2,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "luxury",
+  "quartz",
+  "sport"
+ ]
+}

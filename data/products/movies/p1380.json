@@ -1,0 +1,29 @@
+{
+ "id": "p1380",
+ "sku": "SS-MOV-01380",
+ "name": "Velvet Soundbar Flex B579",
+ "brand": "Velvet",
+ "category": "movies",
+ "price": 1523.31,
+ "list_price": 1605.02,
+ "currency": "USD",
+ "rating": 3.6,
+ "reviews": 11375,
+ "stock": 423,
+ "seller_id": "s130",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Velvet Soundbar Flex B579: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "B579",
+  "weight_kg": 10.05,
+  "warranty_years": 5,
+  "origin": "Korea",
+  "color": "Forest"
+ },
+ "tags": [
+  "movies",
+  "velvet",
+  "flex"
+ ]
+}

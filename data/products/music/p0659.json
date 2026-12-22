@@ -1,0 +1,29 @@
+{
+ "id": "p0659",
+ "sku": "SS-MUS-00659",
+ "name": "Sierra MIDI Keyboard Mini I758",
+ "brand": "Sierra",
+ "category": "music",
+ "price": 1833.27,
+ "list_price": 2505.58,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 7463,
+ "stock": 410,
+ "seller_id": "s159",
+ "prime": true,
+ "emoji": "🎸",
+ "description": "Sierra MIDI Keyboard Mini I758: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I758",
+  "weight_kg": 7.26,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "music",
+  "sierra",
+  "mini"
+ ]
+}

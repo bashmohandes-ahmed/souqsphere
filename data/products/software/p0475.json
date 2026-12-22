@@ -1,0 +1,29 @@
+{
+ "id": "p0475",
+ "sku": "SS-SOF-00475",
+ "name": "Umbra Office Suite Max G574",
+ "brand": "Umbra",
+ "category": "software",
+ "price": 418.95,
+ "list_price": 489.48,
+ "currency": "USD",
+ "rating": 3.9,
+ "reviews": 13565,
+ "stock": 824,
+ "seller_id": "s225",
+ "prime": false,
+ "emoji": "💿",
+ "description": "Umbra Office Suite Max G574: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "G574",
+  "weight_kg": 1.16,
+  "warranty_years": 4,
+  "origin": "Egypt",
+  "color": "Black"
+ },
+ "tags": [
+  "software",
+  "umbra",
+  "max"
+ ]
+}

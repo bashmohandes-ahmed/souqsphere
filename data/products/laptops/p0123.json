@@ -1,0 +1,29 @@
+{
+ "id": "p0123",
+ "sku": "SS-LAP-00123",
+ "name": "Yonder USB-C Hub Plus S222",
+ "brand": "Yonder",
+ "category": "laptops",
+ "price": 1337.13,
+ "list_price": 1715.76,
+ "currency": "USD",
+ "rating": 5.0,
+ "reviews": 36267,
+ "stock": 299,
+ "seller_id": "s123",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Yonder USB-C Hub Plus S222: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "S222",
+  "weight_kg": 12.58,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "yonder",
+  "plus"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "p1157",
+ "sku": "SS-LUX-01157",
+ "name": "AquaPure Crystal Vase Sport M356",
+ "brand": "AquaPure",
+ "category": "luxury",
+ "price": 332.28,
+ "list_price": 353.8,
+ "currency": "USD",
+ "rating": 4.1,
+ "reviews": 45291,
+ "stock": 371,
+ "seller_id": "s157",
+ "prime": true,
+ "emoji": "✨",
+ "description": "AquaPure Crystal Vase Sport M356: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "M356",
+  "weight_kg": 2.59,
+  "warranty_years": 2,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "luxury",
+  "aquapure",
+  "sport"
+ ]
+}

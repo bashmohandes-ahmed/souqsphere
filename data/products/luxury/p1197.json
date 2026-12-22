@@ -1,0 +1,29 @@
+{
+ "id": "p1197",
+ "sku": "SS-LUX-01197",
+ "name": "Solaris Cashmere Sweater Sport A396",
+ "brand": "Solaris",
+ "category": "luxury",
+ "price": 290.48,
+ "list_price": 346.92,
+ "currency": "USD",
+ "rating": 4.4,
+ "reviews": 2452,
+ "stock": 471,
+ "seller_id": "s197",
+ "prime": true,
+ "emoji": "✨",
+ "description": "Solaris Cashmere Sweater Sport A396: engineered for everyday reliability with premium materials, a 2-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "A396",
+  "weight_kg": 11.87,
+  "warranty_years": 2,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "luxury",
+  "solaris",
+  "sport"
+ ]
+}

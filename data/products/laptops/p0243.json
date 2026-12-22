@@ -1,0 +1,29 @@
+{
+ "id": "p0243",
+ "sku": "SS-LAP-00243",
+ "name": "Everest Gaming Laptop Plus I342",
+ "brand": "Everest",
+ "category": "laptops",
+ "price": 1128.6,
+ "list_price": 1963.0,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 46816,
+ "stock": 86,
+ "seller_id": "s243",
+ "prime": true,
+ "emoji": "💻",
+ "description": "Everest Gaming Laptop Plus I342: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "I342",
+  "weight_kg": 9.13,
+  "warranty_years": 4,
+  "origin": "Canada",
+  "color": "Silver"
+ },
+ "tags": [
+  "laptops",
+  "everest",
+  "plus"
+ ]
+}

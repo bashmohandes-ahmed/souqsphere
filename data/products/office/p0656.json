@@ -1,0 +1,29 @@
+{
+ "id": "p0656",
+ "sku": "SS-OFF-00656",
+ "name": "Willow Standing Desk Air F755",
+ "brand": "Willow",
+ "category": "office",
+ "price": 2033.07,
+ "list_price": 3645.33,
+ "currency": "USD",
+ "rating": 4.8,
+ "reviews": 23610,
+ "stock": 820,
+ "seller_id": "s156",
+ "prime": true,
+ "emoji": "🖨️",
+ "description": "Willow Standing Desk Air F755: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "F755",
+  "weight_kg": 12.21,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "office",
+  "willow",
+  "air"
+ ]
+}

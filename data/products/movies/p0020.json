@@ -1,0 +1,29 @@
+{
+ "id": "p0020",
+ "sku": "SS-MOV-00020",
+ "name": "Ridge 4K Blu-ray Box Flex T119",
+ "brand": "Ridge",
+ "category": "movies",
+ "price": 33.62,
+ "list_price": 55.9,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 35193,
+ "stock": 768,
+ "seller_id": "s020",
+ "prime": true,
+ "emoji": "🎬",
+ "description": "Ridge 4K Blu-ray Box Flex T119: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "T119",
+  "weight_kg": 4.88,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "movies",
+  "ridge",
+  "flex"
+ ]
+}

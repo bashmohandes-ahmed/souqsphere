@@ -1,0 +1,29 @@
+{
+ "id": "p0442",
+ "sku": "SS-PHO-00442",
+ "name": "Vapor Foldable Phone Elite Z541",
+ "brand": "Vapor",
+ "category": "phones",
+ "price": 608.59,
+ "list_price": 979.75,
+ "currency": "USD",
+ "rating": 4.6,
+ "reviews": 24709,
+ "stock": 75,
+ "seller_id": "s192",
+ "prime": false,
+ "emoji": "📲",
+ "description": "Vapor Foldable Phone Elite Z541: engineered for everyday reliability with premium materials, a 3-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "Z541",
+  "weight_kg": 8.14,
+  "warranty_years": 3,
+  "origin": "USA",
+  "color": "Navy"
+ },
+ "tags": [
+  "phones",
+  "vapor",
+  "elite"
+ ]
+}

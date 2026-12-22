@@ -1,0 +1,29 @@
+{
+ "id": "p1232",
+ "sku": "SS-OUT-01232",
+ "name": "Skyline Camping Tent Turbo J431",
+ "brand": "Skyline",
+ "category": "outdoors",
+ "price": 2058.05,
+ "list_price": 3806.2,
+ "currency": "USD",
+ "rating": 4.3,
+ "reviews": 27066,
+ "stock": 861,
+ "seller_id": "s232",
+ "prime": true,
+ "emoji": "🏕️",
+ "description": "Skyline Camping Tent Turbo J431: engineered for everyday reliability with premium materials, a 5-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "J431",
+  "weight_kg": 6.06,
+  "warranty_years": 5,
+  "origin": "Germany",
+  "color": "White"
+ },
+ "tags": [
+  "outdoors",
+  "skyline",
+  "turbo"
+ ]
+}

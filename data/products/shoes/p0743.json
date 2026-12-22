@@ -1,0 +1,29 @@
+{
+ "id": "p0743",
+ "sku": "SS-SHO-00743",
+ "name": "SilkRoad Sandals Plus O842",
+ "brand": "SilkRoad",
+ "category": "shoes",
+ "price": 2234.6,
+ "list_price": 3371.4,
+ "currency": "USD",
+ "rating": 4.5,
+ "reviews": 9743,
+ "stock": 374,
+ "seller_id": "s243",
+ "prime": true,
+ "emoji": "👟",
+ "description": "SilkRoad Sandals Plus O842: engineered for everyday reliability with premium materials, a 4-year warranty and free returns within 30 days.",
+ "specs": {
+  "model": "O842",
+  "weight_kg": 7.13,
+  "warranty_years": 4,
+  "origin": "Japan",
+  "color": "Sand"
+ },
+ "tags": [
+  "shoes",
+  "silkroad",
+  "plus"
+ ]
+}
