@@ -1,68 +1,76 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SouqSphere — Everything you love, delivered</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#eaeded;color:#0f1111}
-a{color:#007185;text-decoration:none}button{cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-weight:600}
-.top{background:#131921;color:#fff;display:flex;gap:18px;align-items:center;padding:10px 20px;position:sticky;top:0;z-index:50}
-.logo{font-size:26px;font-weight:900;letter-spacing:-1px}.logo span{color:#f08804}.logo small{display:block;font-size:10px;color:#febd69;letter-spacing:3px}
-.search{flex:1;display:flex;background:#fff;border-radius:8px;overflow:hidden}.search select{border:0;background:#f3f3f3;padding:0 10px}.search input{flex:1;border:0;padding:13px;font-size:15px;outline:0}.search button{background:#febd69;border-radius:0;padding:0 22px;font-size:18px}
-.top .item{font-size:12px;line-height:1.25;white-space:nowrap}.top .item b{font-size:14px;display:block}
-.nav{background:#232f3e;color:#fff;padding:9px 20px;display:flex;gap:20px;font-size:14px;overflow:auto;white-space:nowrap}.nav a{color:#fff}
-.hero{background:linear-gradient(100deg,#131921 0%,#1b3a4b 45%,#007185 75%,#f08804 130%);color:#fff;padding:54px 6vw 90px;position:relative;overflow:hidden}
-.hero h1{font-size:clamp(34px,5vw,62px);margin:0 0 12px;max-width:760px;line-height:1.02}.hero p{font-size:19px;color:#d5dbdb;max-width:620px}
-.hero .cta{background:#f08804;color:#131921;font-size:16px;padding:14px 28px}.hero .ghost{background:transparent;color:#fff;border:1px solid #fff;margin-left:10px}
-.stats{display:flex;gap:34px;margin-top:34px}.stats b{font-size:26px;color:#febd69;display:block}.stats span{font-size:13px;color:#d5dbdb}
-.wrap{max-width:1480px;margin:-58px auto 0;padding:0 18px 40px;position:relative;z-index:2}
+:root{--ink:#17112b;--violet:#5b2ee5;--violet2:#8b5cf6;--teal:#00c2a8;--coral:#ff5a76;--sun:#ffb020;--bg:#f4f1ff;--card:#fff;--muted:#6b6486;--line:#e6e0ff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(900px 500px at 90% -10%,#d9f7ef,transparent),radial-gradient(900px 600px at -10% 0,#e4dcff,transparent),var(--bg);color:var(--ink)}
+a{color:var(--violet);text-decoration:none;font-weight:600}button{cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-weight:700;transition:.18s}button:hover{transform:translateY(-1px);filter:brightness(1.05)}button:active{transform:scale(.98)}
+.clickable{cursor:pointer}.clickable:hover{outline:2px solid rgba(91,46,229,.35);outline-offset:2px}
+.top{background:linear-gradient(90deg,#17112b,#2b1659 55%,#123f3a);color:#fff;display:flex;gap:18px;align-items:center;padding:12px 22px;position:sticky;top:0;z-index:50;box-shadow:0 10px 30px rgba(23,17,43,.35)}
+.logo{font-size:27px;font-weight:900;letter-spacing:-1px;cursor:pointer}.logo span{background:linear-gradient(90deg,var(--teal),var(--sun));-webkit-background-clip:text;background-clip:text;color:transparent}.logo small{display:block;font-size:10px;color:#c9bfff;letter-spacing:4px}
+.search{flex:1;display:flex;background:#fff;border-radius:999px;overflow:hidden;border:3px solid transparent;background-clip:padding-box;box-shadow:0 0 0 3px rgba(0,194,168,.45)}.search select{border:0;background:#efeaff;padding:0 12px;font-weight:600}.search input{flex:1;border:0;padding:13px;font-size:15px;outline:0}.search button{background:linear-gradient(90deg,var(--teal),var(--violet));color:#fff;border-radius:0;padding:0 24px;font-size:18px}
+.top .item{font-size:12px;line-height:1.25;white-space:nowrap;cursor:pointer;padding:7px 10px;border-radius:12px}.top .item:hover{background:rgba(255,255,255,.13)}.top .item b{font-size:14px;display:block}
+.nav{background:rgba(255,255,255,.86);backdrop-filter:blur(10px);padding:10px 22px;display:flex;gap:10px;font-size:14px;overflow:auto;white-space:nowrap;border-bottom:1px solid var(--line);position:sticky;top:66px;z-index:49}.nav a{color:var(--ink);padding:7px 13px;border-radius:999px;background:#efeaff}.nav a:hover{background:var(--violet);color:#fff}
+.hero{background:linear-gradient(115deg,#24104f 0%,#5b2ee5 42%,#00a8c5 78%,#00c2a8 115%);color:#fff;padding:58px 6vw 96px;position:relative;overflow:hidden}
+.hero:after{content:"🛍️";position:absolute;right:5vw;bottom:-30px;font-size:190px;opacity:.16;transform:rotate(-10deg)}
+.hero h1{font-size:clamp(36px,5vw,64px);margin:0 0 12px;max-width:760px;line-height:1.02}.hero p{font-size:19px;color:#e9e4ff;max-width:620px}
+.hero .cta{background:linear-gradient(90deg,var(--coral),var(--sun));color:#24104f;font-size:16px;padding:15px 30px;box-shadow:0 12px 28px rgba(0,0,0,.25)}.hero .ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.7);margin-left:10px}
+.stats{display:flex;gap:34px;margin-top:36px}.stats b{font-size:27px;color:#7ff0dc;display:block}.stats span{font-size:13px;color:#e9e4ff}
+.wrap,.page{max-width:1480px;margin:-58px auto 0;padding:0 18px 44px;position:relative;z-index:2}
+.page{margin-top:26px;min-height:60vh}.pageCard{background:var(--card);border-radius:24px;padding:30px;box-shadow:0 18px 45px rgba(43,22,89,.14);border:1px solid var(--line)}
+.pageCard h1{margin:0 0 8px;font-size:34px}.crumb{color:var(--muted);margin-bottom:16px}.crumb a{cursor:pointer}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(15,17,17,.14)}.card h3{margin:0 0 14px;font-size:20px}
-.catgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cat{background:linear-gradient(135deg,#fef8ee,#e8f6f8);border-radius:10px;padding:18px 8px;text-align:center;cursor:pointer;transition:.2s}.cat:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.12)}.cat i{font-size:34px;font-style:normal;display:block}.cat span{font-size:13px;font-weight:600}
-.deal{background:linear-gradient(135deg,#cc0c39,#f08804);color:#fff}.deal .price{font-size:34px;font-weight:900}.deal button{background:#fff;color:#cc0c39}
-.toolbar{display:flex;gap:12px;align-items:center;margin:26px 0 14px;flex-wrap:wrap}.toolbar h2{margin:0;font-size:26px}.toolbar select{padding:10px;border-radius:8px;border:1px solid #d5d9d9}
+.card{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 12px 32px rgba(43,22,89,.12);border:1px solid var(--line)}.card h3{margin:0 0 14px;font-size:20px}
+.catgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cat{background:linear-gradient(135deg,#efeaff,#dcfff5);border-radius:16px;padding:18px 8px;text-align:center;cursor:pointer;transition:.2s}.cat:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 24px rgba(91,46,229,.22)}.cat i{font-size:36px;font-style:normal;display:block}.cat span{font-size:13px;font-weight:700}
+.deal{background:linear-gradient(140deg,#ff5a76,#ff8a3d 60%,#ffb020);color:#fff;cursor:pointer}.deal .price{font-size:34px;font-weight:900}.deal button{background:#fff;color:#d63a55}
+.toolbar{display:flex;gap:12px;align-items:center;margin:28px 0 14px;flex-wrap:wrap}.toolbar h2{margin:0;font-size:27px}.toolbar select{padding:10px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.prod{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(15,17,17,.08);transition:.2s;display:flex;flex-direction:column}.prod:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,17,17,.16)}
-.thumb{height:150px;border-radius:12px;display:grid;place-items:center;font-size:76px;background:linear-gradient(135deg,#fdf3e3,#e3f2f4 55%,#eef0ff)}
-.badge{background:#cc0c39;color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin:12px 0 6px;width:max-content}
-.prod h4{margin:2px 0 6px;font-size:16px;line-height:1.35;min-height:44px}.stars{color:#f08804;font-size:14px}.stars span{color:#007185}
-.price{font-size:26px;font-weight:800;margin:6px 0}.price s{font-size:14px;color:#565959;font-weight:400}.seller{font-size:13px;color:#565959;margin:2px 0}.seller b{color:#007185}.prime{color:#00a8e1;font-weight:800;font-style:italic;font-size:13px}
-.add{background:#ffd814;width:100%;margin-top:auto}.add:hover{background:#f7ca00}.buy{background:#ffa41c;width:100%;margin-top:8px}
+.prod{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 6px 20px rgba(43,22,89,.09);border:1px solid var(--line);transition:.2s;display:flex;flex-direction:column}.prod:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(91,46,229,.20)}
+.thumb{height:150px;border-radius:16px;display:grid;place-items:center;font-size:78px;background:linear-gradient(135deg,#efeaff,#dcfff5 55%,#fff1d6);cursor:pointer}
+.badge{background:linear-gradient(90deg,var(--coral),#ff8a3d);color:#fff;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;display:inline-block;margin:12px 0 6px;width:max-content}
+.prod h4{margin:2px 0 6px;font-size:16px;line-height:1.35;min-height:44px;cursor:pointer}.prod h4:hover{color:var(--violet)}.stars{color:var(--sun);font-size:14px}.stars span{color:var(--violet)}
+.seller{font-size:13px;color:var(--muted);margin:3px 0;cursor:pointer}.seller b{color:var(--violet)}
+.price{font-size:26px;font-weight:900;margin:6px 0}.price s{font-size:14px;color:var(--muted);font-weight:400}.prime{color:#009e87;font-weight:900;font-style:italic;font-size:13px}
+.add{background:linear-gradient(90deg,#ffd166,#ffb020);width:100%;margin-top:auto;color:#3a2400}.buy{background:linear-gradient(90deg,var(--violet),var(--teal));color:#fff;width:100%;margin-top:8px}
 .drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,94vw);background:#fff;z-index:80;box-shadow:-12px 0 40px rgba(0,0,0,.25);transform:translateX(105%);transition:.3s;padding:22px;overflow:auto}.drawer.open{transform:none}
-.line{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee}.qty button{padding:2px 10px;background:#f0f2f2}
-.modal{position:fixed;inset:0;background:rgba(15,17,17,.55);display:none;place-items:center;z-index:90;padding:16px}.modal.open{display:grid}
-.sheet{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:28px;max-height:92vh;overflow:auto}.sheet input,.sheet select{width:100%;padding:12px;margin:6px 0 12px;border:1px solid #d5d9d9;border-radius:8px}
-.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#067d62;color:#fff;padding:14px 24px;border-radius:999px;font-weight:700;z-index:99;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.3)}.toast.show{transform:translate(-50%,0)}
-footer{background:#131921;color:#d5dbdb;padding:44px 6vw;margin-top:20px}footer b{color:#fff}
-@media(max-width:760px){.top{flex-wrap:wrap}.search{order:3;flex-basis:100%}.top .item{display:none}.stats{gap:18px}}
+.line{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.qty button{padding:2px 11px;background:#efeaff}
+.modal{position:fixed;inset:0;background:rgba(23,17,43,.58);display:none;place-items:center;z-index:90;padding:16px}.modal.open{display:grid}
+.sheet{background:#fff;border-radius:24px;max-width:560px;width:100%;padding:30px;max-height:92vh;overflow:auto}.sheet input,.sheet select,.pageCard input,.pageCard select{width:100%;padding:13px;margin:6px 0 13px;border:1.5px solid var(--line);border-radius:14px;font-size:15px}.pageCard label{font-weight:600}
+.detail{display:grid;grid-template-columns:minmax(260px,1fr) 1.2fr;gap:34px}.detail .thumb{height:360px;font-size:170px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:linear-gradient(90deg,var(--violet),var(--teal));color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;z-index:99;transition:.3s;box-shadow:0 14px 34px rgba(43,22,89,.35)}.toast.show{transform:translate(-50%,0)}
+footer{background:linear-gradient(90deg,#17112b,#2b1659);color:#d9d2ff;padding:46px 6vw;margin-top:24px}footer b{color:#fff}footer a{color:#7ff0dc;cursor:pointer}
+@media(max-width:760px){.top{flex-wrap:wrap}.search{order:3;flex-basis:100%}.top .item{display:none}.top .item.keep{display:block}.stats{gap:18px}.detail{grid-template-columns:1fr}.nav{top:118px}}
 </style></head><body>
-<header class="top"><div class="logo">souq<span>sphere</span><small>.STORE</small></div>
-<div class="item">Deliver to<b>📍 Cairo, Egypt</b></div>
-<div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search SouqSphere — 1,500 products, 40 categories…"><button onclick="render()">🔍</button></div>
-<div class="item" id="accountBox" onclick="accountClick()" style="cursor:pointer">Hello, sign in<b>Account & Lists</b></div><div class="item" onclick="showOrders()" style="cursor:pointer">Returns<b>& Orders</b></div>
-<div class="item" onclick="toggleCart()" style="cursor:pointer;font-size:22px">🛒<b id="cartCount" style="display:inline;color:#f08804">0</b></div></header>
-<nav class="nav"><a href="#">☰ All</a><a href="#deals">Today's Deals</a><a href="#grid">Best Sellers</a><a href="#" onclick="filterCat('electronics')">Electronics</a><a href="#" onclick="filterCat('fashion')">Fashion</a><a href="#" onclick="filterCat('gaming')">Gaming</a><a href="#" onclick="filterCat('home')">Home</a><a href="#" onclick="openSeller(event)">Sell on SouqSphere</a><a href="#" onclick="showAdmin()">Admin</a></nav>
+<header class="top"><div class="logo" onclick="go('#/')" title="Home">souq<span>sphere</span><small>.STORE</small></div>
+<div class="item" onclick="go('#/delivery')">Deliver to<b>📍 Cairo, Egypt</b></div>
+<div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search SouqSphere — 1,500 products, 40 categories…"><button onclick="goSearch()" title="Search">🔍</button></div>
+<div class="item" id="accountBox" onclick="accountClick()" style="cursor:pointer">Hello, sign in<b>Account & Lists</b></div><div class="item" onclick="go('#/orders')">Returns<b>& Orders</b></div>
+<div class="item keep" onclick="go('#/cart')" style="font-size:22px">🛒<b id="cartCount" style="display:inline;color:#ffb020">0</b><b style="font-size:11px">Cart</b></div></header>
+<nav class="nav"><a href="#/categories">☰ All categories</a><a href="#/deals">⚡ Today's Deals</a><a href="#/best">🏆 Best Sellers</a><a href="#/category/electronics">📱 Electronics</a><a href="#/category/fashion">👗 Fashion</a><a href="#/category/gaming">🎮 Gaming</a><a href="#/category/home">🏠 Home</a><a href="#/merchant">🏪 Sell on SouqSphere</a><a href="#/admin">📊 Admin</a><a href="#/prime">💎 Prime</a></nav>
 <section class="hero"><h1>Everything you love.<br>Delivered tomorrow.</h1><p>Shop 1,500 products from 250 verified sellers — secure checkout, double-entry payments ledger, live order tracking and free returns.</p>
-<button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">Shop today's deals</button><button class="ghost" onclick="showAdmin()">View platform</button>
+<button class="cta" onclick="go('#/deals')">Shop today's deals</button><button class="ghost" onclick="go('#/admin')">View platform</button>
 <div class="stats"><div><b>1,500</b><span>products</span></div><div><b>250</b><span>sellers</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
-<main class="wrap"><div class="cards">
+<main class="wrap" id="homeView"><div class="cards">
 <div class="card"><h3>Shop by category</h3><div class="catgrid" id="cats"></div></div>
-<div class="card deal" id="deals"><h3>⚡ Deal of the day</h3><div style="font-size:64px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="toast('Deal added to cart 🛒')">Grab the deal</button></div>
-<div class="card" id="authCard"><h3>Sign in for the best experience</h3><p>Track orders, or register as a merchant and publish your own products under your store name.</p><button class="add" onclick="openAuth('in')">Sign in securely</button><p style="font-size:13px">New here? <a href="#" onclick="openAuth('up');return false">Create account</a> · <a href="#" onclick="openAuth('merchant');return false">Sell as a merchant</a></p></div>
-<div class="card"><h3>💎 SouqSphere Prime</h3><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="toast('Prime trial started — 30 days free')">Try Prime free</button></div>
+<div class="card deal" id="deals" onclick="go('#/deals')"><h3>⚡ Deal of the day</h3><div style="font-size:64px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="event.stopPropagation();go('#/deals')">Grab the deal</button></div>
+<div class="card" id="authCard"><h3>Sign in for the best experience</h3><p>Track orders, or register as a merchant and publish your own products under your store name.</p><button class="add" onclick="openAuth('in')">Sign in securely</button><p style="font-size:13px">New here? <a href="#/account" onclick="openAuth('up');return false">Create account</a> · <a href="#/merchant" onclick="openAuth('merchant');return false">Sell as a merchant</a></p></div>
+<div class="card"><h3>💎 SouqSphere Prime</h3><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="go('#/prime')">Try Prime free</button></div>
 </div>
 <div class="toolbar"><h2 id="gridTitle">Recommended for you</h2><span id="count2"></span>
 <select id="sort" onchange="render()"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Avg. Customer Review</option></select>
 <select id="primeF" onchange="render()"><option value="">All delivery</option><option value="prime">Prime only</option></select></div>
 <div class="grid" id="grid"></div></main>
+<main class="page" id="pageView" style="display:none"></main>
 <aside class="drawer" id="drawer"><h2>🛒 Shopping Cart</h2><div id="cartLines"></div><h3 id="cartTotal"></h3>
 <button class="buy" style="font-size:16px;padding:14px" onclick="openCheckout()">Proceed to checkout</button>
 <button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="toggleCart()">Continue shopping</button></aside>
 <div class="modal" id="modal"><div class="sheet" id="sheet"></div></div><div class="toast" id="toast"></div>
-<footer><b>SouqSphere</b> — built by Ahmed Farag · Catalog · Search · Cart · Checkout · Orders · Payments Ledger · Sellers · Reviews · Recommendations · Admin<br><br>Postgres + SQLite · 36 domain services · 5,000+ files · Secure payments · Free returns</footer>
+<footer><b>SouqSphere</b> — built by Ahmed Farag · <a onclick="go('#/categories')">Catalog</a> · <a onclick="go('#/cart')">Cart</a> · <a onclick="go('#/checkout')">Checkout</a> · <a onclick="go('#/orders')">Orders</a> · <a onclick="go('#/merchant')">Sellers</a> · <a onclick="go('#/admin')">Admin</a><br><br>Postgres + SQLite · 36 domain services · 5,000+ files · Secure payments · Free returns</footer>
 <script src="frontend/data.js"></script><script src="frontend/sellers.js"></script><script src="frontend/supabase-config.js"></script><script src="frontend/auth.js"></script><script>
 let cart=JSON.parse(localStorage.getItem('ss_cart')||'{}'),orders=JSON.parse(localStorage.getItem('ss_orders')||'[]'),cat='';
 const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
 const cats=[...new Set(PRODUCTS.map(p=>p.category))];
 $('catSel').innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${c}</option>`).join('');
-$('cats').innerHTML=cats.slice(0,4).map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="filterCat('${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
+$('cats').innerHTML=cats.slice(0,4).map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="go('#/category/${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
 function filterCat(c){cat=c;$('catSel').value=c;render();$('grid').scrollIntoView({behavior:'smooth'})}
 $('catSel').onchange=e=>{cat=e.target.value;render()};$('q').oninput=render;
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -71,7 +79,7 @@ function stars(r){return '★'.repeat(Math.round(r))+'☆'.repeat(5-Math.round(r
 function render(){let q=$('q').value.toLowerCase(),list=PRODUCTS.filter(p=>(!cat||p.category===cat)&&(!$('primeF').value||p.prime)&&(!q||(p.name+' '+p.brand+' '+p.category+' '+(p.merchantName||'')+' '+(p.storeName||sellerStore(p))).toLowerCase().includes(q)));
 const s=$('sort').value;if(s==='low')list.sort((a,b)=>a.price-b.price);if(s==='high')list.sort((a,b)=>b.price-a.price);if(s==='rating')list.sort((a,b)=>b.rating-a.rating);
 $('gridTitle').textContent=cat?cat[0].toUpperCase()+cat.slice(1):'Recommended for you';$('count2').textContent=list.length+' results';
-$('grid').innerHTML=list.map(p=>{const off=Math.round((1-p.price/p.list_price)*100);return `<article class="prod"><div class="thumb">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4>${p.name}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${p.reviews.toLocaleString()})</span></div><div class="seller">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName&&p.storeName!==p.merchantName?' · Store: <b>'+esc(p.storeName)+'</b>':''}</div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><div>${p.prime?'<span class="prime">✓prime</span> FREE delivery tomorrow':'FREE delivery in 3 days'}</div><div style="font-size:13px;color:${p.stock<20?'#cc0c39':'#067d62'};margin:6px 0">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'}</div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');openCheckout()">Buy Now</button></article>`}).join('')||'<p>No results. Try another search.</p>';updateCart()}
+$('grid').innerHTML=list.map(p=>{const off=Math.round((1-p.price/p.list_price)*100);return `<article class="prod"><div class="thumb" onclick="go('#/product/${p.id}')" title="View product">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4 onclick="go('#/product/${p.id}')">${esc(p.name)}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${p.reviews.toLocaleString()})</span></div><div class="seller" onclick="go('#/store/${encodeURIComponent(p.storeName||sellerStore(p))}')">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName&&p.storeName!==p.merchantName?' · Store: <b>'+esc(p.storeName)+'</b>':''}</div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><div>${p.prime?'<span class="prime">✓prime</span> FREE delivery tomorrow':'FREE delivery in 3 days'}</div><div style="font-size:13px;color:${p.stock<20?'#cc0c39':'#067d62'};margin:6px 0">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'}</div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');go('#/checkout')">Buy Now</button></article>`}).join('')||'<p>No results. Try another search.</p>';updateCart()}
 function add(id){cart[id]=(cart[id]||0)+1;save();toast('Added to cart 🛒')}
 function save(){localStorage.setItem('ss_cart',JSON.stringify(cart));updateCart()}
 function cartItems(){return Object.entries(cart).map(([id,q])=>({p:PRODUCTS.find(x=>x.id===id),q})).filter(x=>x.p)}
@@ -100,13 +108,13 @@ ${up?`<label>Your name<input id="aName" placeholder="e.g. Ahmed Farag"></label>`
 ${merchant?`<label>Store name<input id="aStore" placeholder="e.g. Farag Electronics"></label><label>City<input id="aCity" placeholder="Cairo"></label>`:''}
 <p id="aErr" style="color:#cc0c39"></p>
 <button class="buy" style="padding:14px" onclick="submitAuth('${kind}')">${merchant?'Create merchant account':up?'Create account':'Sign in'}</button>
-<p style="font-size:13px">${up?`Already have an account? <a href="#" onclick="openAuth('in');return false">Sign in</a>`:`New here? <a href="#" onclick="openAuth('up');return false">Create account</a> · <a href="#" onclick="openAuth('merchant');return false">Register as merchant</a>`}</p>
+<p style="font-size:13px">${up?`Already have an account? <a href="#/account" onclick="openAuth('in');return false">Sign in</a>`:`New here? <a href="#/account" onclick="openAuth('up');return false">Create account</a> · <a href="#/merchant" onclick="openAuth('merchant');return false">Register as merchant</a>`}</p>
 <button style="width:100%;background:#f0f2f2" onclick="closeModal()">Cancel</button>`;$('modal').classList.add('open')}
 async function submitAuth(kind){try{const o={email:$('aEmail').value,password:$('aPass').value};
 if(kind!=='in'){o.displayName=$('aName').value;o.role=kind==='merchant'?'merchant':'customer'}
 if(kind==='merchant'){o.storeName=$('aStore').value;o.city=$('aCity').value}
 me=kind==='in'?await SouqAuth.signIn(o):await SouqAuth.signUp(o);
-await refreshMerchant();closeModal();toast('Welcome, '+me.displayName+' 👋');if(me.role==='merchant')openSeller()}
+await refreshMerchant();toast('Welcome, '+me.displayName+' 👋');if(me.role==='merchant'){location.hash='#/merchant';openSeller()}else go('#/')}
 catch(e){$('aErr').textContent=e.message||String(e)}}
 async function signOut(){await SouqAuth.signOut();me=null;updateAccount();closeModal();toast('Signed out')}
 function updateAccount(){$('accountBox').innerHTML=me?`Hello, ${esc(me.displayName)}<b>${me.role==='merchant'?'🏪 '+esc(me.storeName):'Account & Lists'}</b>`:'Hello, sign in<b>Account & Lists</b>';
@@ -143,5 +151,95 @@ for(let i=PRODUCTS.length-1;i>=0;i--)if(String(PRODUCTS[i].id).startsWith('mp_')
 PRODUCTS.unshift(...merchantProducts);updateAccount();render()}
 (async()=>{try{me=await SouqAuth.currentUser()}catch(e){me=null}await refreshMerchant()})();
 
-render();
+/* ===== Page router: every icon/button navigates to a real view ===== */
+function go(route){if(location.hash===route){routePage()}else location.hash=route}
+function goSearch(){const q=$('q').value.trim();go('#/search/'+encodeURIComponent(q||'all'))}
+function showPage(html){$('homeView').style.display='none';document.querySelector('.hero').style.display='none';
+const pv=$('pageView');pv.style.display='block';pv.innerHTML=html;window.scrollTo(0,0)}
+function showHome(){$('pageView').style.display='none';$('homeView').style.display='block';document.querySelector('.hero').style.display='block';render()}
+function crumb(label){return `<div class="crumb"><a onclick="go('#/')">🏠 Home</a> › ${esc(label)}</div>`}
+function prodCard(p){const off=Math.round((1-p.price/p.list_price)*100);
+return `<article class="prod"><div class="thumb" onclick="go('#/product/${p.id}')">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4 onclick="go('#/product/${p.id}')">${esc(p.name)}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${Number(p.reviews).toLocaleString()})</span></div><div class="seller" onclick="go('#/store/${encodeURIComponent(p.storeName||sellerStore(p))}')">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName&&p.storeName!==p.merchantName?' · Store: <b>'+esc(p.storeName)+'</b>':''}</div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');go('#/checkout')">Buy Now</button></article>`}
+function listingPage(title,list){showPage(`${crumb(title)}<div class="pageCard"><h1>${esc(title)}</h1><p>${list.length} products</p></div><div class="grid" style="margin-top:18px">${list.map(prodCard).join('')||'<p>No products here yet.</p>'}</div>`)}
+function routePage(){const h=location.hash||'#/';const parts=h.replace(/^#\//,'').split('/');const view=parts[0]||'';
+const arg=decodeURIComponent(parts.slice(1).join('/')||'');
+if(view===''||view==='home'){cat='';showHome();return}
+if(view==='product'){const p=PRODUCTS.find(x=>String(x.id)===arg);
+ if(!p)return listingPage('Product not found',[]);
+ const related=PRODUCTS.filter(x=>x.category===p.category&&x.id!==p.id).slice(0,4);
+ showPage(`${crumb(p.category)}<div class="pageCard"><div class="detail"><div class="thumb">${p.emoji}</div><div>
+ <span class="badge">${esc(p.category)}</span><h1>${esc(p.name)}</h1>
+ <div class="stars">${stars(p.rating)} ${p.rating} (${Number(p.reviews).toLocaleString()} reviews)</div>
+ <div class="seller" onclick="go('#/store/${encodeURIComponent(p.storeName||sellerStore(p))}')">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName?' · Store: <b>'+esc(p.storeName)+'</b>':''}</div>
+ <div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div>
+ <p>${esc(p.description||'Quality product from a verified SouqSphere merchant, with free returns within 30 days.')}</p>
+ <p style="color:${p.stock<20?'#cc0c39':'#067d62'}">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'} · ${p.prime?'✓prime FREE delivery tomorrow':'FREE delivery in 3 days'}</p>
+ <button class="add" onclick="add('${p.id}')">🛒 Add to Cart</button>
+ <button class="buy" onclick="add('${p.id}');go('#/checkout')">⚡ Buy Now</button>
+ <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/category/${p.category}')">More in ${esc(p.category)}</button>
+ </div></div></div><h2 style="margin:26px 0 12px">Related products</h2><div class="grid">${related.map(prodCard).join('')}</div>`);return}
+if(view==='category'){cat=arg;$('catSel').value=arg;listingPage(arg[0].toUpperCase()+arg.slice(1),PRODUCTS.filter(p=>p.category===arg));return}
+if(view==='categories'){showPage(`${crumb('Categories')}<div class="pageCard"><h1>☰ All categories</h1><div class="catgrid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">${cats.map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="go('#/category/${c}')"><i>${p?p.emoji:'🛍️'}</i><span>${c}</span></div>`}).join('')}</div></div>`);return}
+if(view==='store'){listingPage('🏪 '+arg,PRODUCTS.filter(p=>(p.storeName||sellerStore(p))===arg));return}
+if(view==='search'){const q=arg==='all'?'':arg.toLowerCase();listingPage('🔍 '+(arg==='all'?'All products':arg),PRODUCTS.filter(p=>!q||(p.name+' '+p.brand+' '+p.category+' '+(p.merchantName||'')+' '+(p.storeName||sellerStore(p))).toLowerCase().includes(q)));return}
+if(view==='deals'){listingPage("⚡ Today's Deals",[...PRODUCTS].sort((a,b)=>(1-b.price/b.list_price)-(1-a.price/a.list_price)).slice(0,24));return}
+if(view==='best'){listingPage('🏆 Best Sellers',[...PRODUCTS].sort((a,b)=>b.reviews-a.reviews).slice(0,24));return}
+if(view==='cart'){const items=cartItems();const sub=items.reduce((a,x)=>a+x.p.price*x.q,0);
+ showPage(`${crumb('Cart')}<div class="pageCard"><h1>🛒 Shopping Cart</h1>
+ ${items.map(({p,q})=>`<div class="line"><div><span class="clickable" onclick="go('#/product/${p.id}')">${p.emoji} <b>${esc(p.name)}</b></span><br><span class="seller">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName?' · '+esc(p.storeName):''}</span><br>${money(p.price)} <span class="qty"><button onclick="chg('${p.id}',-1);routePage()">−</button> ${q} <button onclick="chg('${p.id}',1);routePage()">+</button></span></div><b>${money(p.price*q)}</b></div>`).join('')||'<p>Your cart is empty.</p>'}
+ <h3>Subtotal: ${money(sub)}</h3>
+ <button class="buy" style="padding:15px" onclick="go('#/checkout')">Proceed to checkout</button>
+ <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/')">Continue shopping</button></div>`);return}
+if(view==='checkout')return checkoutPage();
+if(view==='orders'){showPage(`${crumb('Orders')}<div class="pageCard"><h1>📦 Your Orders</h1>
+ ${orders.map(o=>`<div class="line"><div><b>${o.id}</b><br>${o.date} · ${o.status} · arriving tomorrow by 9 PM</div><b>${money(o.total)}</b></div>`).join('')||'<p>No orders yet.</p>'}
+ <button class="add" onclick="go('#/deals')">Shop deals</button></div>`);return}
+if(view==='merchant'){openSeller();return}
+if(view==='admin'){showPage(`${crumb('Admin')}<div class="pageCard"><h1>📊 Seller & Admin Central</h1>
+ <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+ <div class="card clickable" onclick="go('#/search/all')"><h3>${PRODUCTS.length}</h3>Products live</div>
+ <div class="card clickable" onclick="go('#/categories')"><h3>40</h3>Categories</div>
+ <div class="card clickable" onclick="go('#/orders')"><h3>${orders.length}</h3>Your orders</div>
+ <div class="card clickable" onclick="go('#/merchant')"><h3>🏪</h3>Merchant center</div></div>
+ <p>Payments run on a double-entry ledger; inventory, fraud, pricing, tax and recommendations are separate services backed by Postgres/Supabase with merchant isolation (RLS).</p>
+ <button class="add" onclick="go('#/merchant')">Open Seller Central</button></div>`);return}
+if(view==='prime'){showPage(`${crumb('Prime')}<div class="pageCard"><h1>💎 SouqSphere Prime</h1><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="toast('Prime trial started — 30 days free 🎉')">Start 30-day free trial</button><button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/deals')">See Prime deals</button></div>`);return}
+if(view==='delivery'){showPage(`${crumb('Delivery')}<div class="pageCard"><h1>📍 Delivery to Cairo, Egypt</h1><p>Prime: tomorrow by 9 PM. Standard: 3 days, free over $35. Free returns within 30 days.</p><button class="add" onclick="go('#/deals')">Shop with fast delivery</button></div>`);return}
+if(view==='account'){me?openAccount():openAuth('in');return}
+showHome()}
+function checkoutPage(){const items=cartItems();
+ if(!items.length){showPage(`${crumb('Checkout')}<div class="pageCard"><h1>🔒 Secure checkout</h1><p>Your cart is empty.</p><button class="add" onclick="go('#/deals')">Shop deals</button></div>`);return}
+ const sub=items.reduce((a,x)=>a+x.p.price*x.q,0);
+ showPage(`${crumb('Checkout')}<div class="pageCard"><h1>🔒 Secure checkout</h1>
+ <label>Full name<input value="${esc(me?me.displayName:'Ahmed Farag')}"></label>
+ <label>Address<input value="Mansoura, Egypt"></label>
+ <label>Payment<select><option>Card •••• 4242</option><option>Cash on delivery</option><option>SouqSphere Wallet</option></select></label>
+ ${items.map(({p,q})=>`<div class="line"><span>${p.emoji} ${esc(p.name)} × ${q}<br><span class="seller">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b></span></span><b>${money(p.price*q)}</b></div>`).join('')}
+ <div class="line"><span>Shipping (Prime)</span><b style="color:#067d62">FREE</b></div>
+ <div class="line"><span>VAT 14%</span><b>${money(sub*.14)}</b></div>
+ <h3>Order total: ${money(sub*1.14)}</h3>
+ <button class="buy" style="padding:15px;font-size:16px" onclick="placeOrder(${sub*1.14})">Place your order</button>
+ <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/cart')">Back to cart</button></div>`)}
+/* Overrides: former modals are now pages */
+function toggleCart(){go('#/cart')}
+function openCheckout(){go('#/checkout')}
+function showOrders(){go('#/orders')}
+function showAdmin(){go('#/admin')}
+function filterCat(c){go('#/category/'+c)}
+function accountClick(){go('#/account')}
+function closeModal(){$('modal').classList.remove('open');if(location.hash.startsWith('#/account'))go('#/')}
+function placeOrder(total){const o={id:'SS-'+Date.now().toString().slice(-8),total,status:'Processing',date:new Date().toLocaleDateString()};
+ orders.unshift(o);localStorage.setItem('ss_orders',JSON.stringify(orders));cart={};save();
+ showPage(`<div class="pageCard" style="text-align:center"><div style="font-size:76px">✅</div><h1>Order placed, thanks!</h1>
+ <p>Order <b>${o.id}</b> · ${money(total)}<br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p>
+ <button class="add" onclick="go('#/orders')">📦 Track your order</button>
+ <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/')">Continue shopping</button></div>`)}
+window.addEventListener('hashchange',routePage);
+
+const _openAuth=openAuth;openAuth=function(kind){_openAuth(kind);showPage(`<div class="pageCard" style="max-width:620px;margin:auto">${$('sheet').innerHTML}</div>`);$('modal').classList.remove('open')};
+const _openSeller=openSeller;openSeller=async function(e){if(e)e.preventDefault();await _openSeller();
+ if($('modal').classList.contains('open')){showPage(`<div class="pageCard" style="max-width:760px;margin:auto">${$('sheet').innerHTML}</div>`);$('modal').classList.remove('open')}};
+const _openAccount=openAccount;openAccount=function(){_openAccount();showPage(`<div class="pageCard" style="max-width:620px;margin:auto">${$('sheet').innerHTML}</div>`);$('modal').classList.remove('open')};
+
+render();routePage();
 </script></body></html>
