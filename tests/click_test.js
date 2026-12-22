@@ -27,7 +27,7 @@ sandbox.addEventListener = (ev, fn) => { listeners[ev] = fn; };
 sandbox.scrollTo = () => {};
 vm.createContext(sandbox);
 
-for (const f of ['frontend/data.js', 'frontend/sellers.js', 'frontend/supabase-config.js', 'frontend/auth.js']) {
+for (const f of ['frontend/data.js', 'frontend/sellers.js', 'frontend/supabase-config.js', 'frontend/auth.js', 'frontend/visa.js']) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), sandbox, { filename: f });
 }
 const inline = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].pop()[1];
@@ -66,6 +66,20 @@ function click(route, expect) {
   click('#/cart', 'Shopping Cart');
   assert(page().includes(first.name), 'cart page lists added product');
   click('#/checkout', 'Secure checkout');
+  assert(page().includes('VISA') && page().includes('DEMO — no real charge'), 'checkout offers Visa demo payment');
+  sandbox.document.getElementById('visaNumber').value = '4242 4242 4242 4242';
+  sandbox.document.getElementById('visaName').value = 'AHMED FARAG';
+  sandbox.document.getElementById('visaExpiry').value = '12/28';
+  sandbox.document.getElementById('visaCvv').value = '123';
+  await sandbox.placeOrderPay(123.45);
+  assert(page().includes('Visa •••• 4242'), 'Visa demo payment -> order shows Visa last4');
+  sandbox.add(first.id); click('#/checkout', 'Secure checkout');
+  sandbox.document.getElementById('visaNumber').value = '4242 4242 4242 4241';
+  sandbox.document.getElementById('visaName').value = 'AHMED FARAG';
+  sandbox.document.getElementById('visaExpiry').value = '12/28';
+  sandbox.document.getElementById('visaCvv').value = '123';
+  await sandbox.placeOrderPay(123.45);
+  assert(sandbox.document.getElementById('visaError').textContent.includes('valid card'), 'invalid Visa blocked with error');
   sandbox.placeOrder(123.45);
   assert(page().includes('Order placed'), 'place order -> confirmation page');
   click('#/orders', 'SS-');
