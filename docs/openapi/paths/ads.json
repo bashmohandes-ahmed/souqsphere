@@ -1,0 +1,20 @@
+{
+ "/api/ads": {
+  "get": {
+   "summary": "List ads",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create ads",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

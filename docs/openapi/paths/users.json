@@ -1,0 +1,20 @@
+{
+ "/api/users": {
+  "get": {
+   "summary": "List users",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create users",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "/api/subscriptions": {
+  "get": {
+   "summary": "List subscriptions",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create subscriptions",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

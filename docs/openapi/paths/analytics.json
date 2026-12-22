@@ -1,0 +1,20 @@
+{
+ "/api/analytics": {
+  "get": {
+   "summary": "List analytics",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create analytics",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

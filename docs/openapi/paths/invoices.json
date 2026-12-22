@@ -1,0 +1,20 @@
+{
+ "/api/invoices": {
+  "get": {
+   "summary": "List invoices",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create invoices",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

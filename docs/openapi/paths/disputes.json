@@ -1,0 +1,20 @@
+{
+ "/api/disputes": {
+  "get": {
+   "summary": "List disputes",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create disputes",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "/api/recommendations": {
+  "get": {
+   "summary": "List recommendations",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create recommendations",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

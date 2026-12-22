@@ -1,0 +1,20 @@
+{
+ "/api/tax": {
+  "get": {
+   "summary": "List tax",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create tax",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

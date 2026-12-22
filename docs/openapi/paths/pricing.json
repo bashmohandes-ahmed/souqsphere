@@ -1,0 +1,20 @@
+{
+ "/api/pricing": {
+  "get": {
+   "summary": "List pricing",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create pricing",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

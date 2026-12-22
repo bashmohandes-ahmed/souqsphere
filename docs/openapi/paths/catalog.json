@@ -1,0 +1,20 @@
+{
+ "/api/catalog": {
+  "get": {
+   "summary": "List catalog",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create catalog",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

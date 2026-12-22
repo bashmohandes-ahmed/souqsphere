@@ -1,0 +1,20 @@
+{
+ "/api/payments": {
+  "get": {
+   "summary": "List payments",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create payments",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

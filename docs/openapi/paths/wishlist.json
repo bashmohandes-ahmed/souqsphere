@@ -1,0 +1,20 @@
+{
+ "/api/wishlist": {
+  "get": {
+   "summary": "List wishlist",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create wishlist",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

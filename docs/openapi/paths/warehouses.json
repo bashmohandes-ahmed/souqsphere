@@ -1,0 +1,20 @@
+{
+ "/api/warehouses": {
+  "get": {
+   "summary": "List warehouses",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create warehouses",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "/api/sellers": {
+  "get": {
+   "summary": "List sellers",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create sellers",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

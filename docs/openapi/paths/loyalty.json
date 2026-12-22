@@ -1,0 +1,20 @@
+{
+ "/api/loyalty": {
+  "get": {
+   "summary": "List loyalty",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create loyalty",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

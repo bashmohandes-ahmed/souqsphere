@@ -1,0 +1,20 @@
+{
+ "/api/notifications": {
+  "get": {
+   "summary": "List notifications",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create notifications",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

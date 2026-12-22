@@ -1,0 +1,20 @@
+{
+ "/api/addresses": {
+  "get": {
+   "summary": "List addresses",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create addresses",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

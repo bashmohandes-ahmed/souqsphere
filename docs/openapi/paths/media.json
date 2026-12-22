@@ -1,0 +1,20 @@
+{
+ "/api/media": {
+  "get": {
+   "summary": "List media",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create media",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "/api/returns": {
+  "get": {
+   "summary": "List returns",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create returns",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

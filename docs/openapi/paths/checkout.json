@@ -1,0 +1,20 @@
+{
+ "/api/checkout": {
+  "get": {
+   "summary": "List checkout",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create checkout",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

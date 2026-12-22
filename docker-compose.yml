@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_DB: souqsphere, POSTGRES_USER: souq, POSTGRES_PASSWORD: souq}
+    ports: ['5432:5432']
+    volumes: ['./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql']
+  api:
+    build: .
+    ports: ['8080:8080']
+    depends_on: [db]
+  cache:
+    image: redis:7
+    ports: ['6379:6379']

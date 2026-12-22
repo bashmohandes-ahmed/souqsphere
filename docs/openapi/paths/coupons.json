@@ -1,0 +1,20 @@
+{
+ "/api/coupons": {
+  "get": {
+   "summary": "List coupons",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create coupons",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}

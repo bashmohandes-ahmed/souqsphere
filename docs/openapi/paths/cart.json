@@ -1,0 +1,20 @@
+{
+ "/api/cart": {
+  "get": {
+   "summary": "List cart",
+   "responses": {
+    "200": {
+     "description": "OK"
+    }
+   }
+  },
+  "post": {
+   "summary": "Create cart",
+   "responses": {
+    "201": {
+     "description": "Created"
+    }
+   }
+  }
+ }
+}
