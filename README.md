@@ -37,11 +37,11 @@
 
 ## What the Storefront Looks Like
 
-A premium violet / teal / coral storefront — deliberately its own identity, not a copy of any existing marketplace:
+A restrained, conventional e-commerce storefront — flat colours, Arial typography, white cards on a light-grey page, no gradients or glass effects:
 
-- **Header** — deep-violet bar with the SouqSphere logo, *Deliver to Cairo, Egypt*, a category-scoped search box ("Search 1,500 products, 40 categories…"), account, orders, and cart icons. **Every icon and button navigates to its page** — product, category, deals, best sellers, search results, merchant store, cart, checkout, orders, account, Seller Central, admin, Prime, and delivery. There are no dead links.
-- **Hero** — teal-to-violet gradient, *"Everything you love. Delivered tomorrow."*, an orange **Shop today's deals** call-to-action, and live stats (1,500 products · 250 sellers · 40 categories · 4.8★).
-- **Deal of the Day** — red/orange card with a live countdown timer.
+- **Header** — dark navy bar with the SouqSphere logo, *Deliver to Cairo, Egypt*, a category-scoped search box ("Search 1,500 products, 40 categories…"), account, orders, and cart icons. **Every icon and button navigates to its page** — product, category, deals, best sellers, search results, merchant store, cart, checkout, orders, account, Seller Central, admin, Prime, and delivery. There are no dead links.
+- **Hero** — plain white banner, *"Everything you love. Delivered tomorrow."*, a yellow **Shop today's deals** button, and store stats (240 products · 40 stores · 40 categories · 4.8★).
+- **Deal of the Day** — compact white card with a red price and a live countdown timer.
 - **Product grid** — "Recommended for you" with discount badges, star ratings, prices, Prime-style delivery badges, **Add to Cart** / **Buy Now**, and on every card: **"Sold by {merchant} · Store: {store}"**.
 - **Cart drawer & checkout** — sliding cart, quantity controls, secure checkout form, order confirmation, and order tracking.
 - **Seller Central & Admin Central** — merchant publishing dashboard and marketplace administration views.
