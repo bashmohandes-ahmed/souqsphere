@@ -7,6 +7,9 @@ A full-stack, Amazon-scale e-commerce platform by **Ahmed Farag**: catalog, sear
 ## Live demo
 Open `index.html` (GitHub Pages) — search, filter, cart, checkout, orders and admin all work in the browser.
 
+## Accounts & merchants (Supabase)
+Sign up / sign in / sign out, **merchant registration with a store name**, and publishing your own products from Seller Central. Every product card shows the merchant name and store name, and Row Level Security isolates each merchant to their own store and listings. Works out of the box in demo mode; add your Supabase URL + anon key in `frontend/supabase-config.js` and run `supabase/schema.sql` to go live — see [docs/guides/supabase-setup.md](docs/guides/supabase-setup.md).
+
 ## Run the API + database
 ```bash
 python3 backend/app.py          # SQLite, auto-seeds 1,500 products, :8080
