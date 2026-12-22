@@ -65,7 +65,7 @@ footer{background:linear-gradient(90deg,#17112b,#2b1659);color:#d9d2ff;padding:4
 <button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="toggleCart()">Continue shopping</button></aside>
 <div class="modal" id="modal"><div class="sheet" id="sheet"></div></div><div class="toast" id="toast"></div>
 <footer><b>SouqSphere</b> — built by Ahmed Farag · <a onclick="go('#/categories')">Catalog</a> · <a onclick="go('#/cart')">Cart</a> · <a onclick="go('#/checkout')">Checkout</a> · <a onclick="go('#/orders')">Orders</a> · <a onclick="go('#/merchant')">Sellers</a> · <a onclick="go('#/admin')">Admin</a><br><br>Postgres + SQLite · 36 domain services · 5,000+ files · Secure payments · Free returns</footer>
-<script src="frontend/data.js"></script><script src="frontend/sellers.js"></script><script src="frontend/supabase-config.js"></script><script src="frontend/auth.js"></script><script>
+<script src="frontend/data.js"></script><script src="frontend/sellers.js"></script><script src="frontend/supabase-config.js"></script><script src="frontend/auth.js"></script><script src="frontend/visa.js"></script><script>
 let cart=JSON.parse(localStorage.getItem('ss_cart')||'{}'),orders=JSON.parse(localStorage.getItem('ss_orders')||'[]'),cat='';
 const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
 const cats=[...new Set(PRODUCTS.map(p=>p.category))];const imgTag=(p,alt)=>p.image?`<img src="${p.image}" alt="${esc(alt||p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:p.emoji;
@@ -91,7 +91,7 @@ function toggleCart(){$('drawer').classList.toggle('open')}
 function openCheckout(){const items=cartItems();if(!items.length)return toast('Cart is empty');const sub=items.reduce((a,x)=>a+x.p.price*x.q,0);
 $('sheet').innerHTML=`<h2>Secure checkout 🔒</h2><label>Full name<input value="Ahmed Farag"></label><label>Address<input value="Mansoura, Egypt"></label><label>Payment<select><option>Card •••• 4242</option><option>Cash on delivery</option><option>SouqSphere Wallet</option></select></label><div class="line"><span>Items</span><b>${money(sub)}</b></div><div class="line"><span>Shipping (Prime)</span><b style="color:#067d62">FREE</b></div><div class="line"><span>VAT 14%</span><b>${money(sub*.14)}</b></div><h3>Order total: ${money(sub*1.14)}</h3><button class="buy" style="padding:15px;font-size:16px" onclick="placeOrder(${sub*1.14})">Place your order</button><button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="closeModal()">Cancel</button>`;$('modal').classList.add('open')}
 function placeOrder(total){const o={id:'SS-'+Date.now().toString().slice(-8),total,status:'Processing',date:new Date().toLocaleDateString()};orders.unshift(o);localStorage.setItem('ss_orders',JSON.stringify(orders));cart={};save();
-$('sheet').innerHTML=`<div style="text-align:center"><div style="font-size:70px">✅</div><h2>Order placed, thanks!</h2><p>Order <b>${o.id}</b> · ${money(total)}<br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p><button class="add" onclick="closeModal();showOrders()">Track your order</button></div>`}
+$('sheet').innerHTML=`<div style="text-align:center"><div style="font-size:70px">✅</div><h2>Order placed, thanks!</h2><p>Order <b>${o.id}</b> · ${money(total)}<br>Paid with <b>${esc(o.payment)}</b><br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p><button class="add" onclick="closeModal();showOrders()">Track your order</button></div>`}
 function showOrders(){$('sheet').innerHTML='<h2>Your Orders</h2>'+(orders.map(o=>`<div class="line"><div><b>${o.id}</b><br>${o.date} · ${o.status}</div><b>${money(o.total)}</b></div>`).join('')||'<p>No orders yet.</p>')+'<button class="add" onclick="closeModal()">Close</button>';$('modal').classList.add('open')}
 function showAdmin(){$('sheet').innerHTML=`<h2>📊 Seller & Admin Central</h2><div class="cards" style="grid-template-columns:1fr 1fr"><div class="card"><h3>1,500</h3>Products</div><div class="card"><h3>250</h3>Sellers</div><div class="card"><h3>220</h3>Orders seeded</div><div class="card"><h3>36</h3>Domain services</div></div><p>Payments run on a double-entry ledger; inventory, fraud, pricing, tax and recommendations are separate services backed by Postgres.</p><button class="add" onclick="closeModal()">Close</button>`;$('modal').classList.add('open')}
 function closeModal(){$('modal').classList.remove('open')}$('modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
@@ -207,18 +207,42 @@ if(view==='prime'){showPage(`${crumb('Prime')}<div class="pageCard"><h1>💎 Sou
 if(view==='delivery'){showPage(`${crumb('Delivery')}<div class="pageCard"><h1>📍 Delivery to Cairo, Egypt</h1><p>Prime: tomorrow by 9 PM. Standard: 3 days, free over $35. Free returns within 30 days.</p><button class="add" onclick="go('#/deals')">Shop with fast delivery</button></div>`);return}
 if(view==='account'){me?openAccount():openAuth('in');return}
 showHome()}
+function payMethodChange(){const m=document.querySelector('input[name=payMethod]:checked');$('visaForm').style.display=(!m||m.value==='visa')?'block':'none'}
+function visaBrand(){const b=SouqVisa.brand($('visaNumber').value);$('visaBrand').textContent=b?('Detected: '+b+(b==='Visa'?' ✓':'')):''}
+async function placeOrderPay(total){const m=document.querySelector('input[name=payMethod]:checked');const method=(m&&m.value)?m.value:'visa';
+ if(method!=='visa')return placeOrder(total,method==='cod'?'Cash on delivery':'SouqSphere Wallet');
+ const card={number:$('visaNumber').value,name:$('visaName').value,expiry:$('visaExpiry').value,cvv:$('visaCvv').value};
+ const v=SouqVisa.validateCard(card);
+ if(!v.ok){$('visaError').textContent='⚠️ '+Object.values(v.errors).join(' ');return}
+ $('visaError').textContent='';const btn=$('placeBtn');btn.disabled=true;btn.textContent='Processing Visa payment…';
+ const auth=await SouqVisa.authorizeVisa(card,total);
+ if(!auth.ok){btn.disabled=false;btn.textContent='Pay & place your order';$('visaError').textContent='⚠️ '+(auth.message||'Payment failed.');return}
+ placeOrder(total,'Visa •••• '+auth.last4+' (demo, auth '+auth.authCode+')')}
 function checkoutPage(){const items=cartItems();
  if(!items.length){showPage(`${crumb('Checkout')}<div class="pageCard"><h1>🔒 Secure checkout</h1><p>Your cart is empty.</p><button class="add" onclick="go('#/deals')">Shop deals</button></div>`);return}
  const sub=items.reduce((a,x)=>a+x.p.price*x.q,0);
  showPage(`${crumb('Checkout')}<div class="pageCard"><h1>🔒 Secure checkout</h1>
  <label>Full name<input value="${esc(me?me.displayName:'Ahmed Farag')}"></label>
  <label>Address<input value="Mansoura, Egypt"></label>
- <label>Payment<select><option>Card •••• 4242</option><option>Cash on delivery</option><option>SouqSphere Wallet</option></select></label>
+ <fieldset style="border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:6px 0 13px"><legend style="font-weight:700;padding:0 6px">💳 Payment method</legend>
+ <label style="display:block;margin:6px 0"><input type="radio" name="payMethod" value="visa" checked onchange="payMethodChange()" style="width:auto"> <b>VISA</b> debit / credit card</label>
+ <div id="visaForm" style="background:linear-gradient(135deg,#1a1f71,#5b2ee5);color:#fff;border-radius:16px;padding:16px;margin:10px 0">
+ <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:22px;letter-spacing:2px;font-style:italic">VISA</b><span style="background:#ffb020;color:#17112b;border-radius:8px;padding:2px 8px;font-size:12px;font-weight:700">DEMO — no real charge</span></div>
+ <label style="color:#fff">Card number<input id="visaNumber" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" oninput="this.value=SouqVisa.formatNumber(this.value);visaBrand()" style="letter-spacing:2px"></label>
+ <div id="visaBrand" style="font-size:13px;min-height:16px"></div>
+ <label style="color:#fff">Name on card<input id="visaName" autocomplete="cc-name" placeholder="AHMED FARAG"></label>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+ <label style="color:#fff">Expiry (MM/YY)<input id="visaExpiry" inputmode="numeric" autocomplete="cc-exp" placeholder="12/28" oninput="this.value=SouqVisa.formatExpiry(this.value)"></label>
+ <label style="color:#fff">CVV<input id="visaCvv" inputmode="numeric" autocomplete="cc-csc" maxlength="3" placeholder="123"></label></div>
+ <div id="visaError" style="color:#ffd7de;font-weight:600;font-size:14px"></div>
+ <p style="font-size:13px;opacity:.9;margin:6px 0 0">🔒 Demo checkout: use test Visa <b>4242 4242 4242 4242</b>, any future expiry and CVV. Nothing is charged and your full card number is never stored — only Visa •••• last 4 goes on the order. Production runs on Stripe (see docs).</p></div>
+ <label style="display:block;margin:6px 0"><input type="radio" name="payMethod" value="cod" onchange="payMethodChange()" style="width:auto"> Cash on delivery</label>
+ <label style="display:block;margin:6px 0"><input type="radio" name="payMethod" value="wallet" onchange="payMethodChange()" style="width:auto"> SouqSphere Wallet</label></fieldset>
  ${items.map(({p,q})=>`<div class="line"><span>${p.emoji} ${esc(p.name)} × ${q}<br><span class="seller">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b></span></span><b>${money(p.price*q)}</b></div>`).join('')}
  <div class="line"><span>Shipping (Prime)</span><b style="color:#067d62">FREE</b></div>
  <div class="line"><span>VAT 14%</span><b>${money(sub*.14)}</b></div>
  <h3>Order total: ${money(sub*1.14)}</h3>
- <button class="buy" style="padding:15px;font-size:16px" onclick="placeOrder(${sub*1.14})">Place your order</button>
+ <button class="buy" style="padding:15px;font-size:16px" id="placeBtn" onclick="placeOrderPay(${sub*1.14})">Pay &amp; place your order</button>
  <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/cart')">Back to cart</button></div>`)}
 /* Overrides: former modals are now pages */
 function toggleCart(){go('#/cart')}
@@ -228,10 +252,10 @@ function showAdmin(){go('#/admin')}
 function filterCat(c){go('#/category/'+c)}
 function accountClick(){go('#/account')}
 function closeModal(){$('modal').classList.remove('open');if(location.hash.startsWith('#/account'))go('#/')}
-function placeOrder(total){const o={id:'SS-'+Date.now().toString().slice(-8),total,status:'Processing',date:new Date().toLocaleDateString()};
+function placeOrder(total,payment){const o={id:'SS-'+Date.now().toString().slice(-8),total,payment:payment||'Card',status:'Processing',date:new Date().toLocaleDateString()};
  orders.unshift(o);localStorage.setItem('ss_orders',JSON.stringify(orders));cart={};save();
  showPage(`<div class="pageCard" style="text-align:center"><div style="font-size:76px">✅</div><h1>Order placed, thanks!</h1>
- <p>Order <b>${o.id}</b> · ${money(total)}<br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p>
+ <p>Order <b>${o.id}</b> · ${money(total)}<br>Paid with <b>${esc(o.payment)}</b><br>Arriving tomorrow by 9 PM. Tracking sent to your email.</p>
  <button class="add" onclick="go('#/orders')">📦 Track your order</button>
  <button style="width:100%;margin-top:8px;background:#efeaff" onclick="go('#/')">Continue shopping</button></div>`)}
 window.addEventListener('hashchange',routePage);
