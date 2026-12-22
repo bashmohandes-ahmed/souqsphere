@@ -75,3 +75,27 @@ A premium violet / teal / coral storefront — deliberately its own identity, no
 - 📚 **SDKs in Python, JavaScript, and Go** per domain, plus a **CLI per domain**
 
 ---
+
+## Accounts, Merchants & Stores
+
+SouqSphere runs **out of the box with no backend and no Supabase** — this is the mode the live demo uses:
+
+1. **Create an account** — sign up, sign in, and sign out from the header account menu. Accounts persist in the browser (`localStorage`) in demo mode.
+2. **Register as a merchant** — choose *Sell on SouqSphere*, enter your **store name**, and you get a Seller Central dashboard.
+3. **Publish products** — add your goods from Seller Central; they appear in the catalog immediately.
+4. **Your identity travels with your products** — every listing you publish shows **"Sold by {your name} · Store: {your store}"**, and clicking it opens your store page with only your products.
+5. **Isolation** — merchants can edit and delete only their own listings; one merchant can never publish into another merchant's store.
+
+This makes the demo fully explorable: register a store, publish a product, and see it in the grid with your store's name on it — no server, no keys, no setup.
+
+## Optional Supabase Backend
+
+When you want real multi-user accounts shared across visitors, SouqSphere can switch to [Supabase](https://supabase.com) Auth + Postgres with Row Level Security:
+
+1. Create a free Supabase project.
+2. Run [`supabase/schema.sql`](supabase/schema.sql) in the SQL Editor — it creates the merchant/store/product tables and **RLS policies** that isolate each merchant to their own store and listings (a merchant can update/delete only their own products; nobody can publish into someone else's store).
+3. Put your Project URL and anon key in [`frontend/supabase-config.js`](frontend/supabase-config.js).
+
+Full walkthrough: [`docs/guides/supabase-setup.md`](docs/guides/supabase-setup.md). With no keys configured, the storefront automatically stays in demo mode — nothing breaks.
+
+---
