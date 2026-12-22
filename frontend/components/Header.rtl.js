@@ -1,0 +1,2 @@
+// Header component.rtl — SouqSphere design system
+export function Header(props={}){return `<div class="ss-header">${props.children||''}</div>`}

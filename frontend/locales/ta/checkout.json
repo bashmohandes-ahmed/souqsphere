@@ -1,0 +1,11 @@
+{
+ "locale": "ta",
+ "namespace": "checkout",
+ "search": "Search SouqSphere",
+ "cart": "Cart",
+ "checkout": "Checkout",
+ "orders": "Your Orders",
+ "sign_in": "Sign in",
+ "add_to_cart": "Add to Cart",
+ "buy_now": "Buy Now"
+}

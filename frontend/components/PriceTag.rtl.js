@@ -1,0 +1,2 @@
+// PriceTag component.rtl — SouqSphere design system
+export function PriceTag(props={}){return `<div class="ss-pricetag">${props.children||''}</div>`}
