@@ -99,3 +99,42 @@ When you want real multi-user accounts shared across visitors, SouqSphere can sw
 Full walkthrough: [`docs/guides/supabase-setup.md`](docs/guides/supabase-setup.md). With no keys configured, the storefront automatically stays in demo mode — nothing breaks.
 
 ---
+
+## Architecture
+
+SouqSphere is organised as **36 domain services**, each a self-contained module with the same internal shape — `models / repository / service / api / validation / events / README` — so any domain can be read, tested, or extracted into a microservice independently:
+
+| Area | Domains |
+|---|---|
+| Identity | `auth`, `users`, `addresses` |
+| Commerce | `catalog`, `search`, `cart`, `checkout`, `orders`, `payments`, `ledger`, `invoices`, `refunds`, `returns` |
+| Marketplace | `sellers`, `reviews`, `recommendations`, `inventory`, `pricing`, `coupons`, `giftcards`, `loyalty`, `subscriptions`, `ads` |
+| Fulfilment | `shipping`, `delivery`, `warehouses` |
+| Trust & ops | `fraud`, `compliance`, `tax`, `disputes`, `support`, `notifications`, `media`, `analytics`, `admin`, `wishlist` |
+
+```mermaid
+flowchart LR
+    UI[Storefront<br/>index.html + frontend/] --> API[Backend API<br/>backend/app.py]
+    UI -. demo mode .-> LS[(Browser localStorage<br/>accounts · merchants · cart)]
+    UI -. optional .-> SB[(Supabase Auth + Postgres<br/>RLS merchant isolation)]
+    API --> DB[(Postgres 16 / SQLite<br/>50 tables)]
+    API --> LEDGER[Double-entry ledger<br/>balanced postings]
+    API --> CACHE[(Redis cache)]
+    SDK[SDKs: Python · JS · Go] --> API
+    CLI[CLI per domain] --> API
+```
+
+**Design principles**
+- **Real structure, no padding** — every file is working code, real data, a test, or real documentation.
+- **Money is never a float and never unbalanced** — checkout writes double-entry ledger postings (below).
+- **Demo-first, production-ready** — the storefront works standalone; the API, database, Docker, Kubernetes, and Terraform layers are there when you deploy it for real.
+
+## Database
+
+- **Postgres schema** — [`db/schema.sql`](db/schema.sql): **50 tables** with indexes (users, merchants, stores, products, categories, brands, cart, orders, order items, payments, ledger entries, reviews, shipments, returns, coupons, …).
+- **SQLite schema** — [`db/schema.sqlite.sql`](db/schema.sqlite.sql) for zero-dependency local runs.
+- **50 migrations** and **50 seed files** under `db/`, applied in order.
+- **Docker Compose** brings up Postgres 16 + Redis + API with the schema auto-loaded.
+- The Python API auto-seeds **1,500 products** into SQLite on first run, so `python3 backend/app.py` gives you a populated store immediately.
+
+---
