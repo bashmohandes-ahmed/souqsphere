@@ -18,10 +18,10 @@ a{color:var(--violet);text-decoration:none;font-weight:600}button{cursor:pointer
 .wrap,.page{max-width:1480px;margin:-58px auto 0;padding:0 18px 44px;position:relative;z-index:2}
 .page{margin-top:26px;min-height:60vh}.pageCard{background:var(--card);border-radius:24px;padding:30px;box-shadow:0 18px 45px rgba(43,22,89,.14);border:1px solid var(--line)}
 .pageCard h1{margin:0 0 8px;font-size:34px}.crumb{color:var(--muted);margin-bottom:16px}.crumb a{cursor:pointer}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:start}
 .card{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 12px 32px rgba(43,22,89,.12);border:1px solid var(--line)}.card h3{margin:0 0 10px;font-size:17px}
 .catgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cat{background:linear-gradient(135deg,#efeaff,#dcfff5);border-radius:14px;padding:10px 6px;text-align:center;cursor:pointer;transition:.2s}.cat:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 24px rgba(91,46,229,.22)}.cat i{font-size:24px;font-style:normal;display:block}.cat span{font-size:13px;font-weight:700}
-.deal{background:linear-gradient(140deg,#ff5a76,#ff8a3d 60%,#ffb020);color:#fff;cursor:pointer}.deal .price{font-size:25px;font-weight:900}.deal button{background:#fff;color:#d63a55}
+.deal{background:linear-gradient(140deg,#ff5a76,#ff8a3d 60%,#ffb020);color:#fff;cursor:pointer;padding:12px 14px;align-self:start}.deal h3{font-size:15px;margin:0 0 6px}.deal p{margin:4px 0;font-size:13px;line-height:1.3}.deal .price{font-size:20px;font-weight:900;margin:2px 0}.deal button{background:#fff;color:#d63a55;padding:6px 14px;font-size:13px;margin-top:6px}
 .toolbar{display:flex;gap:12px;align-items:center;margin:28px 0 14px;flex-wrap:wrap}.toolbar h2{margin:0;font-size:27px}.toolbar select{padding:10px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
 .prod{background:var(--card);border-radius:20px;padding:18px;box-shadow:0 6px 20px rgba(43,22,89,.09);border:1px solid var(--line);transition:.2s;display:flex;flex-direction:column}.prod:hover{transform:translateY(-5px);box-shadow:0 20px 38px rgba(91,46,229,.20)}
@@ -51,7 +51,7 @@ footer{background:linear-gradient(90deg,#17112b,#2b1659);color:#d9d2ff;padding:4
 <div class="stats"><div><b>240</b><span>real products</span></div><div><b>40</b><span>merchant stores</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
 <main class="wrap" id="homeView"><div class="cards">
 <div class="card"><h3>Shop by category</h3><div class="catgrid" id="cats"></div></div>
-<div class="card deal" id="deals" onclick="go('#/deals')"><h3>⚡ Deal of the day</h3><div style="font-size:38px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="event.stopPropagation();go('#/deals')">Grab the deal</button></div>
+<div class="card deal" id="deals" onclick="go('#/deals')"><h3>⚡ Deal of the day</h3><div style="font-size:22px;line-height:1">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:13px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="event.stopPropagation();go('#/deals')">Grab the deal</button></div>
 <div class="card" id="authCard"><h3>Sign in for the best experience</h3><p>Track orders, or register as a merchant and publish your own products under your store name.</p><button class="add" onclick="openAuth('in')">Sign in securely</button><p style="font-size:13px">New here? <a href="#/account" onclick="openAuth('up');return false">Create account</a> · <a href="#/merchant" onclick="openAuth('merchant');return false">Sell as a merchant</a></p></div>
 <div class="card"><h3>💎 SouqSphere Prime</h3><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="go('#/prime')">Try Prime free</button></div>
 </div>
