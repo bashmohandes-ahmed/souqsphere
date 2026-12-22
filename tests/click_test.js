@@ -55,7 +55,7 @@ function click(route, expect) {
   click('#/deals', 'Deals');
   click('#/best', 'Best Sellers');
   click('#/search/headphones', 'headphones');
-  click('#/store/' + encodeURIComponent(sandbox.sellerStore(first)), '🏪');
+  click('#/store/' + encodeURIComponent(sandbox.sellerStore(first)), sandbox.sellerStore(first));
   click('#/admin', 'Admin Central');
   click('#/prime', 'Prime');
   click('#/delivery', 'Delivery to Cairo');
