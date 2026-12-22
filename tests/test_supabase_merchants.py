@@ -73,3 +73,20 @@ const mem = {}; const storage = {getItem:k=>mem[k]??null,setItem:(k,v)=>mem[k]=v
     r = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     assert "OK" in r.stdout
+
+
+def test_no_dead_clicks_and_pages_exist():
+    html = read("index.html")
+    assert 'href="#"' not in html, "dead # links remain"
+    for route in ["#/product/", "#/category/", "#/categories", "#/cart", "#/checkout",
+                  "#/orders", "#/merchant", "#/admin", "#/store/", "#/deals", "#/account"]:
+        assert route in html, route
+    # premium distinct palette (violet/teal/coral), not the old Amazon navy/orange
+    assert "--violet:#5b2ee5" in html and "--teal:#00c2a8" in html
+    assert "#131921" not in html.split("</style>")[0].replace("#17112b", "")
+
+
+def test_click_simulation():
+    r = subprocess.run(["node", "tests/click_test.js"], cwd=ROOT, capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr + r.stdout
+    assert "ALL CLICK TESTS PASSED" in r.stdout
