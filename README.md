@@ -7,6 +7,9 @@
 [![Products](https://img.shields.io/badge/products-1%2C500-007185?style=for-the-badge)](#catalog--data)
 [![Tests](https://img.shields.io/badge/tests-108_passing-2ea44f?style=for-the-badge)](#tests)
 
+
+> **Note on product & merchant data:** The products, prices, merchants and stores shown in the live demo are **seeded sample data** for demonstration. The site is not yet connected to a live production database or real merchant inventory, so listings cannot be purchased for real yet. Connecting Supabase (see below) or deploying the API + Postgres stack switches it to live data.
+
 **Live demo:** https://bashmohandes-ahmed.github.io/souqsphere/
 **Author:** Ahmed Farag — ahmed.u.farag@gmail.com · [Portfolio](https://bashmohandes-ahmedgithubio.vercel.app) · [GitHub](https://github.com/bashmohandes-ahmed)
 
