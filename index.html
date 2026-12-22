@@ -23,7 +23,7 @@ a{color:#007185;text-decoration:none}button{cursor:pointer;border:0;border-radiu
 .thumb{height:150px;border-radius:12px;display:grid;place-items:center;font-size:76px;background:linear-gradient(135deg,#fdf3e3,#e3f2f4 55%,#eef0ff)}
 .badge{background:#cc0c39;color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:5px;display:inline-block;margin:12px 0 6px;width:max-content}
 .prod h4{margin:2px 0 6px;font-size:16px;line-height:1.35;min-height:44px}.stars{color:#f08804;font-size:14px}.stars span{color:#007185}
-.price{font-size:26px;font-weight:800;margin:6px 0}.price s{font-size:14px;color:#565959;font-weight:400}.prime{color:#00a8e1;font-weight:800;font-style:italic;font-size:13px}
+.price{font-size:26px;font-weight:800;margin:6px 0}.price s{font-size:14px;color:#565959;font-weight:400}.seller{font-size:13px;color:#565959;margin:2px 0}.seller b{color:#007185}.prime{color:#00a8e1;font-weight:800;font-style:italic;font-size:13px}
 .add{background:#ffd814;width:100%;margin-top:auto}.add:hover{background:#f7ca00}.buy{background:#ffa41c;width:100%;margin-top:8px}
 .drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,94vw);background:#fff;z-index:80;box-shadow:-12px 0 40px rgba(0,0,0,.25);transform:translateX(105%);transition:.3s;padding:22px;overflow:auto}.drawer.open{transform:none}
 .line{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #eee}.qty button{padding:2px 10px;background:#f0f2f2}
@@ -36,16 +36,16 @@ footer{background:#131921;color:#d5dbdb;padding:44px 6vw;margin-top:20px}footer 
 <header class="top"><div class="logo">souq<span>sphere</span><small>.STORE</small></div>
 <div class="item">Deliver to<b>📍 Cairo, Egypt</b></div>
 <div class="search"><select id="catSel"><option value="">All</option></select><input id="q" placeholder="Search SouqSphere — 1,500 products, 40 categories…"><button onclick="render()">🔍</button></div>
-<div class="item">Hello, Ahmed<b>Account & Lists</b></div><div class="item" onclick="showOrders()" style="cursor:pointer">Returns<b>& Orders</b></div>
+<div class="item" id="accountBox" onclick="accountClick()" style="cursor:pointer">Hello, sign in<b>Account & Lists</b></div><div class="item" onclick="showOrders()" style="cursor:pointer">Returns<b>& Orders</b></div>
 <div class="item" onclick="toggleCart()" style="cursor:pointer;font-size:22px">🛒<b id="cartCount" style="display:inline;color:#f08804">0</b></div></header>
-<nav class="nav"><a href="#">☰ All</a><a href="#deals">Today's Deals</a><a href="#grid">Best Sellers</a><a href="#" onclick="filterCat('electronics')">Electronics</a><a href="#" onclick="filterCat('fashion')">Fashion</a><a href="#" onclick="filterCat('gaming')">Gaming</a><a href="#" onclick="filterCat('home')">Home</a><a href="#" onclick="toast('Seller Central: 250 sellers onboarded')">Sell on SouqSphere</a><a href="#" onclick="showAdmin()">Admin</a></nav>
+<nav class="nav"><a href="#">☰ All</a><a href="#deals">Today's Deals</a><a href="#grid">Best Sellers</a><a href="#" onclick="filterCat('electronics')">Electronics</a><a href="#" onclick="filterCat('fashion')">Fashion</a><a href="#" onclick="filterCat('gaming')">Gaming</a><a href="#" onclick="filterCat('home')">Home</a><a href="#" onclick="openSeller(event)">Sell on SouqSphere</a><a href="#" onclick="showAdmin()">Admin</a></nav>
 <section class="hero"><h1>Everything you love.<br>Delivered tomorrow.</h1><p>Shop 1,500 products from 250 verified sellers — secure checkout, double-entry payments ledger, live order tracking and free returns.</p>
 <button class="cta" onclick="document.getElementById('grid').scrollIntoView({behavior:'smooth'})">Shop today's deals</button><button class="ghost" onclick="showAdmin()">View platform</button>
 <div class="stats"><div><b>1,500</b><span>products</span></div><div><b>250</b><span>sellers</span></div><div><b>40</b><span>categories</span></div><div><b>4.8★</b><span>600 reviews</span></div></div></section>
 <main class="wrap"><div class="cards">
 <div class="card"><h3>Shop by category</h3><div class="catgrid" id="cats"></div></div>
 <div class="card deal" id="deals"><h3>⚡ Deal of the day</h3><div style="font-size:64px">🎧</div><p>Noise-Cancelling Headphones Ultra</p><div class="price">$129 <s style="font-size:18px">$259</s></div><p>Ends in <b id="count">07:59:59</b></p><button onclick="toast('Deal added to cart 🛒')">Grab the deal</button></div>
-<div class="card"><h3>Sign in for the best experience</h3><p>Track orders, manage your wishlist, loyalty points and 1-click checkout.</p><button class="add" onclick="toast('Welcome back, Ahmed 👋')">Sign in securely</button><p style="font-size:13px">New customer? <a href="#">Start here</a></p></div>
+<div class="card" id="authCard"><h3>Sign in for the best experience</h3><p>Track orders, or register as a merchant and publish your own products under your store name.</p><button class="add" onclick="openAuth('in')">Sign in securely</button><p style="font-size:13px">New here? <a href="#" onclick="openAuth('up');return false">Create account</a> · <a href="#" onclick="openAuth('merchant');return false">Sell as a merchant</a></p></div>
 <div class="card"><h3>💎 SouqSphere Prime</h3><p>Free next-day delivery, exclusive deals, streaming and 5% back on every order.</p><button class="buy" onclick="toast('Prime trial started — 30 days free')">Try Prime free</button></div>
 </div>
 <div class="toolbar"><h2 id="gridTitle">Recommended for you</h2><span id="count2"></span>
@@ -57,7 +57,7 @@ footer{background:#131921;color:#d5dbdb;padding:44px 6vw;margin-top:20px}footer 
 <button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="toggleCart()">Continue shopping</button></aside>
 <div class="modal" id="modal"><div class="sheet" id="sheet"></div></div><div class="toast" id="toast"></div>
 <footer><b>SouqSphere</b> — built by Ahmed Farag · Catalog · Search · Cart · Checkout · Orders · Payments Ledger · Sellers · Reviews · Recommendations · Admin<br><br>Postgres + SQLite · 36 domain services · 5,000+ files · Secure payments · Free returns</footer>
-<script src="frontend/data.js"></script><script>
+<script src="frontend/data.js"></script><script src="frontend/sellers.js"></script><script src="frontend/supabase-config.js"></script><script src="frontend/auth.js"></script><script>
 let cart=JSON.parse(localStorage.getItem('ss_cart')||'{}'),orders=JSON.parse(localStorage.getItem('ss_orders')||'[]'),cat='';
 const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
 const cats=[...new Set(PRODUCTS.map(p=>p.category))];
@@ -65,11 +65,13 @@ $('catSel').innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${c}<
 $('cats').innerHTML=cats.slice(0,4).map(c=>{const p=PRODUCTS.find(x=>x.category===c);return `<div class="cat" onclick="filterCat('${c}')"><i>${p.emoji}</i><span>${c}</span></div>`}).join('');
 function filterCat(c){cat=c;$('catSel').value=c;render();$('grid').scrollIntoView({behavior:'smooth'})}
 $('catSel').onchange=e=>{cat=e.target.value;render()};$('q').oninput=render;
+function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function sellerStore(p){return (window.SELLERS&&SELLERS[p.seller_id]&&SELLERS[p.seller_id].store)||p.brand||'SouqSphere'}
 function stars(r){return '★'.repeat(Math.round(r))+'☆'.repeat(5-Math.round(r))}
-function render(){let q=$('q').value.toLowerCase(),list=PRODUCTS.filter(p=>(!cat||p.category===cat)&&(!$('primeF').value||p.prime)&&(!q||(p.name+' '+p.brand+' '+p.category).toLowerCase().includes(q)));
+function render(){let q=$('q').value.toLowerCase(),list=PRODUCTS.filter(p=>(!cat||p.category===cat)&&(!$('primeF').value||p.prime)&&(!q||(p.name+' '+p.brand+' '+p.category+' '+(p.merchantName||'')+' '+(p.storeName||sellerStore(p))).toLowerCase().includes(q)));
 const s=$('sort').value;if(s==='low')list.sort((a,b)=>a.price-b.price);if(s==='high')list.sort((a,b)=>b.price-a.price);if(s==='rating')list.sort((a,b)=>b.rating-a.rating);
 $('gridTitle').textContent=cat?cat[0].toUpperCase()+cat.slice(1):'Recommended for you';$('count2').textContent=list.length+' results';
-$('grid').innerHTML=list.map(p=>{const off=Math.round((1-p.price/p.list_price)*100);return `<article class="prod"><div class="thumb">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4>${p.name}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${p.reviews.toLocaleString()})</span></div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><div>${p.prime?'<span class="prime">✓prime</span> FREE delivery tomorrow':'FREE delivery in 3 days'}</div><div style="font-size:13px;color:${p.stock<20?'#cc0c39':'#067d62'};margin:6px 0">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'}</div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');openCheckout()">Buy Now</button></article>`}).join('')||'<p>No results. Try another search.</p>';updateCart()}
+$('grid').innerHTML=list.map(p=>{const off=Math.round((1-p.price/p.list_price)*100);return `<article class="prod"><div class="thumb">${p.emoji}</div><span class="badge">-${off}% Limited deal</span><h4>${p.name}</h4><div class="stars">${stars(p.rating)} ${p.rating} <span>(${p.reviews.toLocaleString()})</span></div><div class="seller">Sold by <b>${esc(p.merchantName||sellerStore(p))}</b>${p.storeName&&p.storeName!==p.merchantName?' · Store: <b>'+esc(p.storeName)+'</b>':''}</div><div class="price">${money(p.price)} <s>${money(p.list_price)}</s></div><div>${p.prime?'<span class="prime">✓prime</span> FREE delivery tomorrow':'FREE delivery in 3 days'}</div><div style="font-size:13px;color:${p.stock<20?'#cc0c39':'#067d62'};margin:6px 0">${p.stock<20?'Only '+p.stock+' left — order soon':'In stock'}</div><button class="add" onclick="add('${p.id}')">Add to Cart</button><button class="buy" onclick="add('${p.id}');openCheckout()">Buy Now</button></article>`}).join('')||'<p>No results. Try another search.</p>';updateCart()}
 function add(id){cart[id]=(cart[id]||0)+1;save();toast('Added to cart 🛒')}
 function save(){localStorage.setItem('ss_cart',JSON.stringify(cart));updateCart()}
 function cartItems(){return Object.entries(cart).map(([id,q])=>({p:PRODUCTS.find(x=>x.id===id),q})).filter(x=>x.p)}
@@ -87,5 +89,59 @@ function showAdmin(){$('sheet').innerHTML=`<h2>📊 Seller & Admin Central</h2><
 function closeModal(){$('modal').classList.remove('open')}$('modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
 let toastT;function toast(m){$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>$('toast').classList.remove('show'),2600)}
 let sec=28799;setInterval(()=>{sec--;const h=String(Math.floor(sec/3600)).padStart(2,'0'),m=String(Math.floor(sec%3600/60)).padStart(2,'0'),s=String(sec%60).padStart(2,'0');$('count').textContent=`${h}:${m}:${s}`},1000);
+let me=null,merchantProducts=[];
+function accountClick(){me?openAccount():openAuth('in')}
+function authModeNote(){return SouqAuth.mode==='supabase'?'Connected to Supabase Auth':'Demo mode — add Supabase keys in frontend/supabase-config.js to go live'}
+function openAuth(kind){const merchant=kind==='merchant',up=kind!=='in';
+$('sheet').innerHTML=`<h2>${merchant?'🏪 Register as a merchant':up?'Create your account':'Sign in'}</h2><p style="color:#565959">${authModeNote()}</p>
+${up?`<label>Your name<input id="aName" placeholder="e.g. Ahmed Farag"></label>`:''}
+<label>Email<input id="aEmail" type="email" placeholder="you@example.com"></label>
+<label>Password<input id="aPass" type="password" placeholder="6+ characters"></label>
+${merchant?`<label>Store name<input id="aStore" placeholder="e.g. Farag Electronics"></label><label>City<input id="aCity" placeholder="Cairo"></label>`:''}
+<p id="aErr" style="color:#cc0c39"></p>
+<button class="buy" style="padding:14px" onclick="submitAuth('${kind}')">${merchant?'Create merchant account':up?'Create account':'Sign in'}</button>
+<p style="font-size:13px">${up?`Already have an account? <a href="#" onclick="openAuth('in');return false">Sign in</a>`:`New here? <a href="#" onclick="openAuth('up');return false">Create account</a> · <a href="#" onclick="openAuth('merchant');return false">Register as merchant</a>`}</p>
+<button style="width:100%;background:#f0f2f2" onclick="closeModal()">Cancel</button>`;$('modal').classList.add('open')}
+async function submitAuth(kind){try{const o={email:$('aEmail').value,password:$('aPass').value};
+if(kind!=='in'){o.displayName=$('aName').value;o.role=kind==='merchant'?'merchant':'customer'}
+if(kind==='merchant'){o.storeName=$('aStore').value;o.city=$('aCity').value}
+me=kind==='in'?await SouqAuth.signIn(o):await SouqAuth.signUp(o);
+await refreshMerchant();closeModal();toast('Welcome, '+me.displayName+' 👋');if(me.role==='merchant')openSeller()}
+catch(e){$('aErr').textContent=e.message||String(e)}}
+async function signOut(){await SouqAuth.signOut();me=null;updateAccount();closeModal();toast('Signed out')}
+function updateAccount(){$('accountBox').innerHTML=me?`Hello, ${esc(me.displayName)}<b>${me.role==='merchant'?'🏪 '+esc(me.storeName):'Account & Lists'}</b>`:'Hello, sign in<b>Account & Lists</b>';
+if(me)$('authCard').innerHTML=`<h3>Hello, ${esc(me.displayName)} 👋</h3><p>${me.role==='merchant'?'Merchant store: <b>'+esc(me.storeName)+'</b> — publish products and they appear with your name and store.':'Signed in as a customer.'}</p>${me.role==='merchant'?'<button class="add" onclick="openSeller()">🏪 Seller Central — publish products</button>':''}<button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="signOut()">Sign out</button>`}
+function openAccount(){$('sheet').innerHTML=`<h2>${esc(me.displayName)}</h2><p>${esc(me.email)}<br>${me.role==='merchant'?'🏪 Merchant · Store: <b>'+esc(me.storeName)+'</b>':'Customer account'}</p>
+${me.role==='merchant'?'<button class="add" onclick="openSeller()">Seller Central</button>':''}
+<button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="signOut()">Sign out</button>
+<button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="closeModal()">Close</button>`;$('modal').classList.add('open')}
+async function openSeller(e){if(e)e.preventDefault();
+if(!me)return openAuth('merchant');
+if(me.role!=='merchant'){$('sheet').innerHTML=`<h2>🏪 Sell on SouqSphere</h2><p>Your account is a customer account. Register a merchant account with your store name to publish products.</p><button class="add" onclick="signOut().then(()=>openAuth('merchant'))">Register as merchant</button><button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="closeModal()">Close</button>`;$('modal').classList.add('open');return}
+const mine=await SouqAuth.myProducts();
+$('sheet').innerHTML=`<h2>🏪 Seller Central — ${esc(me.storeName)}</h2><p>Merchant: <b>${esc(me.merchantName||me.displayName)}</b> · only you can see and manage your listings.</p>
+<h3>Publish a product</h3>
+<label>Product name<input id="pName" placeholder="e.g. Wireless Headphones X9"></label>
+<label>Category<input id="pCat" placeholder="electronics"></label>
+<label>Emoji<input id="pEmoji" value="🛍️"></label>
+<label>Price (USD)<input id="pPrice" type="number" min="1" step="0.01"></label>
+<label>List price (optional)<input id="pList" type="number" min="0" step="0.01"></label>
+<label>Stock<input id="pStock" type="number" min="0" value="10"></label>
+<label>Description<input id="pDesc" placeholder="Short description"></label>
+<p id="pErr" style="color:#cc0c39"></p>
+<button class="buy" style="padding:14px" onclick="publish()">Publish product</button>
+<h3>Your products (${mine.length})</h3>
+${mine.map(p=>`<div class="line"><div>${esc(p.emoji||'🛍️')} <b>${esc(p.name)}</b><br>${money(Number(p.price))} · stock ${p.stock}</div><button style="background:#f0f2f2" onclick="removeProduct('${p.id}')">Delete</button></div>`).join('')||'<p>No products yet — publish your first one above.</p>'}
+<button style="width:100%;margin-top:8px;background:#f0f2f2" onclick="closeModal()">Close</button>`;$('modal').classList.add('open')}
+async function publish(){try{await SouqAuth.publishProduct({name:$('pName').value,category:$('pCat').value||'general',emoji:$('pEmoji').value,price:$('pPrice').value,listPrice:$('pList').value,stock:$('pStock').value,description:$('pDesc').value});
+await refreshMerchant();toast('Product published under '+me.storeName+' 🎉');openSeller()}
+catch(e){$('pErr').textContent=e.message||String(e)}}
+async function removeProduct(id){await SouqAuth.deleteProduct(id);await refreshMerchant();openSeller()}
+async function refreshMerchant(){try{merchantProducts=await SouqAuth.storefrontProducts()}catch(e){merchantProducts=[]}
+const ids=new Set(merchantProducts.map(p=>p.id));
+for(let i=PRODUCTS.length-1;i>=0;i--)if(String(PRODUCTS[i].id).startsWith('mp_')||ids.has(PRODUCTS[i].id))PRODUCTS.splice(i,1);
+PRODUCTS.unshift(...merchantProducts);updateAccount();render()}
+(async()=>{try{me=await SouqAuth.currentUser()}catch(e){me=null}await refreshMerchant()})();
+
 render();
 </script></body></html>
