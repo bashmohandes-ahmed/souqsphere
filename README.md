@@ -185,3 +185,45 @@ souqsphere/
 **5,510 files** in total.
 
 ---
+
+## Run It
+
+### Just the storefront (no setup)
+Open the [live demo](https://bashmohandes-ahmed.github.io/souqsphere/) — or serve the folder locally:
+
+```bash
+python3 -m http.server 8000
+# → http://localhost:8000
+```
+
+Search, filters, cart, checkout, orders, merchant registration, product publishing, and admin all work in the browser in demo mode.
+
+### API + database (SQLite, zero dependencies)
+```bash
+python3 backend/app.py        # auto-seeds 1,500 products, listens on :8080
+curl "localhost:8080/api/products?q=headphones"
+curl -X POST localhost:8080/api/checkout \
+  -d '{"items":[{"product_id":"p0001","qty":2}]}'
+```
+
+### Full stack (Postgres + Redis + API)
+```bash
+docker compose up             # Postgres 16 + Redis 7 + API on :8080
+```
+
+### Optional: real multi-user accounts with Supabase
+See [Optional Supabase Backend](#optional-supabase-backend) and [`docs/guides/supabase-setup.md`](docs/guides/supabase-setup.md).
+
+## API
+
+Representative endpoints (full reference + OpenAPI per domain in [`docs/api/`](docs/api/) and [`docs/openapi/`](docs/openapi/)):
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| `GET` | `/api/products?q=&category=` | Search / filter the catalog |
+| `GET` | `/api/products/{id}` | Product detail + spec sheet |
+| `GET` | `/api/recommendations` | Personalised recommendations |
+| `POST` | `/api/checkout` | Place an order; writes balanced ledger postings |
+| `GET` | `/api/orders` | Order history & tracking |
+
+---
